@@ -15,10 +15,17 @@ if ($Child) {
         if ($identity.User.Value -ne (Get-Content (Join-Path $Root 'expected-sid.txt')).Trim()) {
             throw 'Unexpected test account'
         }
+        # Secondary logon can inherit the runner's environment even with a loaded profile.
+        $profileKey = "HKLM:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\ProfileList\$($identity.User.Value)"
+        $profileDir = [Environment]::ExpandEnvironmentVariables((Get-ItemProperty -LiteralPath $profileKey).ProfileImagePath)
+        if (!(Test-Path -LiteralPath $profileDir -PathType Container)) { throw 'Standard user profile did not load' }
+        $env:USERPROFILE = $profileDir
+        $env:APPDATA = Join-Path $profileDir 'AppData/Roaming'
+        $env:LOCALAPPDATA = Join-Path $profileDir 'AppData/Local'
         $env:TEMP = (New-Item -ItemType Directory -Path (Join-Path $Root 'temporary files')).FullName
         $env:TMP = $env:TEMP
         $env:PYTHONDONTWRITEBYTECODE = '1'
-        $menu = Join-Path ([Environment]::GetFolderPath('ApplicationData')) 'Microsoft/Windows/Start Menu/Programs'
+        $menu = Join-Path $env:APPDATA 'Microsoft/Windows/Start Menu/Programs'
         New-Item -Force -ItemType Directory -Path $menu | Out-Null
         $output = & (Join-Path $Root 'runner/python.exe') -I (Join-Path $Root 'verify_windows.py') (Join-Path $Root 'assets') (Join-Path $Root 'Windows tests été') --normal-registration 2> (Join-Path $Root 'driver-errors.txt')
         if ($LASTEXITCODE -ne 0) { throw "Acceptance exited with $LASTEXITCODE" }
