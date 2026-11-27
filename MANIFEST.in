@@ -1,0 +1,4 @@
+recursive-include docs/playground *
+recursive-include dragonhydra/assets *.json *.sqlite3
+recursive-include dragonhydra/ui *
+

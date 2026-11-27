@@ -1,0 +1,49 @@
+name: Windows standard-user release acceptance
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Published release tag to test
+        default: v0.4.0-beta.1
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  acceptance:
+    runs-on: windows-2022
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Download exact public release files and verify hashes
+        shell: pwsh
+        env:
+          RELEASE_TAG: ${{ inputs.tag }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          if ($env:RELEASE_TAG -notmatch '^v[0-9]+\.[0-9]+\.[0-9]+(?:-[A-Za-z0-9.]+)?$') { throw "Invalid release tag" }
+          $dir = New-Item -ItemType Directory -Path "$env:RUNNER_TEMP\dragonhydra-release"
+          $names = 'DRAGONHYDRA-OMNI.exe','DRAGONHYDRA-OMNI-Setup.exe','DRAGONHYDRA-OMNI-Windows-Portable.zip','DRAGONHYDRA-OMNI-WebServer-Portable.zip'
+          $base = "https://github.com/$env:GITHUB_REPOSITORY/releases/download/$env:RELEASE_TAG"
+          foreach ($name in @('SHA256SUMS.txt') + $names) {
+            Invoke-WebRequest -TimeoutSec 120 -Uri "$base/$name" -OutFile (Join-Path $dir $name)
+          }
+          $sums = @{}
+          foreach ($line in Get-Content (Join-Path $dir 'SHA256SUMS.txt')) {
+            if ($line -match '^([A-Fa-f0-9]{64})\s+\*?(.+?)\s*$') { $sums[$Matches[2]] = $Matches[1] }
+          }
+          foreach ($name in $names) {
+            if ((Get-FileHash -LiteralPath (Join-Path $dir $name)).Hash -ne $sums[$name]) { throw "Release hash mismatch for $name" }
+          }
+      - name: Install, launch and remove as a temporary standard Windows user
+        shell: pwsh
+        run: |
+          ./tests/windows_standard_user.ps1 -Assets "$env:RUNNER_TEMP\dragonhydra-release" -Root "$env:RUNNER_TEMP\dragonhydra-standard-user"
+      - name: Preserve measured acceptance results
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-standard-user-verification
+          path: ${{ runner.temp }}/dragonhydra-standard-user/result.json
+          if-no-files-found: error

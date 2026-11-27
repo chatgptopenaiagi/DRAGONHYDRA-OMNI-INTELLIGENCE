@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><meta name="description" content="Explore football results, compare teams, run evidence-linked research and calculate market probabilities on your device.">
+<title>Research desk · DRAGONHYDRA OMNI</title><link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script><script defer src="registry.js"></script><script defer src="research.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to research</a>
+<header class="mast"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><div><span class="wordmark">DRAGONHYDRA <b>OMNI</b></span><small>COMMUNITY INTELLIGENCE</small></div></div><span class="mode" id="mode">Offline research</span></header>
+<nav aria-label="Research workspace" class="primary"><button data-page="overview" aria-current="page">Overview</button><button data-page="results">Results explorer</button><button data-page="missions">Missions</button><button data-page="tools">Instruments</button><button data-page="notebook">Notebook</button></nav>
+<main id="main">
+<div id="notice" role="status" class="notice" hidden></div>
+<div class="pagehead"><div><h1 id="page-title">Research desk</h1><p id="subtitle">Explore the historical football archive and its source records.</p></div>
+<div class="filters"><label>Competition<select id="league"></select></label><label>Season<select id="season"></select></label></div></div>
+<section id="overview" class="page">
+<div class="metrics" id="metrics"></div>
+<div class="overview-grid"><section class="card chartcard"><div class="cardhead"><div><p class="kicker">Archive analysis</p><h2>Match profile</h2></div><div class="segment" aria-label="Chart measure"><button id="chart-goals" aria-pressed="true">Goals</button><button id="chart-outcomes" aria-pressed="false">Outcomes</button></div></div>
+<p id="chart-caption" class="muted"></p><div id="chart" aria-label="Match profile chart"></div>
+<p id="chart-detail" class="chart-detail" aria-live="polite"></p></section>
+<section class="card latest"><div class="cardhead"><div><p class="kicker">Full-time scores</p><h2>Latest in archive</h2></div></div><div id="latest"></div><button class="linkbutton" data-open="results">Open results explorer ↗</button></section></div>
+<details class="card fold" id="feed-panel"><summary>Connected matchday <small>OpenLigaDB</small></summary><p class="muted">Retrieve the current Bundesliga matchday directly from OpenLigaDB. This observation has its own collection time and competition scope.</p><button id="collect" class="solid">Refresh Bundesliga matchday</button><p id="feed-status" role="status"></p><div id="feed"></div></details>
+</section>
+<section id="results" class="page" hidden>
+<div class="card"><div class="cardhead"><div><p class="kicker">Historical fixtures</p><h2>Results explorer</h2></div><label>Filter by team<input type="search" id="search" placeholder="Enter a team name"></label></div><p id="result-count" class="muted"></p><div class="tablewrap"><table><caption class="sr">Historical full-time scores and source records</caption><thead><tr><th>Date</th><th>Competition</th><th>Home</th><th>Score</th><th>Away</th><th>Evidence</th></tr></thead><tbody id="result-rows"></tbody></table></div><div class="pager"><button id="prev">← Previous</button><span id="pagenum"></span><button id="next">Next →</button></div></div>
+<section class="card"><div class="cardhead"><div><p class="kicker">Performance research</p><h2>Compare teams</h2></div></div><div class="twocol"><label>First team<select id="team-a"></select></label><label>Second team<select id="team-b"></select></label></div><div id="team-stats" class="tablewrap"></div></section>
+</section>
+<section id="missions" class="page" hidden>
+<div class="mission-grid"><div class="card"><label>Intelligence mission<select id="mission"></select></label><div class="mission-id" id="mission-id"></div><h2 id="mission-title"></h2><p id="mission-desc"></p><p id="mission-inputs" class="muted"></p><button id="run" class="solid">Run mission</button></div><div class="card report"><div class="cardhead"><div><p class="kicker">Evidence-linked research</p><h2>Mission report</h2></div></div><div id="report"><p class="muted">Run a mission to see observations, methods and information gaps.</p></div><div id="report-actions" hidden><button id="save-report">Bookmark</button><button id="export-report">Export JSON</button><button id="export-text">Export text</button></div></div></div>
+</section>
+<section id="tools" class="page" hidden>
+<div class="tool-grid"><form id="converter" class="card"><p class="kicker">Market mathematics</p><h2>Odds converter</h2><div class="twocol"><label>Input format<select id="odds-format"><option value="decimal">Decimal</option><option value="fractional">Fractional</option><option value="american">American</option><option value="probability">Implied probability (%)</option></select></label><label>Value<input id="odds-value" required value="2.50"></label></div><button class="solid">Convert odds</button><div id="converted" class="output" role="status"></div></form>
+<form id="probability-form" class="card"><p class="kicker">Probability research</p><h2>Event probability</h2><div class="twocol"><label>Occurrences<input id="successes" type="number" min="0" step="1" required value="12"></label><label>Observations<input id="trials" type="number" min="1" step="1" required value="30"></label></div><button class="solid">Calculate probability</button><div id="probability-out" class="output" role="status"></div></form></div>
+<form id="market-form" class="card"><p class="kicker">Three-way markets</p><h2>Bookmaker margin</h2><p class="muted">Enter decimal home, draw and away prices. A second set enables comparison and price-change research in Q03 and Q06.</p><fieldset><legend>Price set A</legend><div class="threecol"><label>Home<input class="odds-a" value="2.20" required></label><label>Draw<input class="odds-a" value="3.40" required></label><label>Away<input class="odds-a" value="3.10" required></label></div></fieldset><fieldset><legend>Price set B (optional)</legend><div class="threecol"><label>Home<input class="odds-b"></label><label>Draw<input class="odds-b"></label><label>Away<input class="odds-b"></label></div></fieldset><button class="solid">Analyze price sets</button><div id="market-out" class="output" role="status"></div></form>
+</section>
+<section id="notebook" class="page" hidden>
+<div class="tool-grid"><section class="card"><p class="kicker">Personal records</p><h2>Import results</h2><p>Select a CSV with headers or a JSON array of objects. Results stay on this device.</p><code>date,league,season,home,away,hg,ag</code><p class="muted">Use YYYY-MM-DD dates and nonnegative full-time scores. Each import is limited to 2 MiB and 10,000 rows. Conflicting scores cancel the import.</p><label>Result file<input id="import-file" type="file" accept=".csv,.json,text/csv,application/json"></label><button class="solid" id="import">Import file</button><p id="import-status" role="status"></p></section>
+<section class="card"><p class="kicker">Source provenance</p><h2>Evidence register</h2><p class="muted">Inspect a document or local import used by the selected archive scope.</p><label>Source<select id="source"></select></label><div id="source-detail" class="source-detail"></div></section></div>
+<section class="card"><div class="cardhead"><div><p class="kicker">Research memory</p><h2>Saved reports</h2></div><label class="check"><input type="checkbox" id="only-bookmarks"> Bookmarks only</label></div><p class="muted">The latest 40 reports are retained per browser origin. Export reports to keep independent copies.</p><div id="history"></div></section>
+</section>
+</main><footer>DRAGONHYDRA OMNI <span>Community Intelligence · v0.4.0-beta.1</span></footer>
+</body></html>

@@ -1,0 +1,160 @@
+{
+  "scope": "One bounded HTTP GET per endpoint from the release test host; no guarantee of feed latency or future access.",
+  "per_request_timeout_seconds": 7,
+  "max_bytes": 2000000,
+  "checks": [
+    {
+      "name": "ESPN English Premier League, current UTC day",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261127",
+      "requested_at_utc": "2026-11-27T13:43:28+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 15467,
+      "sha256": "78c79dd91185f5d594563b2219050c16dd59f206275c28d2f4fd9b74a3694ede",
+      "provider_http_date": "Fri, 27 Nov 2026 13:43:27 GMT",
+      "observation": {
+        "events": 1,
+        "states": [
+          "pre"
+        ],
+        "event_date_range": [
+          "2026-11-27T20:00Z",
+          "2026-11-27T20:00Z"
+        ]
+      },
+      "completed_at_utc": "2026-11-27T13:43:29+00:00",
+      "elapsed_ms": 547
+    },
+    {
+      "name": "ESPN English Premier League, next UTC day",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261128",
+      "requested_at_utc": "2026-11-27T13:43:28+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 40418,
+      "sha256": "6cb50143a1d588765db468456946abecc0a2c503e040a8380096c884ba8de936",
+      "provider_http_date": "Fri, 27 Nov 2026 13:43:27 GMT",
+      "observation": {
+        "events": 3,
+        "states": [
+          "pre"
+        ],
+        "event_date_range": [
+          "2026-11-28T15:00Z",
+          "2026-11-28T17:30Z"
+        ]
+      },
+      "completed_at_utc": "2026-11-27T13:43:29+00:00",
+      "elapsed_ms": 688
+    },
+    {
+      "name": "ESPN NBA, current UTC day",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261127",
+      "requested_at_utc": "2026-11-27T13:43:29+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 218869,
+      "sha256": "a3bfcb8ace1f4dbe9bcb5d851a0c5acb9c6639effc08871c9647d1950f84ea4f",
+      "provider_http_date": "Fri, 27 Nov 2026 13:43:28 GMT",
+      "observation": {
+        "events": 11,
+        "states": [
+          "pre"
+        ],
+        "event_date_range": [
+          "2026-11-28T00:00Z",
+          "2026-11-28T02:30Z"
+        ]
+      },
+      "completed_at_utc": "2026-11-27T13:43:29+00:00",
+      "elapsed_ms": 906
+    },
+    {
+      "name": "OpenLigaDB Bundesliga round",
+      "url": "https://api.openligadb.de/getmatchdata/bl1",
+      "requested_at_utc": "2026-11-27T13:43:29+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 8430,
+      "sha256": "a3289acb0271d0f32681c0d3a1346b8e3eafb406797b99511f27435f85292b57",
+      "provider_http_date": "Fri, 27 Nov 2026 13:43:27 GMT",
+      "observation": {
+        "matches": 9,
+        "finished": 0,
+        "event_date_range": [
+          "2026-11-27T19:30:00Z",
+          "2026-11-29T18:30:00Z"
+        ],
+        "latest_provider_update": "2026-11-20T12:00:17.863"
+      },
+      "completed_at_utc": "2026-11-27T13:43:29+00:00",
+      "elapsed_ms": 406
+    },
+    {
+      "name": "BBC Sport Football RSS",
+      "url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "requested_at_utc": "2026-11-27T13:43:29+00:00",
+      "http_status": 200,
+      "content_type": "text/xml",
+      "bytes": 57425,
+      "sha256": "2f045ccbf74971b10f2b15f9563803ae65a8df7fbae8c0927a6c4622b38a30a1",
+      "provider_http_date": "Fri, 27 Nov 2026 13:43:28 GMT",
+      "observation": {
+        "items": 74,
+        "channel_last_build": "Fri, 27 Nov 2026 13:43:27 GMT"
+      },
+      "completed_at_utc": "2026-11-27T13:43:30+00:00",
+      "elapsed_ms": 688
+    },
+    {
+      "name": "TheSportsDB free v1 demonstration",
+      "url": "https://www.thesportsdb.com/documentation",
+      "requested_at_utc": "2026-11-27T13:43:29+00:00",
+      "method": "One GET using the provider's published free v1 example search for Arsenal.",
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 24345,
+      "sha256": "0876565a5777c6026afb2bd136f01853f73a79934c8e8d6c7f9eba4662f29653",
+      "provider_http_date": "Fri, 27 Nov 2026 13:43:29 GMT",
+      "observation": {
+        "teams": 1,
+        "arsenal_returned": true
+      },
+      "completed_at_utc": "2026-11-27T13:43:30+00:00",
+      "elapsed_ms": 610
+    },
+    {
+      "name": "Premier League official fixtures page",
+      "url": "https://www.premierleague.com/en/matches",
+      "requested_at_utc": "2026-11-27T13:43:30+00:00",
+      "http_status": 200,
+      "content_type": "text/html",
+      "bytes": 91285,
+      "sha256": "800a7e682b6717c40ce72b2cb10e8244c2e2d8d3647884309724746bd7cc7f8d",
+      "provider_http_date": "Fri, 27 Nov 2026 13:43:30 GMT",
+      "resolved_url": "https://www.premierleague.com/en/matches/premier-league/2026-27",
+      "observation": {
+        "page_title": "Premier League Fixtures, Results & Live Matches on TV Season 2026/27",
+        "format": "public HTML"
+      },
+      "completed_at_utc": "2026-11-27T13:43:32+00:00",
+      "elapsed_ms": 1921
+    },
+    {
+      "name": "OpenFootball 2024-25 Bundesliga archive",
+      "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2024-25/de.1.json",
+      "requested_at_utc": "2026-11-27T13:43:30+00:00",
+      "http_status": 200,
+      "content_type": "text/plain",
+      "bytes": 88232,
+      "sha256": "f473d6595e6c29ebedc08b09177aed6a6b2ff0fa8378b82f51dea469139f44c3",
+      "provider_http_date": "Fri, 27 Nov 2026 13:43:29 GMT",
+      "observation": {
+        "matches": 306,
+        "scored": 306
+      },
+      "completed_at_utc": "2026-11-27T13:43:31+00:00",
+      "elapsed_ms": 1297
+    }
+  ]
+}

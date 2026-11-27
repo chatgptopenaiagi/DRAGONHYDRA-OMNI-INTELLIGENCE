@@ -1,0 +1,52 @@
+{
+  "Bundesliga": {
+    "1899 Hoffenheim": "TSG 1899 Hoffenheim",
+    "Bayer Leverkusen": "Bayer 04 Leverkusen",
+    "Bayern München": "FC Bayern München",
+    "Bor. Mönchengladbach": "Borussia Mönchengladbach",
+    "Werder Bremen": "SV Werder Bremen"
+  },
+  "La Liga": {
+    "Club Atlético de Madrid": "Atlético Madrid",
+    "CD Alavés": "Deportivo Alavés",
+    "Espanyol Barcelona": "RCD Espanyol de Barcelona",
+    "RC Celta": "RC Celta de Vigo",
+    "Rayo Vallecano de Madrid": "Rayo Vallecano",
+    "Real Betis Balompié": "Real Betis",
+    "Real Madrid CF": "Real Madrid",
+    "Real Sociedad de Fútbol": "Real Sociedad",
+    "Real Valladolid CF": "Real Valladolid"
+  },
+  "Ligue 1": {
+    "AS Monaco FC": "AS Monaco",
+    "Olympique Marseille": "Olympique de Marseille",
+    "Paris Saint-Germain FC": "Paris Saint-Germain",
+    "RC Strasbourg": "RC Strasbourg Alsace",
+    "Racing Club de Lens": "RC Lens",
+    "Stade Rennais FC 1901": "Stade Rennais"
+  },
+  "Premier League": {
+    "Aston Villa FC": "Aston Villa",
+    "Brighton & Hove Albion FC": "Brighton & Hove Albion",
+    "Crystal Palace FC": "Crystal Palace",
+    "Leicester City FC": "Leicester City",
+    "Manchester City FC": "Manchester City",
+    "Manchester United FC": "Manchester United",
+    "Newcastle United FC": "Newcastle United",
+    "Norwich City FC": "Norwich City",
+    "Sheffield United FC": "Sheffield United",
+    "Tottenham Hotspur FC": "Tottenham Hotspur",
+    "West Ham United FC": "West Ham United",
+    "Wolverhampton Wanderers FC": "Wolverhampton Wanderers"
+  },
+  "Serie A": {
+    "Atalanta BC": "Atalanta",
+    "Bologna FC 1909": "Bologna FC",
+    "Hellas Verona FC": "Hellas Verona",
+    "FC Internazionale Milano": "Inter",
+    "Juventus FC": "Juventus",
+    "Lazio Roma": "SS Lazio",
+    "Sampdoria": "UC Sampdoria",
+    "Sassuolo Calcio": "US Sassuolo Calcio"
+  }
+}

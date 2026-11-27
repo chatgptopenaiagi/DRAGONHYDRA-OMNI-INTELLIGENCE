@@ -1,0 +1,82 @@
+{
+  "apk_bytes": 954971,
+  "apk_sha256": "e64a303596ab123b3ec6ba3a99e09de894025d6ed9106a9a965e67b4bd609d08",
+  "api": "37",
+  "abi": "x86_64",
+  "cold_activity_ms": 2253,
+  "idle_total_pss_kib": 19189,
+  "phone_size": "Physical size: 1080x2280",
+  "phone_density": "Physical density: 440",
+  "offline": {
+    "checks": [
+      "archive initialization and summary",
+      "1X2 market mathematics and persistence",
+      "two-team comparison",
+      "paginated results",
+      "mission UI, notebook and bookmark",
+      "20 native research workflows",
+      "CSV import, JSON deduplication, conflicting-score rejection",
+      "source URL and timestamp display",
+      "overview chart"
+    ],
+    "installed_app_bytes": 1097728,
+    "first_launch_data_bytes": 3858432,
+    "cache_bytes": 65536,
+    "archive": {
+      "matches": 12513,
+      "leagues": 5,
+      "first": "2018-08-10",
+      "latest": "2025-05-25",
+      "goals_per_match": 2.804
+    },
+    "mission_ids": [
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q04",
+      "Q05",
+      "Q06",
+      "Q07",
+      "Q08",
+      "Q09",
+      "Q10",
+      "Q11",
+      "Q12",
+      "Q13",
+      "Q14",
+      "Q15",
+      "Q16",
+      "Q17",
+      "Q18",
+      "Q19",
+      "Q20"
+    ]
+  },
+  "persistence": {
+    "checks": [
+      "saved fixture, calculation and bookmarked mission survived restart"
+    ]
+  },
+  "documents": {
+    "csv_imported_via_picker": true,
+    "report_json_exported_via_picker": true
+  },
+  "same_version_update": {
+    "checks": [
+      "saved fixture, calculation and bookmarked mission survived restart"
+    ]
+  },
+  "tablet": {
+    "checks": [
+      "tablet overview and team comparison"
+    ],
+    "smallest_width_dp": 914
+  },
+  "connected": {
+    "checks": [
+      "public OpenLigaDB HTTPS collection",
+      "provider observation saved"
+    ]
+  },
+  "uninstall": true
+}

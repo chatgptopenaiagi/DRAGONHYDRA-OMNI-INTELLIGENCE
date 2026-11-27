@@ -1,0 +1,102 @@
+[
+  {
+    "id": "Q01",
+    "title": "Global Football Intelligence",
+    "instruction": "Analyze tomorrow's football fixtures across available international leagues, retrieve historical results, compare available odds, calculate implied probabilities, evaluate statistical patterns, identify missing information and prepare an evidence-linked research report."
+  },
+  {
+    "id": "Q02",
+    "title": "Global Sporting Awareness",
+    "instruction": "Discover all sporting events scheduled for the next 24 hours across supported providers, classify them by sport, country, competition and starting time, collect available statistics and create a comprehensive chronological intelligence dashboard."
+  },
+  {
+    "id": "Q03",
+    "title": "Bookmaker Comparison",
+    "instruction": "Retrieve available odds for upcoming football matches from independent providers, normalize the odds formats, calculate bookmaker margins, compare implied probabilities, identify significant differences and document the sources and collection timestamps."
+  },
+  {
+    "id": "Q04",
+    "title": "Historical Team Performance",
+    "instruction": "Analyze the last 50 available matches of each team participating in tomorrow's football fixtures, calculate win, draw and loss frequencies, examine goal distributions, distinguish home and away performance and generate comparative statistical reports."
+  },
+  {
+    "id": "Q05",
+    "title": "Statistical Probability Research",
+    "instruction": "Calculate estimated home-win, draw and away-win probabilities for upcoming football matches using historical frequencies, Elo ratings and Poisson models where supported. Compare the results against available market probabilities and explain the limitations of each model."
+  },
+  {
+    "id": "Q06",
+    "title": "Odds Movement Intelligence",
+    "instruction": "Collect available opening and current odds for selected sporting events, calculate percentage changes, identify significant market movements, investigate documented events that might explain those movements and distinguish verified information from speculation."
+  },
+  {
+    "id": "Q07",
+    "title": "Mathematical Market Analysis",
+    "instruction": "Analyze available football betting markets, calculate overround, normalized probabilities and theoretical fair odds, compare mathematical results across providers and identify inconsistencies requiring further investigation."
+  },
+  {
+    "id": "Q08",
+    "title": "Football Goals Intelligence",
+    "instruction": "Investigate historical goal-scoring patterns for upcoming football matches, calculate average goals scored and conceded, analyze over/under frequencies, evaluate both-teams-to-score statistics and generate evidence-supported probability estimates."
+  },
+  {
+    "id": "Q09",
+    "title": "Live Sporting Awareness",
+    "instruction": "Monitor available live sporting events, collect score updates, detect changes in match status, compare independent information sources, identify delayed or contradictory observations and maintain a continuously updated intelligence report."
+  },
+  {
+    "id": "Q10",
+    "title": "Historical Pattern Discovery",
+    "instruction": "Search the complete available historical sports database for recurring statistical patterns across teams, leagues and seasons. Evaluate whether these patterns remain consistent over time and distinguish statistically meaningful relationships from random variation."
+  },
+  {
+    "id": "Q11",
+    "title": "Multisport Intelligence",
+    "instruction": "Analyze upcoming football, basketball, tennis, ice hockey and baseball events using available historical records, current information, mathematical calculations and sport-specific statistical models. Produce a unified comparative research dashboard."
+  },
+  {
+    "id": "Q12",
+    "title": "Team Form and Competitive Strength",
+    "instruction": "Evaluate the current form of teams participating in upcoming fixtures, investigate recent performances, strength of opponents, home advantage, rest periods and documented absences, and create evidence-linked comparative strength assessments."
+  },
+  {
+    "id": "Q13",
+    "title": "Statistical Model Competition",
+    "instruction": "Apply available statistical models to historical sporting datasets, compare their performance using Brier scores, logarithmic loss and calibration measurements, identify the strongest validated methods and document their weaknesses."
+  },
+  {
+    "id": "Q14",
+    "title": "Universal Historical Data Discovery",
+    "instruction": "Discover relevant CSV, JSON, XML, SQL, Excel and ZIP sports datasets across the authorized local computer resources, identify their contents, detect duplicates and inconsistencies, import supported records into PostgreSQL and generate a searchable knowledge inventory."
+  },
+  {
+    "id": "Q15",
+    "title": "Internet Source Intelligence",
+    "instruction": "Discover accessible sporting websites, APIs, RSS feeds and statistical archives. Evaluate their data coverage, freshness, reliability and consistency, compare their information against existing database records and recommend appropriate sources for continuous monitoring."
+  },
+  {
+    "id": "Q16",
+    "title": "Football League Comparative Research",
+    "instruction": "Compare available historical data across major international football leagues, analyze scoring frequencies, home advantage, draw percentages, result distributions and seasonal changes, and prepare a comprehensive scientific comparison."
+  },
+  {
+    "id": "Q17",
+    "title": "Historical Prediction Validation",
+    "instruction": "Reconstruct historical probability estimates using only information available before each sporting event, compare those estimates against actual results, measure predictive performance, identify potential overfitting and prevent future-information leakage."
+  },
+  {
+    "id": "Q18",
+    "title": "Sporting News and Information Correlation",
+    "instruction": "Collect recent sporting news, official team announcements, injury reports, lineup information and competition developments. Correlate documented information with upcoming fixtures and historical performance while clearly separating facts from AI interpretations."
+  },
+  {
+    "id": "Q19",
+    "title": "Autonomous Daily Intelligence Report",
+    "instruction": "Automatically generate a daily sporting intelligence report containing upcoming fixtures, recent results, live event status, available odds, mathematical calculations, statistical research, significant news, source conflicts and unresolved information gaps. Preserve the completed report in persistent memory."
+  },
+  {
+    "id": "Q20",
+    "title": "Universal Central Awareness Mission",
+    "instruction": "Activate all available and appropriate DRAGONHYDRA computational instruments, including local Qwen intelligence, PostgreSQL, Anaconda, mathematical engines, web scraping tools, sports APIs, historical datasets and optional OpenAI assistance.\n\nDiscover relevant sporting information, validate its authenticity and freshness, identify relationships between historical and current observations, perform mathematical and statistical analysis, investigate contradictions, generate evidence-linked conclusions, preserve newly acquired knowledge and present a comprehensive intelligence report through the Joomla portal."
+  }
+]

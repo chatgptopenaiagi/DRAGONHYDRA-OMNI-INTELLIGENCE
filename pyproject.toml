@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=65","wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dragonhydra-omni-intelligence"
+version = "0.4.0b1"
+description = "Evidence-linked sporting research and market mathematics with an offline SQLite archive."
+requires-python = ">=3.11"
+readme = "README.md"
+authors = [{name="DRAGONHYDRA Community"}]
+dependencies = []
+
+[project.scripts]
+dragonhydra = "dragonhydra.cli:main"
+
+[project.optional-dependencies]
+science = ["numpy>=1.24", "scipy>=1.10"]
+scraping = ["beautifulsoup4>=4.12"]
+postgres = ["psycopg[binary]>=3.1"]
+openai = ["openai>=1"]
+local-ai = ["ollama>=0.4"]
+visualization = ["matplotlib>=3.7"]
+
+[tool.setuptools]
+packages = ["dragonhydra"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+dragonhydra = ["assets/*.json","assets/*.sqlite3","ui/*"]
+
