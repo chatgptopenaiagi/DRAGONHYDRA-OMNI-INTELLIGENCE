@@ -52,9 +52,7 @@ if ($signature.Status -ne 'Valid' -or $signature.SignerCertificate.Subject -notl
     throw 'Test driver signature failed verification'
 }
 $name = 'DhQa' + [Guid]::NewGuid().ToString('N').Substring(0,9)
-$taskName = 'DRAGONHYDRA-Acceptance-' + $name
 $account = $null
-$scheduled = $false
 try {
     $password = [Convert]::ToBase64String([Security.Cryptography.RandomNumberGenerator]::GetBytes(32)) + '!Qa5'
     $secure = ConvertTo-SecureString $password -AsPlainText -Force
@@ -72,31 +70,18 @@ try {
     & icacls.exe $Root /grant ("*" + $sid + ':(OI)(CI)M') | Out-Null
     if ($LASTEXITCODE) { throw 'Could not grant the test account access to the acceptance directory' }
     $argsForChild = '-NoProfile -NonInteractive -WindowStyle Hidden -File "' + $script + '" -Root "' + $Root + '" -Child'
-    $action = New-ScheduledTaskAction -Execute (Get-Command pwsh).Source -Argument $argsForChild -WorkingDirectory $Root
-    $settings = New-ScheduledTaskSettingsSet -ExecutionTimeLimit (New-TimeSpan -Minutes 7) -AllowStartIfOnBatteries
-    Register-ScheduledTask -TaskName $taskName -Action $action -User "$env:COMPUTERNAME\$name" -Password $password -RunLevel Limited -Settings $settings | Out-Null
-    $scheduled = $true
+    $credential = [PSCredential]::new("$env:COMPUTERNAME\$name",$secure)
     $password = $null
-    $secure.Dispose()
-    Start-ScheduledTask -TaskName $taskName
-    $deadline = (Get-Date).AddMinutes(7)
-    do {
-        Start-Sleep -Seconds 3
-        $state = Get-ScheduledTask -TaskName $taskName
-        $info = Get-ScheduledTaskInfo -TaskName $taskName
-        if ($info.LastRunTime.Year -ge 2025 -and $state.State -ne 'Running') { break }
-    } while ((Get-Date) -lt $deadline)
+    $driver = Start-Process -FilePath (Get-Command pwsh).Source -ArgumentList $argsForChild -Credential $credential -LoadUserProfile -WorkingDirectory $Root -WindowStyle Hidden -PassThru
+    if (!$driver.WaitForExit(240000)) { throw 'The standard-user process exceeded its four-minute time limit' }
     if (!(Test-Path -LiteralPath (Join-Path $Root 'result.json'))) {
         if (Test-Path -LiteralPath (Join-Path $Root 'failure.txt')) { Get-Content (Join-Path $Root 'failure.txt') }
         if (Test-Path -LiteralPath (Join-Path $Root 'driver-errors.txt')) { Get-Content (Join-Path $Root 'driver-errors.txt') }
-        throw "Standard account did not finish the suite. Task status $($info.LastTaskResult)"
+        throw "Standard-user driver exited with code $($driver.ExitCode)"
     }
     Get-Content -Raw -LiteralPath (Join-Path $Root 'result.json')
 } finally {
-    if ($scheduled) {
-        if ((Get-ScheduledTask -TaskName $taskName).State -eq 'Running') { Stop-ScheduledTask -TaskName $taskName }
-        Unregister-ScheduledTask -TaskName $taskName -Confirm:$false
-    }
+    if ($secure) { $secure.Dispose() }
     if ($account -and (Get-LocalUser -Name $name).SID -eq $account.SID) {
         Remove-LocalUser -SID $account.SID
     }
