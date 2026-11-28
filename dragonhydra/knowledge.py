@@ -113,12 +113,19 @@ def propose(question,domain="",params=None,method=None):
     question=bounded_text(question,"research question",3000)
     q=question.casefold();p=dict(params or {})
     if set(p)-CONFIG:raise ValueError("Unknown research parameter")
+    # Identify an estimand before binding the question to a numerical method.
+    carbon=any(w in q for w in ("co2","co₂","carbon dioxide"))
+    named_station="mauna loa" in q
+    rest=any(w in q for w in ("rest","recovery","recover")) and any(w in q for w in ("score","goal"))
+    over=any(w in q for w in ("over 1.5","over 1,5","s01"))
+    unsupported=bool(re.search(r"\b(?:conced\w*|cards?|corners?|injur\w*|temperature|weather|rain|wind|methane|global|forecast\w*|profit\w*|odds|wager\w*)\b",q))
     if method is None:
-        if any(w in q for w in ("co2","co₂","carbon dioxide")) and ("mauna loa" in q or domain=="climate"):method="co2"
-        elif ("rest" in q or "recovery" in q or "recover" in q) and ("score" in q or "goal" in q):method="recovery"
-        elif ("over 1.5" in q or "over 1,5" in q or "s01" in q):
-            method="evolution" if any(w in q for w in ("change","drift","evol","stability","seasonal")) else "over15"
+        if carbon and named_station:method="co2"
+        elif rest:method="recovery"
+        elif over:method="evolution" if any(w in q for w in ("change","drift","evol","stability","seasonal")) else "over15"
         else:method="insufficient"
+    if unsupported or method=="co2" and not (carbon and named_station) or method=="recovery" and not rest or method in ("over15","evolution") and not over:
+        method="insufficient"
     if method not in METHODS:raise ValueError("Unregistered method")
     selected=domain or METHODS[method]
     if selected not in DOMAINS:raise ValueError("Unregistered domain")

@@ -1,10 +1,10 @@
 {
   "digests": {
-    "DRAGONHYDRA-OMNI-Offline-HTML.zip": "21b8a567ba34cb089cea18ab1f6275ab22c2f074be11d7513b2d11b73dbe78ca",
-    "dragonhydra_omni_intelligence-0.6.0b1-py3-none-any.whl": "21b8a567ba34cb089cea18ab1f6275ab22c2f074be11d7513b2d11b73dbe78ca",
-    "DRAGONHYDRA-OMNI-Android.apk": "21b8a567ba34cb089cea18ab1f6275ab22c2f074be11d7513b2d11b73dbe78ca",
-    "DRAGONHYDRA-OMNI-SQLite.zip": "21b8a567ba34cb089cea18ab1f6275ab22c2f074be11d7513b2d11b73dbe78ca",
-    "wheel_native": "21b8a567ba34cb089cea18ab1f6275ab22c2f074be11d7513b2d11b73dbe78ca"
+    "DRAGONHYDRA-OMNI-Offline-HTML.zip": "e7f12c5ba8da4ce2eb3ec1f96d7082177d420b3f21b6ea75e7e27bb15d419f56",
+    "dragonhydra_omni_intelligence-0.6.0b1-py3-none-any.whl": "e7f12c5ba8da4ce2eb3ec1f96d7082177d420b3f21b6ea75e7e27bb15d419f56",
+    "DRAGONHYDRA-OMNI-Android.apk": "e7f12c5ba8da4ce2eb3ec1f96d7082177d420b3f21b6ea75e7e27bb15d419f56",
+    "DRAGONHYDRA-OMNI-SQLite.zip": "e7f12c5ba8da4ce2eb3ec1f96d7082177d420b3f21b6ea75e7e27bb15d419f56",
+    "wheel_native": "e7f12c5ba8da4ce2eb3ec1f96d7082177d420b3f21b6ea75e7e27bb15d419f56"
   },
   "integrity": "ok",
   "foreign_key_errors": 0

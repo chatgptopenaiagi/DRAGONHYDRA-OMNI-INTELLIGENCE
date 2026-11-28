@@ -8,7 +8,7 @@ from pathlib import Path
 
 from .knowledge import (ASSETS,CARBON,DOMAINS,FOUNDATION,KTOOLS,RECOVERY,STATES,bounded_text,clock,dashboard,digest,
     entries,export_report,ident,inspect_entry,investigate,object_row,pack,propose,public_claims,save_plan,write_entry)
-from .knowledge_memory import builtin_entry,execute_plan,portable,restore
+from .knowledge_memory import builtin_entry,dataset_matches,execute_plan,portable,restore
 
 
 def import_dataset(db,row):
@@ -111,7 +111,7 @@ def command(db,games,action,request):
             count=db.execute("SELECT count(*) FROM knowledge_queue WHERE state IN ('QUEUED','RUNNING','PAUSED')").fetchone()[0]
             for key,raw in db.execute("SELECT entry,body FROM research_plans ORDER BY id").fetchall():
                 plan=json.loads(raw)
-                if plan["method"].startswith("archived-"):continue
+                if plan["method"].startswith("archived-") or plan["method"]=="insufficient" or not dataset_matches(plan,request["dataset"]):continue
                 if plan["domain"]!=request["dataset"]["domain"] or count>=32 or plan["parameters"].get("dataset"):continue
                 params=plan["parameters"]|{"dataset":r["dataset_id"],"analysis_type":"exploratory"}
                 proposal=propose(plan["question"],plan["domain"],params,plan["method"])

@@ -21,6 +21,14 @@ def builtin_entry(key,title,domain,claim,source,author,formula,tools,status="UNT
                 instruments=tools,status=status)
 
 
+def dataset_matches(plan,dataset):
+    if dataset["domain"]!=plan["domain"]:return False
+    if plan["method"]=="co2":
+        station=" ".join(dataset.get("entity","").lower().split())
+        return station in {"mauna loa","mauna loa observatory","mauna loa observatory series","mlo"} and dataset.get("unit")=="ppm"
+    return True
+
+
 def dataset_record(dataset):
     return dict(id=dataset["id"],domain=dataset["domain"],title=dataset["title"],unit=dataset["unit"],entity=dataset["entity"],
                 url=dataset["url"],sha256=dataset["sha256"],collected_at=dataset["collected_at"],n=len(dataset["rows"]))
@@ -143,12 +151,14 @@ def execute_plan(db,pid,games,force=False,climate_data=None):
     cl=climate_data or read("noaa-annual.json")
     imported=None
     source_error=None
+    incompatible_population=False
     if p.get("dataset") in ("league-archive","noaa-mlo-annual") and p["dataset"]!=plan.get("required_dataset"):
         source_error="Dataset domain does not match the registered method"
     if p.get("dataset") not in (None,"league-archive","noaa-mlo-annual"):
         imported=object_row(db.execute("SELECT body FROM dataset_versions WHERE id=?",(p["dataset"],)).fetchone())
         if not imported or imported["domain"]!=plan["domain"] or "rows" not in imported:
             imported=None;source_error="Unavailable dataset version"
+        elif not dataset_matches(plan,imported):incompatible_population=True
         elif imported["domain"]=="sports":games=imported["rows"]
         else:cl=imported
     source=dataset_record(cl) if plan["domain"]=="climate" else {"id":"league-archive","sha256":football_hash(games),"domain":"sports","n":len(games)}
@@ -171,7 +181,9 @@ def execute_plan(db,pid,games,force=False,climate_data=None):
         try:
             if source_error:raise ValueError(source_error)
             selected=[g for g in games if not p.get("league") or g[1]==p["league"]]
-            if method=="co2":
+            if incompatible_population:
+                result={"n":0,"classification":"INSUFFICIENT EVIDENCE","missing":"Dataset entity does not match the plan population"}
+            elif method=="co2":
                 result=climate(cl["rows"],p)
             elif method=="recovery":
                 result=recovery(selected,p)
@@ -192,7 +204,9 @@ def execute_plan(db,pid,games,force=False,climate_data=None):
             if method=="over15":
                 report.update(baseline=result["overall"]["baseline"],effect_size=result["overall"]["difference"],uncertainty=result["cluster"],
                     missing_information=["No archived eligible Over 1.5 prices."],replication_of="mission013-primary" if not p.get("filters") and not p.get("league") and p["start"]<="2015-01-01" and p["end"]>="2025-05-25" and source["sha256"]==db.execute("SELECT digest FROM dataset_versions WHERE id='league-archive'").fetchone()[0] else None)
-            if method=="insufficient":report["missing_information"]=[result["missing"]]
+            if method=="insufficient" or incompatible_population:
+                report.update(missing_information=[result["missing"]],conclusion=result["missing"])
+            if imported:report["data_sources"]=[imported["id"]]
         except (ValueError,TypeError,KeyError,ArithmeticError,IndexError) as exc:
             report=make_report(key,version,plan,{},source["sha256"],time.perf_counter()-t)
             report.update(state="FAILED",classification="INSUFFICIENT EVIDENCE",conclusion=str(exc),missing_information=["The recorded plan could not be executed"])

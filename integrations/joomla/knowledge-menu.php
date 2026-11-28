@@ -6,7 +6,7 @@ use Joomla\Database\DatabaseInterface;
 if (PHP_SAPI !== 'cli' || $argc !== 4) exit(2);
 [$script, $site, $url, $mode] = $argv;
 if (!in_array($mode, ['--stage', '--apply', '--inspect'], true) ||
-    !preg_match('~^/(?:[a-zA-Z0-9_-]+/)*media/dragonhydra-knowledge-060/knowledge\.html$~D', $url)) exit(2);
+    !preg_match('~^/(?:[a-zA-Z0-9_-]+/)*media/dragonhydra-knowledge-060(?:-[a-z0-9]{1,16})?/knowledge\.html$~D', $url)) exit(2);
 define('_JEXEC', 1);
 define('JPATH_BASE', realpath($site));
 require JPATH_BASE.'/includes/defines.php';
