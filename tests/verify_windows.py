@@ -41,9 +41,14 @@ def serve(exe, root):
         report=post("run",{"mission":"Q20"})
         assert report["historical_matches"]==12514
         assert json.loads(get("api/report/"+str(report["report_id"])))["mission"]=="Q20"
+        assert len(json.loads(get("api/state"))["missions"])==45
+        assert b"Scientific Strategy Laboratory" in get("lab/science.html")
+        scientific=post("run",{"mission":"S09"})
+        assert scientific["sample_size"]==17992
+        assert scientific["findings"]["home_clean_sheets"]>=1
         post("stop",{})
         assert proc.wait(timeout=20)==0
-        return {"started":True,"startup_ms":elapsed,"original_matches":12513,"added":1,"saved_and_loaded":"Q20","stopped":True}
+        return {"started":True,"startup_ms":elapsed,"original_matches":12513,"added":1,"saved_and_loaded":"Q20","scientific_run":"S09","stopped":True}
     finally:
         if proc.poll() is None:proc.terminate();proc.wait(timeout=10)
 

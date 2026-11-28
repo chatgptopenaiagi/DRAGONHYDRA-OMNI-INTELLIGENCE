@@ -5,7 +5,7 @@ from pathlib import Path
 import sqlite3
 import sys
 
-from . import MISSIONS, __version__, calculate_market, connect, history, import_results, run_mission, save_quote, sources, status
+from . import INSTRUMENTS, STRATEGIES, run_strategy, import_observations, MISSIONS, __version__, calculate_market, connect, history, import_results, run_mission, save_quote, sources, status
 from .desktop import serve
 from .network import collect, interpret
 from .store import MAX_FILE
@@ -27,11 +27,15 @@ def main(argv=None):
     missions = commands.add_parser("missions").add_subparsers(dest="action",required=True)
     missions.add_parser("list")
     run = missions.add_parser("run")
-    run.add_argument("id",choices=MISSIONS)
+    run.add_argument("id",choices=INSTRUMENTS)
     run.add_argument("--team")
     run.add_argument("--league")
     run.add_argument("--connected",action="store_true")
     run.add_argument("--output",type=Path)
+    run.add_argument("--parameters",type=json.loads,default={})
+    run.add_argument("--details",action="store_true")
+    observation=commands.add_parser("observations",help="Import cited strategy observations from a JSON array")
+    observation.add_argument("file",type=Path)
     commands.add_parser("database").add_subparsers(dest="action",required=True).add_parser("status")
     src = commands.add_parser("sources").add_subparsers(dest="action",required=True)
     src.add_parser("status")
@@ -61,12 +65,16 @@ def main(argv=None):
             result = calculate_market({"market":"two-way" if len(prices)==2 else "1X2",
                                        "format":args.format,"prices":dict(zip(names,prices,strict=True))})
         elif args.cmd=="missions" and args.action=="list":
-            result = MISSIONS
+            result = INSTRUMENTS
         elif args.cmd=="sources" and args.action=="collect":
             result = collect(args.provider)
         else:
             with connect() as db:
-                if args.cmd=="missions":
+                if args.cmd=="observations":
+                    result = import_observations(db,json.loads(args.file.read_text(encoding="utf-8-sig")))
+                elif args.cmd=="missions" and args.id in STRATEGIES:
+                    result = run_strategy(db,args.id,league=args.league,params=args.parameters,details=args.details)
+                elif args.cmd=="missions":
                     result = run_mission(db,args.id,team=args.team,league=args.league,connected=args.connected)
                 elif args.cmd=="database":
                     result = status(db)

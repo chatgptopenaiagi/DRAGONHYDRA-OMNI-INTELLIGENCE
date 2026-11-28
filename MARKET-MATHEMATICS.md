@@ -1,0 +1,7 @@
+# Market mathematics
+
+For decimal price d, raw implied probability is 1/d and expected net per virtual unit is p × d − 1. For exhaustive mutually exclusive selections, overround is Σ(1/dᵢ) − 1. Proportional normalization divides each raw probability by their sum. American +150 and fractional 3/2 both represent decimal 2.5. The independent probability estimate and its interval determine the EV sensitivity range.
+
+S03 requires the same fixture, kickoff, line, period, settlement and observation instant across providers. S04 requires a documented closing quote within the same provider and source series. Price CLV is recorded decimal divided by closing decimal minus one. No-margin probability movement is closing normalized probability minus earlier normalized probability. S17 retains intermediate observations and their clocks. S18 brackets a documented announcement with successive observed prices. The true change time may lie anywhere within an observation interval.
+
+DNB and AH 0 refund on a draw. For a selected side, double chance covering that side or draw and AH +0.5 have identical regulation coverage. Home or away has different settlement. Cash-out examples deduct explicit commissions and fees. Synthetic accumulators require a complete joint law if event independence does not hold. S16 enumerates system outcomes and reports variance and virtual payout distributions. S23 treats its example as cash-convertible credit with explicit qualification assumptions. These results depend on the provided terms.

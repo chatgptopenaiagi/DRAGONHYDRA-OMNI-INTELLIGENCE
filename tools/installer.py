@@ -2,7 +2,7 @@
 import argparse,hashlib,json,os,shutil,subprocess,sys,tempfile,time,zipfile
 from pathlib import Path
 
-OWNER='DRAGONHYDRA-OMNI-Community';VERSION='0.4.0-beta.1';KEY=r'Software\Microsoft\Windows\CurrentVersion\Uninstall\DRAGONHYDRA-OMNI-Community';ISOLATED=False;SHORTCUT='DRAGONHYDRA OMNI Community.lnk'
+OWNER='DRAGONHYDRA-OMNI-Community';VERSION='0.5.0-beta.1';KEY=r'Software\Microsoft\Windows\CurrentVersion\Uninstall\DRAGONHYDRA-OMNI-Community';ISOLATED=False;SHORTCUT='DRAGONHYDRA OMNI Community.lnk'
 
 def registration_scope(target,isolated=False):
     global KEY,ISOLATED,SHORTCUT

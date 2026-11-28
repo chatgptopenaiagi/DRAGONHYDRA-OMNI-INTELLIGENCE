@@ -3,6 +3,10 @@ from .store import connect, import_results, sources, status, history
 from .market_analysis import calculate_market
 from .research import MISSIONS, run_mission, save_quote
 
-__version__ = "0.4.0b1"
-__all__ = ["connect","import_results","sources","status","history","calculate_market","MISSIONS","run_mission","save_quote"]
+from .strategy_lab import STRATEGIES
+from .strategy_store import run_strategy, import_observations, mirror_postgres
+
+INSTRUMENTS = MISSIONS | {k:v["title"] for k,v in STRATEGIES.items()}
+__version__ = "0.5.0b1"
+__all__ = ["connect","import_results","sources","status","history","calculate_market","MISSIONS","run_mission","save_quote","STRATEGIES","INSTRUMENTS","run_strategy","import_observations","mirror_postgres"]
 

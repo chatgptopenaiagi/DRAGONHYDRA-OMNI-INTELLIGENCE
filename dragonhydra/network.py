@@ -8,7 +8,7 @@ from urllib.request import Request, urlopen, build_opener, HTTPRedirectHandler
 from xml.etree import ElementTree
 from .store import now
 
-AGENT = "Dragonhydra-Community/0.4 (+sports-research)"
+AGENT = "Dragonhydra-Strategy/0.5 (+sports-research)"
 LIMIT = 2_000_000
 OPENLIGA = "https://api.openligadb.de/getmatchdata/bl1"
 BBC = "https://feeds.bbci.co.uk/sport/football/rss.xml"

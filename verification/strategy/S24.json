@@ -1,0 +1,13 @@
+{
+  "instrument": "S24",
+  "release": "v0.5.0-beta.1",
+  "tested_at": "2026-11-28T08:22:41.175473+00:00",
+  "test": "test_strategy.Scientific.test_S24",
+  "software_acceptance": "PASS",
+  "seconds": 0.1909,
+  "verification_scope": "Synthetic numerical/input case or pinned archive assertion; see named executable test",
+  "experiment_basis": "synthetic example",
+  "historical_classification": "INCONCLUSIVE",
+  "reported_sample": 80,
+  "missing": []
+}

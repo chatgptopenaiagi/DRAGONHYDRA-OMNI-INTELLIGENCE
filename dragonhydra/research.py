@@ -8,6 +8,8 @@ from .market_analysis import calculate_market
 from .mission_stats import ratings, summarize, wilson
 from .season_models import fit, score
 from .network import collect
+from .strategy_lab import STRATEGIES
+from .strategy_store import run_strategy
 from .store import ASSETS, now, sources, status
 
 REGISTRY = json.loads((ASSETS / "missions.json").read_text(encoding="utf-8"))["missions"]
@@ -82,6 +84,8 @@ def evaluate(db, league=None):
 
 def run_mission(db, mission="Q20", *, team=None, league=None, connected=False, persist=True):
     key = mission.upper()
+    if key in STRATEGIES:
+        return run_strategy(db,key,league=league,persist=persist)
     if key not in MISSIONS:
         raise ValueError("Choose a mission Q01 through Q20")
     if league and not db.execute("SELECT 1 FROM games WHERE league=? LIMIT 1",(league,)).fetchone():

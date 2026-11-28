@@ -26,3 +26,7 @@ Follow [Android build and signing](ANDROID-GUIDE.md), [archive reproduction](SQL
 
 Source and release packages use selected tracked files. Use the release's BUILD-MANIFEST.json, VERIFICATION.json and SHA256SUMS.txt to identify the published build. Python wheels and native executables can carry toolchain-dependent build timestamps.
 
+
+## Scientific release
+
+Use `python tools/build_strategy_data.py --cache PATH` to rebuild the scientific supplement and `python tools/published_experiments.py` to reproduce the packaged reports. Use `npm pack pyodide@0.27.7` and `python tools/build_science_web.py PATH_TO_TARBALL` to reproduce the offline worker from the Python modules. The pinned npm tarball has SHA-256 `89d5d952675eb08e11286e52c7238f1248ce71726e896db9703e73bef23dc343`. Run `python tools/verify_strategy_evidence.py` and `python tests/browser_strategy.py --browser BROWSER_PATH`. Copy both test_*.py files for installed-wheel verification.

@@ -1,0 +1,15 @@
+{
+  "instrument": "S04",
+  "release": "v0.5.0-beta.1",
+  "tested_at": "2026-11-28T08:22:35.819312+00:00",
+  "test": "test_strategy.Scientific.test_S04",
+  "software_acceptance": "PASS",
+  "seconds": 0.5442,
+  "verification_scope": "Synthetic numerical/input case or pinned archive assertion; see named executable test",
+  "experiment_basis": "historical",
+  "historical_classification": "INSUFFICIENT DATA",
+  "reported_sample": 0,
+  "missing": [
+    "No eligible comparisons with the required inputs: Comparable recorded and cited closing prices"
+  ]
+}

@@ -19,7 +19,7 @@ final class Network {
             connection.setConnectTimeout(7000);
             connection.setReadTimeout(12000);
             connection.setRequestProperty("Accept","application/json");
-            connection.setRequestProperty("User-Agent","DragonhydraOmniCommunity/0.4.0 Android");
+            connection.setRequestProperty("User-Agent","DragonhydraOmniStrategy/0.5.0 Android");
             if(body!=null) {
                 connection.setRequestMethod("POST");
                 connection.setDoOutput(true);

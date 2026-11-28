@@ -34,6 +34,33 @@ public final class Acceptance extends Instrumentation {
     void see(String wanted)throws Exception{for(int i=0;i<100;i++){if(text().contains(wanted))return;Thread.sleep(80);}throw new AssertionError("Missing "+wanted+" in "+text());}
     void tap(String title)throws Exception {for(int i=0;i<80;i++){for(View v:views())if(v instanceof Button&&((Button)v).getText().toString().equals(title)){runOnMainSync(v::performClick);return;}Thread.sleep(80);}throw new AssertionError("Missing button "+title);}
     static String trimError(Throwable t){while(t.getCause()!=null)t=t.getCause();return t.toString();}
+    String js(android.webkit.WebView web,String expression)throws Exception {
+        final java.util.concurrent.CountDownLatch done=new java.util.concurrent.CountDownLatch(1);
+        final String[] value={""};
+        runOnMainSync(()->web.evaluateJavascript(expression,v->{value[0]=v;done.countDown();}));
+        if(!done.await(12,java.util.concurrent.TimeUnit.SECONDS))throw new AssertionError("WebView timeout");
+        return value[0];
+    }
+    void science(JSONArray checks)throws Exception {
+        Intent launch=new Intent().setClassName(PKG,PKG+".ScienceActivity").addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+        Activity lab=startActivitySync(launch);
+        Field field=lab.getClass().getDeclaredField("web");field.setAccessible(true);
+        android.webkit.WebView web=(android.webkit.WebView)field.get(lab);
+        String count="";
+        for(int i=0;i<180 && !count.equals("25");i++){Thread.sleep(250);count=js(web,"document.querySelectorAll('#instrument option').length");}
+        require(count.equals("25"),"Scientific menu "+count);
+        js(web,"document.querySelector('#execute').click()");
+        String output="";
+        for(int i=0;i<400;i++){
+            Thread.sleep(300);
+            output=js(web,"document.querySelector('#status').textContent");
+            if(output.contains("Research complete") || output.contains("Error"))break;
+        }
+        require(output.contains("Research complete"),output);
+        require(js(web,"JSON.parse(document.querySelector('#results').textContent).periods.test.qualifying.successes").equals("253"),"Android held-out calculation");
+        checks.put("25-instrument menu; offline S01 executed, persisted and reproduced 253 held-out successes");
+        runOnMainSync(lab::finish);
+    }
     @Override public void onStart(){
         Bundle result=new Bundle();
         try{
@@ -64,6 +91,7 @@ public final class Acceptance extends Instrumentation {
                 checks.put("CSV import, JSON deduplication, conflicting-score rejection");
                 tap("Sources");see("https://");checks.put("source URL and timestamp display");
                 tap("Overview");see("Average goals by league");checks.put("overview chart");
+                science(checks);
             } else if(stage.equals("persist")){
                 tap("Notebook");see("★  Q20");see("Market calculation");tap("Results");
                 JSONArray rows=(JSONArray)invoke(k,"search",new Class<?>[]{String.class,String.class,int.class},"Test, United","QA",0);

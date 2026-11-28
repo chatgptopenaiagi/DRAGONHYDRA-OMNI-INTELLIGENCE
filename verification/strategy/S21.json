@@ -1,0 +1,15 @@
+{
+  "instrument": "S21",
+  "release": "v0.5.0-beta.1",
+  "tested_at": "2026-11-28T08:22:40.625295+00:00",
+  "test": "test_strategy.Scientific.test_S21",
+  "software_acceptance": "PASS",
+  "seconds": 0.1942,
+  "verification_scope": "Synthetic numerical/input case or pinned archive assertion; see named executable test",
+  "experiment_basis": "historical",
+  "historical_classification": "INSUFFICIENT DATA",
+  "reported_sample": 0,
+  "missing": [
+    "No eligible comparisons with the required inputs: Equivalent pre-match 1X2 prices, goals and corner events"
+  ]
+}

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scientific Strategy Laboratory · DRAGONHYDRA OMNI</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="science.css">
+<script defer src="data.js"></script><script defer src="supplement.js"></script><script defer src="published.js"></script>
+<script defer src="science-engine.js"></script><script defer src="science.js"></script></head>
+<body><header class="mast"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><div><span class="wordmark">DRAGONHYDRA <b>OMNI</b></span><small>STRATEGY INTELLIGENCE</small></div></div><a href="index.html">Research desk</a></header>
+<main><div class="pagehead"><div><h1>Scientific Strategy Laboratory</h1><p id="inventory"></p></div></div>
+<div class="lab-grid"><section class="card controls"><label>Research instrument<select id="instrument"></select></label>
+<label>Competition<select id="scope"><option value="">All competitions</option></select></label>
+<h2 id="title"></h2><p id="hypothesis"></p><details><summary>View mathematical formula</summary><p id="formula"></p></details>
+<details><summary>Inspect source data</summary><p id="required"></p><p id="availability"></p><div id="sources"></div><label>Evidence document<select id="source-list"></select></label><pre id="source-detail"></pre></details>
+<details><summary>Parameters and cited observations</summary><label>Parameters (JSON object)<textarea id="params" rows="6">{}</textarea></label>
+<label>Import observation file<input type="file" accept=".json" id="import"></label><p>JSON array of referenced quote, news, manager, rule, environment or virtual ledger records. Imports stay on this device.</p></details>
+<div class="actions"><button class="solid" id="execute">Execute research</button><button id="backtest">Run historical backtest</button><button id="models">Compare models</button><button id="all">Execute all available research instruments</button><button disabled id="stop">Stop research</button></div>
+<p id="status" role="status"></p></section>
+<section class="card"><div class="cardhead"><h2>Statistical results</h2><button id="history">View research history</button></div>
+<p id="provenance"></p><div id="metrics" class="metrics"></div><p id="verdict"></p><div id="chart"></div><p id="caption"></p>
+<details open><summary>Method and limitations</summary><p id="method"></p></details>
+<details><summary>View statistical results</summary><pre id="results"></pre></details>
+<div class="actions"><button id="export">Export report</button><button id="observations" hidden>Export fixture observations</button></div>
+<div id="history-list"></div></section></div><footer><img width="120" src="statsbomb.png" alt="StatsBomb"><span>Tournament event data from StatsBomb Open Data. League scores from OpenFootball.</span></footer></main></body></html>
+

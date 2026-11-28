@@ -26,7 +26,7 @@ args.out.mkdir(parents=True, exist_ok=True)
 
 def adb(*parts):
     command = ["adb", "-P", str(args.adb_port), "-s", args.serial, *map(str, parts)]
-    return subprocess.check_output(command, encoding="utf-8", errors="replace", timeout=90)
+    return subprocess.check_output(command, encoding="utf-8", errors="replace", timeout=240)
 
 
 def sh(*parts):
@@ -51,6 +51,13 @@ def find(title, attempts=5):
     last = []
     for _ in range(attempts):
         last = tree()
+        labels={node.get("text","") for node in last}
+        if "System UI isn't responding" in labels:
+            wait=next((node for node in last if node.get("resource-id")=="android:id/aerr_wait"),None)
+            if wait is not None:
+                x1,y1,x2,y2=map(int,re.findall(r"\d+",wait.get("bounds")))
+                sh("input","tap",str((x1+x2)//2),str((y1+y2)//2))
+                continue
         for node in last:
             if title.casefold() in [node.get(k, "").casefold() for k in ("text", "content-desc")]:
                 return node

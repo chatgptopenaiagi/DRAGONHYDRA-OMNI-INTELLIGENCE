@@ -98,6 +98,7 @@ public final class MainActivity extends Activity {
             label(panel,s.getString("first")+"  —  "+s.getString("latest")+"  ·  "+s.getInt("leagues")+" leagues",16,false);
             button(panel,"Explore match results",()->screen(1));
             button(panel,"Run a research mission",()->screen(3));
+            button(panel,"Scientific Strategy Laboratory",()->startActivity(new Intent(this,ScienceActivity.class)));
             label(panel,"Average goals by league",20,true);
             job(()->k.rows(MissionLab.LEAGUES),rows->{for(int i=0;i<rows.length();i++){
                 JSONObject r=rows.getJSONObject(i);String league=r.getString("league");double value=r.getDouble("goals_per_match");

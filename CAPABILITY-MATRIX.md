@@ -1,20 +1,14 @@
-# Platform capabilities
+# Scientific edition capability matrix
 
-| Function | Windows notebook and Python | Browser / offline HTML / Pages | Android |
+| Capability | Windows, Python, portable server | Offline browser and Pages | Android |
 |---|---|---|---|
-| Historical football | 12,513 fixtures, five leagues | Same public archive | Same public archive |
-| Local storage | SQLite research notebook | Browser local storage; archive is static JavaScript | App-private SQLite |
-| Twenty missions | Q01–Q20, scoped research, report history | Q01–Q20, scoped research, bookmarks | Q01–Q20, native controls, bookmarks |
-| Historical exploration | Interactive playground plus Python queries | Charts, scope, search, comparison | Search, league chart, team comparison |
-| Mathematics | Decimal market engine; chart and conversion tools | Three-way comparisons and conversions | Native full-time 1X2 conversion and normalization |
-| Model evaluation | Uniform, frequency, Elo, Poisson; chronological league-season holdout | Chronological baseline comparison | Chronological home-win baselines |
-| Market evidence | User-recorded event/book/time/source price sets | Two manually entered scenario sets | User-entered calculator prices; mission gaps for book histories |
-| Connected collection | ESPN football/NBA, OpenLigaDB, BBC RSS | OpenLigaDB when browser/network permits | OpenLigaDB over HTTPS |
-| Imports and export | Local UTF-8 CSV/JSON to SQLite; JSON reports | CSV/JSON import; JSON download | CSV/JSON via document picker; JSON reports |
-| AI | Compatible chat, OpenAI or Ollama endpoints on demand | Available through local notebook on desktop | User-configured HTTPS Ollama |
-| Deployment | Windows x64 standalone; Python 3.11+ wheel | Static files and modern JavaScript browser | Universal pure Java/Dalvik bytecode; API 26+ |
+| Original Q01–Q20 | Python notebook and API | Browser methods and notebook | Native Java and SQLite |
+| Scientific S01–S25 | Native Python and bundled browser worker | Bundled CPython 3.12 WebAssembly worker | Same offline engine in local WebView |
+| Sources and full historical S01 evidence | SQLite tables, exported JSON | Source panel and full fixture export | Source panel and document export |
+| Local persistence | SQLite, plus separate browser history | IndexedDB per origin | WebView storage plus native Q notebook |
+| Input and report export | CLI, Python, JSON files | JSON import and report download | Operating-system document picker |
+| PostgreSQL | Optional psycopg mirror into a dedicated schema | Unavailable | Unavailable |
+| Report interpretation | Existing explicit endpoint selection | Deterministic computation | Native Q interpretation and deterministic scientific worker |
+| External credentials for offline research | None | None | None |
 
-The portable Windows web edition runs the desktop notebook. Browser research history in that playground and the desktop SQLite notebook have distinct storage. Saved reports show input coverage and information gaps for feeds, news associations, cross-sport history or quotes.
-
-The Android release passed x86_64 emulator tests on API 37. Physical ARM64 execution and minimum-version device behavior remain unverified. Live billable model inference remains unverified. See [engineering results](ENGINEERING-REPORT.md) and [source coverage](SOURCES.md).
-
+On the desktop, work done in the web worker stays in the browser profile. Use the notebook mission selector or CLI to persist into SQLite. Browser history depends on the browser retaining site data. Scientific registry and full Q registry share the Python dispatch. Viewport checks cover a 390-pixel phone and desktop layouts. Android testing uses an x86-64 emulator. The source wheel supports Python 3.11+.

@@ -1,12 +1,9 @@
-# Known limitations
+# Tested scope and limitations
 
-- The bundled historical archive ends in May 2025 and covers five men's top-flight football leagues. Missing final scores are excluded. The 2019–20 French season was curtailed. Historical bookmaker quotes and personal research are absent.
-- ESPN, OpenLigaDB and RSS availability, fixture coverage and update delay vary. Empty lists and failures are recorded as gaps. Basketball collection is limited to the selected NBA scoreboard. TheSportsDB and official league pages were investigated separately. [Provider checks](SOURCES.md)
-- Probabilities inferred from prices and historical frequencies carry assumptions. An independent-Poisson model omits within-match dependencies. Holdout measurements describe their tested period.
-- Browsers can clear storage or restrict file-origin storage, downloads and cross-origin requests. Export important reports. Desktop SQLite retains explicitly imported data and saved desktop missions. Browser-local imports and bookmarks are scoped to the current browser origin.
-- Windows binaries target x64. The installer and standalone EXE lack an Authenticode signature. Some managed environments require administrator approval for downloaded executables.
-- Android targets API 36 and declares API 26 as its minimum. API 37 x86_64 emulation was tested, including phone and tablet layouts. Physical ARM64, Android 8.0 runtime and iOS remain untested.
-- Compatible model endpoints were protocol-tested against local fixtures. Performance, output quality and live OpenAI, llama.cpp and Ollama inference depend on the user's installation or account. Android supports HTTPS Ollama. Browser-only AI inference is outside this release.
-- Optional packages support developer extensions. The Community runtime uses SQLite. The workstation's PostgreSQL administration, Joomla bridge, large local model, scheduling system and Codex process control are outside this distribution.
-- Community regression results are reported separately from the private workstation's earlier 161-test baseline.
+The 87% claim lacks an original denominator, period, selection log and usable archived Over 1.5 prices. Only the default A–C cohort could be replicated historically. Some clubs, competitions and fixtures are missing. Publication clocks for backfilled scores are unknown. The final held-out season contains five league clusters. The comparison with the unfiltered baseline is descriptive.
 
+The market instruments accept documented inputs. Public multi-provider, opening/closing, minute-by-minute margin, announcement-latency, promotion and historical financial ledger records are unavailable. The modeled cup favorite derives from prior tournament results. The market-favorite cohort remains empty. Weather, travel paths, squad rotation effects, rule-specific fouls/penalties, tactical changes and reliable causal effects remain incomplete. Missing referee assignments are preserved. Three red-card events cannot support broad conclusions.
+
+Parameter exploration on the final season would invalidate its independence. An approximate promotional claim has no defined equivalence margin. The published classification applies only to the exact 0.87 benchmark and this reconstructed population.
+
+Cross-provider native notebook synchronization, hosted model performance, physical Android devices, every Android WebView version, and live private bookmaker data were outside the measured run. File storage quotas vary. The private integration uses a separate notebook and existing private model configuration. The sealed recovery generation is excluded from release procedures.

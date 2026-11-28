@@ -1,8 +1,10 @@
-# DRAGONHYDRA OMNI Community Intelligence
+# DRAGONHYDRA OMNI Strategy Intelligence
 
-Research historical football results, compare clubs, calculate market probabilities and run twenty evidence-linked missions. The Community Edition opens with a public archive and works offline.
+Run 20 intelligence missions and 25 scientific instruments on a public archive. The scientific laboratory includes 17,991 scored league fixtures and 52 tournament event histories. The Python and browser editions perform the same deterministic calculations offline.
 
-[Open the playground](https://chatgptopenaiagi.github.io/DRAGONHYDRA-OMNI-INTELLIGENCE/playground/) · [Download the beta](https://github.com/chatgptopenaiagi/DRAGONHYDRA-OMNI-INTELLIGENCE/releases/tag/v0.4.0-beta.1) · [Quick start](QUICKSTART.md)
+[Scientific Strategy Laboratory](https://chatgptopenaiagi.github.io/DRAGONHYDRA-OMNI-INTELLIGENCE/playground/science.html) · [Held-out Over 1.5 results](OVER-1.5-VALIDATION.md) · [Research methods](STRATEGY-METHODOLOGY.md)
+
+[Open the playground](https://chatgptopenaiagi.github.io/DRAGONHYDRA-OMNI-INTELLIGENCE/playground/) · [Download the beta](https://github.com/chatgptopenaiagi/DRAGONHYDRA-OMNI-INTELLIGENCE/releases/tag/v0.5.0-beta.1) · [Quick start](QUICKSTART.md)
 
 | Start here | What you get |
 |---|---|
@@ -12,7 +14,7 @@ Research historical football results, compare clubs, calculate market probabilit
 | [Python](PYTHON-API.md) | A dependency-free core, CLI and importable research API. |
 | [SQLite](SQLITE-DATABASE.md) | Query the same evidence directly with any SQLite reader. |
 
-The public archive covers 12,513 played fixtures in England, Spain, Germany, Italy and France between August 2018 and May 2025. Provider observations, user-entered prices and model estimates retain distinct evidence and clocks.
+The original Q-mission archive covers 12,513 played fixtures in England, Spain, Germany, Italy and France between August 2018 and May 2025. Provider observations, user-entered prices and model estimates retain distinct evidence and clocks.
 
 Read the [mission guide](INTELLIGENCE-MISSIONS.md), [capability matrix](CAPABILITY-MATRIX.md), [engineering report](ENGINEERING-REPORT.md) and [limitations](KNOWN-LIMITATIONS.md). Developers can start with [architecture](ARCHITECTURE.md), [build instructions](BUILD-INSTRUCTIONS.md) or [agent instructions](AGENTS.md).
 

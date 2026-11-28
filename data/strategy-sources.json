@@ -1,0 +1,583 @@
+[
+  {
+    "id": 36,
+    "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2015-16/de.1.json",
+    "sha256": "dc8d2581ecbdd0752dfb50695c50ff29290e0442f07bf6b46d0d8ad07ac8e843",
+    "bytes": 92107,
+    "collected_at": "2026-11-28T07:57:05+00:00",
+    "path": "2015-16/de.1.json",
+    "league": "Bundesliga",
+    "season": "2015-16",
+    "raw_rows": 306,
+    "played": 306,
+    "unique_fixtures": 306,
+    "teams": 18
+  },
+  {
+    "id": 37,
+    "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2015-16/en.1.json",
+    "sha256": "4d8ab70f5d2c29231320be7404310bc1b0fbc6e6be0284e5ee667f581406fead",
+    "bytes": 113631,
+    "collected_at": "2026-11-28T07:57:06+00:00",
+    "path": "2015-16/en.1.json",
+    "league": "Premier League",
+    "season": "2015-16",
+    "raw_rows": 380,
+    "played": 380,
+    "unique_fixtures": 380,
+    "teams": 20
+  },
+  {
+    "id": 38,
+    "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2015-16/es.1.json",
+    "sha256": "a5ded1e65f1e1a3f8fed6617c3287bac91a0855386b12fb236890ab624dec98e",
+    "bytes": 113118,
+    "collected_at": "2026-11-28T07:57:06+00:00",
+    "path": "2015-16/es.1.json",
+    "league": "La Liga",
+    "season": "2015-16",
+    "raw_rows": 380,
+    "played": 380,
+    "unique_fixtures": 380,
+    "teams": 20
+  },
+  {
+    "id": 39,
+    "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2015-16/fr.1.json",
+    "sha256": "6b1ffc6d4de265e57b2f6455e4e502e9bef70d7da407c137ba15dc5a49d44de2",
+    "bytes": 113093,
+    "collected_at": "2026-11-28T07:57:07+00:00",
+    "path": "2015-16/fr.1.json",
+    "league": "Ligue 1",
+    "season": "2015-16",
+    "raw_rows": 380,
+    "played": 380,
+    "unique_fixtures": 380,
+    "teams": 20
+  },
+  {
+    "id": 40,
+    "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2015-16/it.1.json",
+    "sha256": "641ac43494b76fd2f59845cac3f41c279441ced1e167bfec8fa9691b9a275fa7",
+    "bytes": 111286,
+    "collected_at": "2026-11-28T07:57:07+00:00",
+    "path": "2015-16/it.1.json",
+    "league": "Serie A",
+    "season": "2015-16",
+    "raw_rows": 380,
+    "played": 380,
+    "unique_fixtures": 380,
+    "teams": 20
+  },
+  {
+    "id": 41,
+    "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2016-17/de.1.json",
+    "sha256": "56a0d2f20e5050b6eeb0b40f2b32d93f6fe1bda0d52373121b90b6c812a95d4b",
+    "bytes": 92285,
+    "collected_at": "2026-11-28T07:57:08+00:00",
+    "path": "2016-17/de.1.json",
+    "league": "Bundesliga",
+    "season": "2016-17",
+    "raw_rows": 306,
+    "played": 306,
+    "unique_fixtures": 306,
+    "teams": 18
+  },
+  {
+    "id": 42,
+    "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2016-17/en.1.json",
+    "sha256": "9c8cdb27355678ab81aacbbabc34a08d00b399aacc28ef4b733da4954a344f17",
+    "bytes": 113759,
+    "collected_at": "2026-11-28T07:57:08+00:00",
+    "path": "2016-17/en.1.json",
+    "league": "Premier League",
+    "season": "2016-17",
+    "raw_rows": 380,
+    "played": 380,
+    "unique_fixtures": 380,
+    "teams": 20
+  },
+  {
+    "id": 43,
+    "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2016-17/es.1.json",
+    "sha256": "e53da5e69849dc41fb5b192f882fe7bc0bc9710aa30f647e2b5b5faea24fbd75",
+    "bytes": 112929,
+    "collected_at": "2026-11-28T07:57:09+00:00",
+    "path": "2016-17/es.1.json",
+    "league": "La Liga",
+    "season": "2016-17",
+    "raw_rows": 380,
+    "played": 380,
+    "unique_fixtures": 380,
+    "teams": 20
+  },
+  {
+    "id": 44,
+    "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2016-17/fr.1.json",
+    "sha256": "adc7a228339a57392640851d002b993cd206e3036e771565b9fa90abf5352eda",
+    "bytes": 112889,
+    "collected_at": "2026-11-28T07:57:09+00:00",
+    "path": "2016-17/fr.1.json",
+    "league": "Ligue 1",
+    "season": "2016-17",
+    "raw_rows": 380,
+    "played": 380,
+    "unique_fixtures": 380,
+    "teams": 20
+  },
+  {
+    "id": 45,
+    "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2016-17/it.1.json",
+    "sha256": "39eb5e084d421af553b77fd14756fe54bf30c18cdb3ce1c77fd5941344e128c3",
+    "bytes": 112044,
+    "collected_at": "2026-11-28T07:57:10+00:00",
+    "path": "2016-17/it.1.json",
+    "league": "Serie A",
+    "season": "2016-17",
+    "raw_rows": 380,
+    "played": 380,
+    "unique_fixtures": 380,
+    "teams": 20
+  },
+  {
+    "id": 46,
+    "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2017-18/de.1.json",
+    "sha256": "bfa1276bef6a5574f504f622a3d41833f65eee00de2c7591dfd375a457dbd311",
+    "bytes": 91935,
+    "collected_at": "2026-11-28T07:57:10+00:00",
+    "path": "2017-18/de.1.json",
+    "league": "Bundesliga",
+    "season": "2017-18",
+    "raw_rows": 306,
+    "played": 306,
+    "unique_fixtures": 306,
+    "teams": 18
+  },
+  {
+    "id": 47,
+    "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2017-18/en.1.json",
+    "sha256": "b635f2442a94aa91d85f282fc5e8f7f5dc4f0d04e3e30c4472102f5708d7548c",
+    "bytes": 114087,
+    "collected_at": "2026-11-28T07:57:11+00:00",
+    "path": "2017-18/en.1.json",
+    "league": "Premier League",
+    "season": "2017-18",
+    "raw_rows": 380,
+    "played": 380,
+    "unique_fixtures": 380,
+    "teams": 20
+  },
+  {
+    "id": 48,
+    "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2017-18/es.1.json",
+    "sha256": "6814524c6867e6811f112d8c85e9f01d8ab3b9f26ee01d1c11297a98ff629473",
+    "bytes": 112607,
+    "collected_at": "2026-11-28T07:57:11+00:00",
+    "path": "2017-18/es.1.json",
+    "league": "La Liga",
+    "season": "2017-18",
+    "raw_rows": 380,
+    "played": 380,
+    "unique_fixtures": 380,
+    "teams": 20
+  },
+  {
+    "id": 49,
+    "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2017-18/fr.1.json",
+    "sha256": "a7fc528ef12098acd01c5bc5b16df78a17806771e7850a0b23bd12f722e0898e",
+    "bytes": 113289,
+    "collected_at": "2026-11-28T07:57:12+00:00",
+    "path": "2017-18/fr.1.json",
+    "league": "Ligue 1",
+    "season": "2017-18",
+    "raw_rows": 380,
+    "played": 380,
+    "unique_fixtures": 380,
+    "teams": 20
+  },
+  {
+    "id": 50,
+    "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2017-18/it.1.json",
+    "sha256": "195b61ec457e597ca149fca429459cb22f803ff400db1c5d63fffa8cff21695e",
+    "bytes": 112024,
+    "collected_at": "2026-11-28T07:57:12+00:00",
+    "path": "2017-18/it.1.json",
+    "league": "Serie A",
+    "season": "2017-18",
+    "raw_rows": 380,
+    "played": 380,
+    "unique_fixtures": 380,
+    "teams": 20
+  },
+  {
+    "id": 1000,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/matches/72/30.json",
+    "sha256": "7051c0aa9bef4d726fa4068eaa2185d16dcc3d04f2c346d9fb6f17e770a3aa4a",
+    "bytes": 94940,
+    "collected_at": "2026-11-28T07:57:13+00:00"
+  },
+  {
+    "id": 32921,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22921.json",
+    "sha256": "4fdbe28dc3e5828b12e97228e7d6a35736a9c78d08e3566089feb2f0fbea62cf",
+    "bytes": 2953187,
+    "collected_at": "2026-11-28T07:57:15+00:00"
+  },
+  {
+    "id": 32924,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22924.json",
+    "sha256": "2de873ccb13606526e7f8f2ae05b47e2c7160eae5ce2be17bdc61858f166d5b3",
+    "bytes": 2659134,
+    "collected_at": "2026-11-28T07:57:16+00:00"
+  },
+  {
+    "id": 32926,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22926.json",
+    "sha256": "8a71704c199ca0d12b4b4c09bba71481f439114dd9571a85040f2a7f953a5c14",
+    "bytes": 2938780,
+    "collected_at": "2026-11-28T07:57:17+00:00"
+  },
+  {
+    "id": 32930,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22930.json",
+    "sha256": "3c62f753a9c21412e563a43d6392ffca2c027e551322473658da090fabf3f328",
+    "bytes": 3025899,
+    "collected_at": "2026-11-28T07:57:19+00:00"
+  },
+  {
+    "id": 32933,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22933.json",
+    "sha256": "5e510b71b7f36890272615f2a7bc32b4cfe555c22f40a31ac66a23bcd6f9a3dc",
+    "bytes": 2523918,
+    "collected_at": "2026-11-28T07:57:20+00:00"
+  },
+  {
+    "id": 32934,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22934.json",
+    "sha256": "425b654b9c6494d59896df0df508aeaab4a4d6887fbb39dfbc32c0370a48b445",
+    "bytes": 2586320,
+    "collected_at": "2026-11-28T07:57:22+00:00"
+  },
+  {
+    "id": 32936,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22936.json",
+    "sha256": "b5683845fb35e32e6ff92bc66252bf7374195977cf020d9714d8b8806bde03e1",
+    "bytes": 3045290,
+    "collected_at": "2026-11-28T07:57:24+00:00"
+  },
+  {
+    "id": 32939,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22939.json",
+    "sha256": "5d5f3456b17cbd974a796a0e37dbedd31e48adef6e31dd93a07395ec47a92ea2",
+    "bytes": 2754517,
+    "collected_at": "2026-11-28T07:57:25+00:00"
+  },
+  {
+    "id": 32940,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22940.json",
+    "sha256": "a7ab8c628692fab4b0a8d1bdbf9f97a9d6550ab85be4b7be32c55836710f6989",
+    "bytes": 3124208,
+    "collected_at": "2026-11-28T07:57:28+00:00"
+  },
+  {
+    "id": 32942,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22942.json",
+    "sha256": "626707fc87e0fbea83f400b048b2a5b9d42075519a53a7b099994545d161afee",
+    "bytes": 3363207,
+    "collected_at": "2026-11-28T07:57:29+00:00"
+  },
+  {
+    "id": 32943,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22943.json",
+    "sha256": "00e704ee9386a4607f82ef8121ef4f024ab3810d16239012e7e65bcb71b0665e",
+    "bytes": 3097248,
+    "collected_at": "2026-11-28T07:57:31+00:00"
+  },
+  {
+    "id": 32944,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22944.json",
+    "sha256": "7a93257248a4be6d26f230469bfb1de2e37e42e3b3a0e63949d72ea470a5a085",
+    "bytes": 2856964,
+    "collected_at": "2026-11-28T07:57:32+00:00"
+  },
+  {
+    "id": 32945,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22945.json",
+    "sha256": "ecb9a8d260071354ab41d75f7845641b23c975ebee93f520cff011234d506085",
+    "bytes": 2837874,
+    "collected_at": "2026-11-28T07:57:34+00:00"
+  },
+  {
+    "id": 32948,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22948.json",
+    "sha256": "3da6f672d52c6b8221bbd9c020d33b9f9d9524462f879c65cfcd9da4914a64db",
+    "bytes": 2566767,
+    "collected_at": "2026-11-28T07:57:36+00:00"
+  },
+  {
+    "id": 32949,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22949.json",
+    "sha256": "81b3461df06de28418172a17ec3624ad243d2b7036b55b02d92e769083116b4a",
+    "bytes": 2935252,
+    "collected_at": "2026-11-28T07:57:38+00:00"
+  },
+  {
+    "id": 32955,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22955.json",
+    "sha256": "028c48d78dd6cf020f9d1caf92521fb8902a2ab3d6d7ebb5f6300d18fe96baac",
+    "bytes": 3086218,
+    "collected_at": "2026-11-28T07:57:39+00:00"
+  },
+  {
+    "id": 32956,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22956.json",
+    "sha256": "a0ae6bc796037f20984786491104c22b6b5f0a95ab0feea7a350e59e0c8e4bd7",
+    "bytes": 2960055,
+    "collected_at": "2026-11-28T07:57:41+00:00"
+  },
+  {
+    "id": 32961,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22961.json",
+    "sha256": "4676689c2f1e443b8701e1a99da162ae8d4c6d482f9ffe8f36b50ce4c246343a",
+    "bytes": 3077985,
+    "collected_at": "2026-11-28T07:57:42+00:00"
+  },
+  {
+    "id": 32962,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22962.json",
+    "sha256": "d996548132f3a6194830b509404d59b4bcdd1cc132cc7ad3a9966c55c1a665c1",
+    "bytes": 2727755,
+    "collected_at": "2026-11-28T07:57:44+00:00"
+  },
+  {
+    "id": 32963,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22963.json",
+    "sha256": "0c32e5068ba2b9bb59efb304c8a79ac8121028fa2eb49beffbd55c74b8c03d4a",
+    "bytes": 3008979,
+    "collected_at": "2026-11-28T07:57:45+00:00"
+  },
+  {
+    "id": 32964,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22964.json",
+    "sha256": "b3c28b61983bed8354bb87d5b31296b19ba1a4ae544543d22c35336ee965c632",
+    "bytes": 2952088,
+    "collected_at": "2026-11-28T07:57:47+00:00"
+  },
+  {
+    "id": 32966,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22966.json",
+    "sha256": "3460c6606d1ae5bee7952d69c7c74c9e5a44b65124efcd8fb0cb6982e21a32a5",
+    "bytes": 3024795,
+    "collected_at": "2026-11-28T07:57:49+00:00"
+  },
+  {
+    "id": 32973,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22973.json",
+    "sha256": "d6be287cd32941c90a1f732c6ebcebf56855b3ad51140850455f157526d9c492",
+    "bytes": 3054578,
+    "collected_at": "2026-11-28T07:57:51+00:00"
+  },
+  {
+    "id": 32974,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22974.json",
+    "sha256": "81cbaa96f2f8e1218301eb9f1a58a1d4570d58929b8a37a72557f9d8af4e28fb",
+    "bytes": 2984997,
+    "collected_at": "2026-11-28T07:57:53+00:00"
+  },
+  {
+    "id": 32980,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22980.json",
+    "sha256": "1d9c36f6dc0cebb678d0cbd0391c9fe42f64ee9795575d18b44764f971c26e34",
+    "bytes": 2665694,
+    "collected_at": "2026-11-28T07:57:54+00:00"
+  },
+  {
+    "id": 32981,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22981.json",
+    "sha256": "71a35f2ca126f79246564f52725d3b43785c3c99ed394785b1979b1dded86ced",
+    "bytes": 2711877,
+    "collected_at": "2026-11-28T07:57:55+00:00"
+  },
+  {
+    "id": 32983,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22983.json",
+    "sha256": "21a940634f92f2e90023dc4f390cb7047535190c1d47f066a98fdace0a1c241c",
+    "bytes": 3047192,
+    "collected_at": "2026-11-28T07:57:57+00:00"
+  },
+  {
+    "id": 32984,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/22984.json",
+    "sha256": "736a3177d9ea16e60f781be722f2ad124c23b15bf54e5253d7963539140255c9",
+    "bytes": 3172273,
+    "collected_at": "2026-11-28T07:57:59+00:00"
+  },
+  {
+    "id": 78311,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/68311.json",
+    "sha256": "52e4f83f850486fe044bad8d02971523e4b66d0f3cf8e6890865245bb0171d94",
+    "bytes": 3067324,
+    "collected_at": "2026-11-28T07:58:01+00:00"
+  },
+  {
+    "id": 78312,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/68312.json",
+    "sha256": "c5d9ac0e73d04c075c3bc1b74ee1511fc1f6950de6edab9e01f94d66d15b4d6e",
+    "bytes": 2678638,
+    "collected_at": "2026-11-28T07:58:02+00:00"
+  },
+  {
+    "id": 78337,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/68337.json",
+    "sha256": "e4343e705e05e6eb1dd27a11af158615c4509317b84faa75efb8e5234d3bec38",
+    "bytes": 3542695,
+    "collected_at": "2026-11-28T07:58:05+00:00"
+  },
+  {
+    "id": 78338,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/68338.json",
+    "sha256": "4ff7d25999458693cf49617c79fa302501ad81c0b9c430987cc91b273f31d743",
+    "bytes": 2685101,
+    "collected_at": "2026-11-28T07:58:07+00:00"
+  },
+  {
+    "id": 78343,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/68343.json",
+    "sha256": "2a125a601467d8c2afa86a60d2d4a517d21d44aaf26f5bea38fe3fb2c1c87146",
+    "bytes": 2788062,
+    "collected_at": "2026-11-28T07:58:08+00:00"
+  },
+  {
+    "id": 78344,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/68344.json",
+    "sha256": "3feb4a479d579acbe78693f0205854725d8c68f42fdd2e2e36d5de4bba906b06",
+    "bytes": 3020310,
+    "collected_at": "2026-11-28T07:58:10+00:00"
+  },
+  {
+    "id": 78345,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/68345.json",
+    "sha256": "152608355ddbbb85021792120f6e3b8168ecc6ca41c5e5981af4127a43d75856",
+    "bytes": 3326584,
+    "collected_at": "2026-11-28T07:58:12+00:00"
+  },
+  {
+    "id": 78346,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/68346.json",
+    "sha256": "028bd69802e6795f077c9e6045ffc4a1103f873efc7062b5e5f4f974dfe9aa07",
+    "bytes": 2721483,
+    "collected_at": "2026-11-28T07:58:14+00:00"
+  },
+  {
+    "id": 78355,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/68355.json",
+    "sha256": "246e438dfa0a968d821e7159c6632620c33b2bdc384cc8a10b6d5aaf2fa9dc8b",
+    "bytes": 2314634,
+    "collected_at": "2026-11-28T07:58:16+00:00"
+  },
+  {
+    "id": 78357,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/68357.json",
+    "sha256": "a90a67b8dd90a4501896f403d4e27f901945aa45859f8f2b5e8f4d4a791418ea",
+    "bytes": 4033605,
+    "collected_at": "2026-11-28T07:58:18+00:00"
+  },
+  {
+    "id": 78362,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/68362.json",
+    "sha256": "dbffe3afdcdc39bfac908d11291b10d85f6fd17a3eac6a8411f794a72b835a20",
+    "bytes": 2832154,
+    "collected_at": "2026-11-28T07:58:20+00:00"
+  },
+  {
+    "id": 79137,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/69137.json",
+    "sha256": "45f2798d4c0a301d2e9625a050994818a0c81c3b135caeb8d2c8135636be2cc6",
+    "bytes": 3158602,
+    "collected_at": "2026-11-28T07:58:21+00:00"
+  },
+  {
+    "id": 79161,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/69161.json",
+    "sha256": "c0b34d6218c35521688259c10ef193359cbf65c50dbd9c64715ccfaad77f230b",
+    "bytes": 2648877,
+    "collected_at": "2026-11-28T07:58:23+00:00"
+  },
+  {
+    "id": 79163,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/69163.json",
+    "sha256": "b5d5dfcf764b3c9d1af9de87021bd2a0019c26fe737b09ed0e8ecfacf273de0c",
+    "bytes": 3026771,
+    "collected_at": "2026-11-28T07:58:24+00:00"
+  },
+  {
+    "id": 79188,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/69188.json",
+    "sha256": "e2ce74c3d99b0a1ca03e5f3c0e11af5865b45ad55818eb2600fa016f529b19a3",
+    "bytes": 3486707,
+    "collected_at": "2026-11-28T07:58:25+00:00"
+  },
+  {
+    "id": 79191,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/69191.json",
+    "sha256": "8401146c05ae73fb82474f693793d3a7f6b300bb7531a83efafb8b116363cb1e",
+    "bytes": 2989229,
+    "collected_at": "2026-11-28T07:58:27+00:00"
+  },
+  {
+    "id": 79199,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/69199.json",
+    "sha256": "2dbea36c23c6f232a7db1bcab3ffcd55a09963132691eabbbaa0cec1f5956daa",
+    "bytes": 3001760,
+    "collected_at": "2026-11-28T07:58:28+00:00"
+  },
+  {
+    "id": 79202,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/69202.json",
+    "sha256": "81a073e48d192fdd02d6662fbc5d5be8a4be17a01ebe4d7517ef2200b91a5f94",
+    "bytes": 2792549,
+    "collected_at": "2026-11-28T07:58:30+00:00"
+  },
+  {
+    "id": 79205,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/69205.json",
+    "sha256": "526a3c1f662c8ea8341e5cf15eb4626c62594dcdc59dee0942d7e23744db2737",
+    "bytes": 2600250,
+    "collected_at": "2026-11-28T07:58:31+00:00"
+  },
+  {
+    "id": 79208,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/69208.json",
+    "sha256": "f91306edc53bb2f3722c925ecf4851f8d2ace134e10726bfb471d30f2084cb34",
+    "bytes": 2811018,
+    "collected_at": "2026-11-28T07:58:33+00:00"
+  },
+  {
+    "id": 79258,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/69258.json",
+    "sha256": "9a5ede78a0f4784a8f4c6cf573c7b9717c641c1bccb384e8f91ff0134d0e73a3",
+    "bytes": 2703634,
+    "collected_at": "2026-11-28T07:58:34+00:00"
+  },
+  {
+    "id": 79284,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/69284.json",
+    "sha256": "5f097a7f4e076c7283fcaaaef01bf56ee3ee3d6c845a22bb9a615fde37cd1ac0",
+    "bytes": 3700606,
+    "collected_at": "2026-11-28T07:58:35+00:00"
+  },
+  {
+    "id": 79301,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/69301.json",
+    "sha256": "d4e0081f2d6aeab9b6e30dd9e62974bba4c23db0d6476720c2aa3a624012ef57",
+    "bytes": 2817647,
+    "collected_at": "2026-11-28T07:58:37+00:00"
+  },
+  {
+    "id": 79321,
+    "url": "https://raw.githubusercontent.com/statsbomb/open-data/4b73468fc5b0f1950f9f66fada70ad3a4f9327cb/data/events/69321.json",
+    "sha256": "1f92ee4bd8ccb6035c92a62596416f8b24410cc4357c0de06cb0c9b24f2a4808",
+    "bytes": 2704092,
+    "collected_at": "2026-11-28T07:58:38+00:00"
+  }
+]

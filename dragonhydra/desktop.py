@@ -10,10 +10,11 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from . import MISSIONS, connect, history, import_results, run_mission, save_quote, sources, status
+from . import INSTRUMENTS, MISSIONS, connect, history, import_results, run_mission, save_quote, sources, status
 from .network import interpret
 from .store import MAX_FILE, notebook_path
 
+RESEARCH_QUEUE = threading.Lock()
 PACKAGE = Path(__file__).parent
 
 
@@ -54,7 +55,7 @@ class Handler(BaseHTTPRequestHandler):
             return self.reply(html.encode(),"text/html; charset=utf-8")
         if path == "/api/state":
             with connect() as db:
-                return self.reply({"status":status(db),"missions":MISSIONS,"history":history(db),"sources":sources(db)})
+                return self.reply({"status":status(db),"missions":INSTRUMENTS,"history":history(db),"sources":sources(db)})
         if path.startswith("/api/report/"):
             with connect() as db:
                 report_id = path.rsplit("/",1)[-1]
@@ -90,7 +91,8 @@ class Handler(BaseHTTPRequestHandler):
                 raise ValueError("Expected a request object")
             with connect() as db:
                 if self.path=="/api/run":
-                    out = run_mission(db,body["mission"], team=body.get("team") or None, league=body.get("league") or None, connected=body.get("connected") is True)
+                    with RESEARCH_QUEUE:
+                        out = run_mission(db,body["mission"], team=body.get("team") or None, league=body.get("league") or None, connected=body.get("connected") is True)
                 elif self.path=="/api/import":
                     out = import_results(db,body["name"],base64.b64decode(body["data"],validate=True))
                 elif self.path=="/api/quote":

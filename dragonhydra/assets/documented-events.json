@@ -1,0 +1,52 @@
+{
+  "sources": [
+    {
+      "id": 901,
+      "title": "Tuchel joins Chelsea",
+      "url": "https://www.chelseafc.com/en/news/article/tuchel-joins-chelsea",
+      "bytes": 128508,
+      "sha256": "a920b2567c891a0e3183fbdcb17a59a5bf8c203a81fbbd4cc7cc0bb3570ba041",
+      "collected_at": "2026-11-28T08:11:00.157649+00:00"
+    },
+    {
+      "id": 902,
+      "title": "Clubs agree to introduce VAR from 2019/20 season",
+      "url": "https://www.premierleague.com/en/news/912537",
+      "bytes": 89751,
+      "sha256": "a989bce99dfaf1f0a5939542ecf04a6f4153ec4ee10ba24d84a97cb402a2682c",
+      "collected_at": "2026-11-28T08:11:01.375987+00:00"
+    },
+    {
+      "id": 903,
+      "title": "Match officials named for Matchweek 1",
+      "url": "https://www.premierleague.com/en/news/1300917",
+      "bytes": 92469,
+      "sha256": "676b0ad70073fc399de1ec7eef241680d6d7b836bc6cff03e2b1aca7ba39ea5b",
+      "collected_at": "2026-11-28T08:11:02.873378+00:00"
+    }
+  ],
+  "records": [
+    {
+      "kind": "manager",
+      "team": "Chelsea FC",
+      "manager": "Thomas Tuchel",
+      "league": "Premier League",
+      "effective": "2021-01-26",
+      "reference": "https://www.chelseafc.com/en/news/article/tuchel-joins-chelsea",
+      "source_ids": [
+        901
+      ]
+    },
+    {
+      "kind": "rule",
+      "league": "Premier League",
+      "rule": "First Premier League season using VAR",
+      "effective": "2019-08-09",
+      "reference": "https://www.premierleague.com/en/news/1300917",
+      "source_ids": [
+        902,
+        903
+      ]
+    }
+  ]
+}

@@ -35,6 +35,7 @@ with tempfile.TemporaryDirectory() as folder:
         shutil.copytree(base/"assets", assets, dirs_exist_ok=True)
     if not args.instrumentation:
         shutil.copy(ROOT.parent/"dragonhydra/assets/sports.sqlite3", assets)
+        shutil.copytree(ROOT.parent/"docs/playground",assets/"playground")
     aapt = tools/("aapt2"+exe)
     resources = []
     if (base/"res").is_dir():

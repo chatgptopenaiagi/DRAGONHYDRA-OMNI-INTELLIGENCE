@@ -4,7 +4,7 @@ on:
     inputs:
       tag:
         description: Published release tag to test
-        default: v0.4.0-beta.1
+        default: v0.5.0-beta.1
         required: true
         type: string
 permissions:
@@ -20,6 +20,7 @@ jobs:
       - name: Download exact public release files and verify hashes
         shell: pwsh
         env:
+          GH_TOKEN: ${{ github.token }}
           RELEASE_TAG: ${{ inputs.tag }}
         run: |
           $ErrorActionPreference = 'Stop'
@@ -28,7 +29,8 @@ jobs:
           $names = 'DRAGONHYDRA-OMNI.exe','DRAGONHYDRA-OMNI-Setup.exe','DRAGONHYDRA-OMNI-Windows-Portable.zip','DRAGONHYDRA-OMNI-WebServer-Portable.zip'
           $base = "https://github.com/$env:GITHUB_REPOSITORY/releases/download/$env:RELEASE_TAG"
           foreach ($name in @('SHA256SUMS.txt') + $names) {
-            Invoke-WebRequest -TimeoutSec 120 -Uri "$base/$name" -OutFile (Join-Path $dir $name)
+            gh release download $env:RELEASE_TAG --repo $env:GITHUB_REPOSITORY --pattern $name --dir $dir
+            if ($LASTEXITCODE) { throw "Could not retrieve $name" }
           }
           $sums = @{}
           foreach ($line in Get-Content (Join-Path $dir 'SHA256SUMS.txt')) {

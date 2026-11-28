@@ -1,0 +1,15 @@
+{
+  "instrument": "S01",
+  "release": "v0.5.0-beta.1",
+  "tested_at": "2026-11-28T08:22:34.705377+00:00",
+  "test": "test_strategy.Scientific.test_S01",
+  "software_acceptance": "PASS",
+  "seconds": 0.3672,
+  "verification_scope": "Synthetic numerical/input case or pinned archive assertion; see named executable test",
+  "experiment_basis": "historical",
+  "historical_classification": "CONTRADICTED WITHIN TESTED SCOPE",
+  "reported_sample": 17991,
+  "missing": [
+    "No eligible pre-match Over 1.5 prices. Filter D is unknown."
+  ]
+}

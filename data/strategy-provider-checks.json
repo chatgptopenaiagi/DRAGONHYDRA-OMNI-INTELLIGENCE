@@ -1,0 +1,29 @@
+[
+  {
+    "provider": "openliga",
+    "url": "https://api.openligadb.de/getmatchdata/bl1",
+    "retrieved": "2026-11-28T08:15:15+00:00",
+    "n": 9,
+    "gap": null,
+    "sha256": "aaf4bbb93186b11e0ab87fc4ca9184021acd9cf1ac9688ae3486068ddd8e05a0"
+  },
+  {
+    "provider": "football",
+    "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261128",
+    "retrieved": "2026-11-28T08:15:16+00:00",
+    "n": 3,
+    "gap": null,
+    "sha256": "8c2a541f5b38fa78af13b8cedd0170a17b18d26742a7aeadf64f8d8232a89bf8"
+  },
+  {
+    "provider": "TheSportsDB",
+    "url": "https://www.thesportsdb.com/api/v1/json/3/searchteams.php?t=Arsenal",
+    "retrieved": "2026-11-28T08:15:16+00:00",
+    "result": "HTTP Error 403: Forbidden"
+  },
+  {
+    "provider": "FiveThirtyEight 2019 match forecasts",
+    "url": "https://projects.fivethirtyeight.com/soccer-api/international/2019/wwc_matches.csv",
+    "result": "Redirected to an ABC News HTML page during acquisition. No CSV imported."
+  }
+]
