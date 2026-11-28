@@ -30,3 +30,9 @@ The final-season difference was +4.97 percentage points. A seeded 2,000-draw pai
 Every archived price component was unknown. The selected cohort passed filters A–C. The number shown for qualifying fixtures makes no assertion that any passed D.
 
 Run `python tools/verify_strategy_evidence.py` for an independent SQL implementation. Run `dragonhydra missions run S01 --details --output fixtures.json` for every cutoff, filter and supporting fixture.
+
+## Subsequent repeated-club sensitivity check
+
+A dyadic cluster calculation accounts for fixtures sharing either participating club. It sums squared within-club residual totals, subtracts squared totals for repeated unordered club pairs to correct double counting, and divides by the squared qualifying sample size. The asymptotic 95% interval was 77.93–83.29% overall and **77.67–87.69% on the held-out sample**. The held-out interval includes 87%. This additional check preserves the original 1,526/1,893 and 253/306 measurements and the original two-interval decision.
+
+The point claim was not reproduced. The held-out evidence alone cannot rule out 87% under this dependence model. Evidence about profitability is unavailable. Reproduce the addendum with `python tools/club_uncertainty.py research.sqlite3` on the populated SQLite release notebook. See `verification/club-uncertainty.json`.

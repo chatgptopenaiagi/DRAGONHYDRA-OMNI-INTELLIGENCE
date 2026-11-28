@@ -1,0 +1,28 @@
+{
+  "overall": {
+    "n": 1893,
+    "successes": 1526,
+    "clubs": 108,
+    "dyads": 591,
+    "frequency": 0.8061278394083465,
+    "se": 0.013664886836715769,
+    "normal95": [
+      0.7793451533555689,
+      0.8329105254611242
+    ]
+  },
+  "test": {
+    "n": 306,
+    "successes": 253,
+    "clubs": 81,
+    "dyads": 236,
+    "frequency": 0.826797385620915,
+    "se": 0.02554466764495252,
+    "normal95": [
+      0.7767307570397638,
+      0.8768640142020662
+    ]
+  },
+  "method": "Dyadic sandwich variance of the mean. Sum squared within-club residual totals, subtract squared within-unordered-pair residual totals to correct double counting, divide by n squared. Club identities are competition-specific. Asymptotic normal 95% interval, no small-sample correction.",
+  "limitation": "Shared league shocks across disjoint clubs and nonstationarity can remain. Supplementary dependence sensitivity after the primary classification was fixed."
+}
