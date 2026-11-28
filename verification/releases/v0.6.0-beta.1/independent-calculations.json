@@ -1,0 +1,1 @@
+{"annual_raw_sha256": "13f0d4d8afc6919279b2ffa2e14df8feadfac5adf19c71ef0c4f0a2f3df75018", "station_years": 67, "short_n": 79, "long_n": 28385, "recovery_delta_goals": -0.1264618725793396, "co2_ppm_difference": 64.019, "numerics": "Independent SQLite LAG query and NumPy mean contrasts", "numpy": "2.4.6", "python": "3.14.6"}

@@ -1,0 +1,38 @@
+{
+  "v0.4.0-beta.1": {
+    "tag_revision": "a3232d016d8ea6ec6747e393f21a86f3ffdf7791",
+    "unchanged_attachments": 17,
+    "bytes": 55223447,
+    "source_archives": [
+      {
+        "bytes": 1398291,
+        "sha256": "1c1d22e2aafebce59f67b65d73e4a7e07274f7c688fd4d731ce2621acaad734c"
+      },
+      {
+        "bytes": 1434347,
+        "sha256": "6fe5249a6a09486362211f49921178f56e6e797360f3eac2d380187175378983"
+      }
+    ],
+    "total_delivered": 58056085
+  },
+  "v0.5.0-beta.1": {
+    "tag_revision": "4d64f00d9953ba7ccd09116addde18d94689aaa0",
+    "unchanged_attachments": 25,
+    "bytes": 123915866,
+    "source_archives": [
+      {
+        "name": "https://github.com/chatgptopenaiagi/DRAGONHYDRA-OMNI-INTELLIGENCE/archive/refs/tags/v0.5.0-beta.1.zip",
+        "bytes": 9442040,
+        "sha256": "bfd8efca1fcaca002b838efb3d26eb9ee88da8fe2232d57c7e86f42e67d61f10",
+        "matched_local": false
+      },
+      {
+        "name": "https://github.com/chatgptopenaiagi/DRAGONHYDRA-OMNI-INTELLIGENCE/archive/refs/tags/v0.5.0-beta.1.tar.gz",
+        "bytes": 9379392,
+        "sha256": "589d8fcd67d3f2649e0a6090290f08e1f50ef12be6020b65306693517e3abca0",
+        "matched_local": false
+      }
+    ],
+    "total_delivered": 142737298
+  }
+}

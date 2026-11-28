@@ -1,0 +1,202 @@
+{
+  "tag": "v0.6.0-beta.1",
+  "checked_at": "2026-11-28T09:17:27.245230+00:00",
+  "anonymous": true,
+  "assets": [
+    {
+      "name": "AGENTS.md",
+      "bytes": 2206,
+      "sha256": "cf397cbdc741df089de0d49eca047f8c228ad9db44a4f169bc08efe48e20dce6",
+      "matched_local": true
+    },
+    {
+      "name": "CAPABILITY-MATRIX.md",
+      "bytes": 2954,
+      "sha256": "a37ae09b4778bbc79ab21384954b983ca759d167cc77f4df76349fb56f2de170",
+      "matched_local": true
+    },
+    {
+      "name": "COMPUTATIONAL-TOOL-REGISTRY.md",
+      "bytes": 1434,
+      "sha256": "69720fdb21296f32518b590432779fa098777e1a50c18b59057423516a725d4f",
+      "matched_local": true
+    },
+    {
+      "name": "DOMAIN-ADAPTER-SPECIFICATION.md",
+      "bytes": 1712,
+      "sha256": "769e1cc544859a80189497abc999ced874366fbb5aa54a955ca43271e3f54341",
+      "matched_local": true
+    },
+    {
+      "name": "DRAGONHYDRA-OMNI-Android.apk",
+      "bytes": 9136052,
+      "sha256": "8b80c1fe2a023b6d43f997c9eeb8c8bab54750296fee7ab8974440bfdce161ca",
+      "matched_local": true
+    },
+    {
+      "name": "DRAGONHYDRA-OMNI-Offline-HTML.zip",
+      "bytes": 8172592,
+      "sha256": "669bbd438d657fe2583531dc1f1ec29f8127af8f2aa669a61726dec62ff2a297",
+      "matched_local": true
+    },
+    {
+      "name": "DRAGONHYDRA-OMNI-Setup.exe",
+      "bytes": 30013659,
+      "sha256": "5b395599c824465c94b58b448fce9fc6f7a240bffeb2657be8dbb47ad4748484",
+      "matched_local": true
+    },
+    {
+      "name": "DRAGONHYDRA-OMNI-Source.zip",
+      "bytes": 10592988,
+      "sha256": "5709441767ff4b8b481b0f3a9ae56447dc9bebcee582310222916c228f7ec603",
+      "matched_local": true
+    },
+    {
+      "name": "DRAGONHYDRA-OMNI-SQLite.zip",
+      "bytes": 7218438,
+      "sha256": "90ed7432c6a00011375dd099cc4b1d9416326ccb79577ccb2c5588dcc33cb901",
+      "matched_local": true
+    },
+    {
+      "name": "DRAGONHYDRA-OMNI-WebServer-Portable.zip",
+      "bytes": 19488016,
+      "sha256": "60d8f97bb4343748f4b41af3bb9478192433ee17b973d3b8b0caacd7a80eb5f7",
+      "matched_local": true
+    },
+    {
+      "name": "DRAGONHYDRA-OMNI-Windows-Portable.zip",
+      "bytes": 19488428,
+      "sha256": "cf6f3b85da9a95886abdad21d415c328f24320b2590cad8ce23cadf9df9357b1",
+      "matched_local": true
+    },
+    {
+      "name": "DRAGONHYDRA-OMNI.exe",
+      "bytes": 19711904,
+      "sha256": "5cb3a536f33688faf6911e3d44f918354f4141c7e666f41e8d0126f4ff0a2f82",
+      "matched_local": true
+    },
+    {
+      "name": "dragonhydra_omni_intelligence-0.6.0b1-py3-none-any.whl",
+      "bytes": 10166630,
+      "sha256": "f4ccde965145d852c5b1a7d145dcbb0de4907971e460f170ba05e79e8d00cfaa",
+      "matched_local": true
+    },
+    {
+      "name": "ENGINEERING-REPORT.md",
+      "bytes": 6676,
+      "sha256": "6fc18a9e34a55bfab7c0f94d2f1380a5d32a8b699820f00e2f83060a3282c39b",
+      "matched_local": true
+    },
+    {
+      "name": "KNOWLEDGE-DATABASE-SCHEMA.md",
+      "bytes": 1744,
+      "sha256": "8672991a4d29925eaba3f8da0b91aaea9430b86ae79c670406d0898441aa317c",
+      "matched_local": true
+    },
+    {
+      "name": "KNOWN-LIMITATIONS.md",
+      "bytes": 2760,
+      "sha256": "3673c8c41c66caf13d08caaa9bdc2c667f4df774c1e46904ff8962a797f6e364",
+      "matched_local": true
+    },
+    {
+      "name": "NEGATIVE-RESULTS.md",
+      "bytes": 1440,
+      "sha256": "748365dce226bae8bb1b430df2f8a36493395bccb18a85e6dcd786435c67572e",
+      "matched_local": true
+    },
+    {
+      "name": "PERSISTENT-SCIENTIFIC-MEMORY.md",
+      "bytes": 1752,
+      "sha256": "0df4fe3716ff2f0781080fdfe0e707b76d148156e80c713ea20840c485f4844c",
+      "matched_local": true
+    },
+    {
+      "name": "PUBLIC-DISTRIBUTION-SIZES.md",
+      "bytes": 1598,
+      "sha256": "9acf53c8776be4a081b7df556c70bcbc27ed4b9be9a6448df4e751d0b5be8c7a",
+      "matched_local": true
+    },
+    {
+      "name": "RELEASE-NOTES.md",
+      "bytes": 1676,
+      "sha256": "3f49ad71b4e4140107990ca98fc61813a13b15894a5ff7c295cb686720680446",
+      "matched_local": true
+    },
+    {
+      "name": "REPRODUCIBILITY-GUIDE.md",
+      "bytes": 2260,
+      "sha256": "3306eb7bb3e0be0e8c32d5ef83c525d9d2d61876348f9b09c6ee029babdfc250",
+      "matched_local": true
+    },
+    {
+      "name": "SCIENTIFIC-CONTRADICTION-ENGINE.md",
+      "bytes": 1503,
+      "sha256": "17529684d974c970522f3d13c234a90eb002947816f35dcade0c08795a1de91f",
+      "matched_local": true
+    },
+    {
+      "name": "SCIENTIFIC-METHODOLOGY.md",
+      "bytes": 1845,
+      "sha256": "ff54b1fa4518082906a646a8ced10478babfb777ea3457bb24f6fc24ef757d4d",
+      "matched_local": true
+    },
+    {
+      "name": "SCIENTIFIC-VALIDATION.md",
+      "bytes": 1716,
+      "sha256": "0da252857b4d24344e15464a3fe9f772c8e3fdc8984c0f8bf2b376035952931c",
+      "matched_local": true
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 2734,
+      "sha256": "47e663045e9563bb36df31cfb62122915baf1e165bfe0d013fb51b448cd758f5",
+      "matched_local": true
+    },
+    {
+      "name": "STRATEGY-EVOLUTION-ENGINE.md",
+      "bytes": 1375,
+      "sha256": "2e3c5b593f76afd82839474baf7dbc178fae1eab3cdbff26c0de0263b393edbe",
+      "matched_local": true
+    },
+    {
+      "name": "STRATEGY-KNOWLEDGE-LIBRARY.md",
+      "bytes": 1405,
+      "sha256": "64a283ab574620907a0ed2e45688eb6d4beb4e0aa890398e6a7d29b4fe5e9fe1",
+      "matched_local": true
+    },
+    {
+      "name": "UNIVERSAL-HYPOTHESIS-LABORATORY.md",
+      "bytes": 1772,
+      "sha256": "e529cb36dec2c98a666c3cafdab776fbde9ebcbea86ce2381d70036173f6a1d2",
+      "matched_local": true
+    },
+    {
+      "name": "UNIVERSAL-KNOWLEDGE-EVOLUTION.md",
+      "bytes": 3634,
+      "sha256": "271726e15dd4170260fa98428b5a69f80a005187dc8c50058aee4618328043f1",
+      "matched_local": true
+    },
+    {
+      "name": "VERIFICATION.json",
+      "bytes": 27242,
+      "sha256": "bd5fe11e650cc1efc73d7ae94d9f5aa9108ad8ac9499a22aaf36703494760a61",
+      "matched_local": true
+    }
+  ],
+  "automatic_source_archives": [
+    {
+      "name": "https://github.com/chatgptopenaiagi/DRAGONHYDRA-OMNI-INTELLIGENCE/archive/refs/tags/v0.6.0-beta.1.zip",
+      "bytes": 10604376,
+      "sha256": "d6509a251c11514bd4cee406a868900c7d3cd605cb8a48ba19a3cd376d7812ec",
+      "matched_local": false
+    },
+    {
+      "name": "https://github.com/chatgptopenaiagi/DRAGONHYDRA-OMNI-INTELLIGENCE/archive/refs/tags/v0.6.0-beta.1.tar.gz",
+      "bytes": 10516366,
+      "sha256": "50a3bf1a30637dc16ba83add0f11af4a5e8a68dd6dda89fe68fd2291d074c70f",
+      "matched_local": false
+    }
+  ],
+  "delivered_bytes": 155180887
+}

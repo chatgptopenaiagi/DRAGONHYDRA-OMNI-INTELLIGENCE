@@ -1,0 +1,66 @@
+{
+  "portable": {
+    "started": true,
+    "startup_ms": 469,
+    "original_matches": 12513,
+    "added": 1,
+    "saved_and_loaded": "Q20",
+    "scientific_run": "S09",
+    "scientific_memory": "K04",
+    "stopped": true
+  },
+  "web": {
+    "started": true,
+    "startup_ms": 469,
+    "original_matches": 12513,
+    "added": 1,
+    "saved_and_loaded": "Q20",
+    "scientific_run": "S09",
+    "scientific_memory": "K04",
+    "stopped": true
+  },
+  "standalone": {
+    "started": true,
+    "startup_ms": 407,
+    "original_matches": 12513,
+    "added": 1,
+    "saved_and_loaded": "Q20",
+    "scientific_run": "S09",
+    "scientific_memory": "K04",
+    "stopped": true
+  },
+  "installed": {
+    "started": true,
+    "startup_ms": 422,
+    "original_matches": 12513,
+    "added": 1,
+    "saved_and_loaded": "Q20",
+    "scientific_run": "S09",
+    "scientific_memory": "K04",
+    "stopped": true
+  },
+  "uninstall": "removed registered program and preserved unrelated file",
+  "administrator_token": false,
+  "normal_registration": true,
+  "shortcut_and_hkcu_install_uninstall_verified": true,
+  "assets": {
+    "DRAGONHYDRA-OMNI.exe": {
+      "bytes": 19711904,
+      "sha256": "5cb3a536f33688faf6911e3d44f918354f4141c7e666f41e8d0126f4ff0a2f82"
+    },
+    "DRAGONHYDRA-OMNI-Setup.exe": {
+      "bytes": 30013659,
+      "sha256": "5b395599c824465c94b58b448fce9fc6f7a240bffeb2657be8dbb47ad4748484"
+    },
+    "DRAGONHYDRA-OMNI-Windows-Portable.zip": {
+      "bytes": 19488428,
+      "sha256": "cf6f3b85da9a95886abdad21d415c328f24320b2590cad8ce23cadf9df9357b1"
+    },
+    "DRAGONHYDRA-OMNI-WebServer-Portable.zip": {
+      "bytes": 19488016,
+      "sha256": "60d8f97bb4343748f4b41af3bb9478192433ee17b973d3b8b0caacd7a80eb5f7"
+    }
+  },
+  "standard_account_created": true,
+  "tested_at": "2026-11-28T09:15:57.9988169Z"
+}

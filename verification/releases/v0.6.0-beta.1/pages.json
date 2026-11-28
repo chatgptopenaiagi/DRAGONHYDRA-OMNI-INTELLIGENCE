@@ -1,0 +1,24 @@
+{
+  "url": "https://chatgptopenaiagi.github.io/DRAGONHYDRA-OMNI-INTELLIGENCE/playground/knowledge.html",
+  "browser": {
+    "desktop": {
+      "startup_seconds": 19.16295430000173,
+      "noop_duplicate": true,
+      "co2_sample": 40,
+      "co2_effect": 64.019,
+      "evolution": true,
+      "export": true,
+      "reloaded": true
+    },
+    "mobile": {
+      "startup_seconds": 8.09902169999259,
+      "noop_duplicate": true,
+      "co2_sample": 40,
+      "co2_effect": 64.019,
+      "evolution": true,
+      "export": true,
+      "reloaded": true
+    }
+  },
+  "landing_navigation": true
+}
