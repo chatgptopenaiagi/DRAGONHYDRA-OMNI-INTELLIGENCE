@@ -83,7 +83,7 @@ class Knowledge(unittest.TestCase):
         p=self.run_action("plan",question="Does this unmeasured variable cause earthquakes?")
         self.assertEqual(self.run_action("run",plan_id=p["plan_id"])["report"]["classification"],"INSUFFICIENT EVIDENCE")
     def test_dataset_validation_identity_and_automatic_queue(self):
-        row=dict(title="Synthetic climate",entity="test station",domain="climate",url="test:annual-data",unit="ppm",rows=[[1962,312,.3],[2010,388,.5]])
+        row=dict(title="Synthetic climate",entity="Mauna Loa",domain="climate",url="test:annual-data",unit="ppm",rows=[[1962,312,.3],[2010,388,.5]])
         queue(self.db,"configure",{"enabled":True})
         r=self.run_action("import_dataset",dataset=row)
         self.assertTrue(r["queued"])
@@ -91,6 +91,18 @@ class Knowledge(unittest.TestCase):
         with self.assertRaises(ValueError):self.run_action("import_dataset",dataset=row|{"rows":row["rows"]*2})
         other=self.run_action("import_dataset",dataset=row|{"rows":[[1962,313,.3]]})
         self.assertNotEqual(r["sha256"],other["sha256"])
+    def test_station_boundary_and_missing_estimand(self):
+        queue(self.db,"configure",{"enabled":True})
+        row=dict(title="Synthetic station B",entity="station B",domain="climate",url="test:station-b",unit="ppm",rows=[[1962,311,.2],[2010,388,.3]])
+        imported=self.run_action("import_dataset",dataset=row)
+        self.assertFalse(imported["queued"])
+        p=self.run_action("plan",question="Was CO2 at Mauna Loa higher?",parameters={"dataset":imported["dataset_id"]})
+        r=self.run_action("run",plan_id=p["plan_id"])["report"]
+        self.assertEqual((r["classification"],r["sample_size"]),("INSUFFICIENT EVIDENCE",0))
+        self.assertEqual(r["data_sources"],[imported["dataset_id"]])
+        self.assertEqual(propose("Was carbon dioxide higher at another station?","climate")["decision"],"INSUFFICIENT EVIDENCE")
+        self.assertEqual(propose("Do clubs with less recovery concede more goals?")["decision"],"INSUFFICIENT EVIDENCE")
+
     def test_native_queue_limits_and_control(self):
         pid=self.run_action("plan",question="Unknown hypothesis")["plan_id"]
         self.assertEqual(queue(self.db,"status",{})["background"],"disabled")

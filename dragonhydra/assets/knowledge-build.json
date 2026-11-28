@@ -1,12 +1,12 @@
 {
-  "method_digest": "7afd37eef9668a264ec8415b1f8dcb10eae2dc3325f17f75c1b7b92a488a84ed",
+  "method_digest": "beda1b821afd259e56a9438b61705c420d4dea82fc7ac7b34070f497aefb258f",
   "modules": {
     "knowledge-up.sql": "f0221e87918da07ff0c462c9cdfe947c3a193cacfea4cc087532c73c5fe0d060",
-    "knowledge.py": "69a9a9ceea5cacce1339c5e058e106c68ac5cf589be4df80ca50f13e05b988a8",
+    "knowledge.py": "1f633df5d73ac788d4deb12d0906229b1e7200cc90ab64a9b3d2bb0c270c7743",
     "knowledge_io.py": "688011b7324eeba9d1532118b1f9a97be5b607331e58fe2c683b0c0f850dd326",
-    "knowledge_memory.py": "2015dd4923696eeb6d10ccd7dcd8608740bbb7132506b52a04c00aac88ec6e74",
+    "knowledge_memory.py": "8a40e47e70e82831d040f89685661a3f7c5679d0c2a05016962d82b4bd01489f",
     "knowledge_methods.py": "16fc382e8a3d6845f1f483a07ecabb7cb3231cb5ec9ab4a58c5fcf0b6fdd9926",
-    "knowledge_service.py": "7af4e9d414b5605fbc4386c3613b2b46f7b342254bbe6033a144cc480ff873d3",
+    "knowledge_service.py": "2518771e68d373ff67698ccd67e9f42b3a83bf07b66fa440c54743a7c5d44a1e",
     "strategy_events.py": "34e7655b7201f915ca4a9730294120175643b3c13e8961fae05fcd9f1f945a4d",
     "strategy_goals.py": "9f4b5129f30c34c301bbb40f04a82d2b8a78d4ab777ddd203d3d0166cdaa13a5",
     "strategy_lab.py": "b1d515ae047f23066d479fff7e69eb40a62ada4581ee9f33d45a1aaaa02718e4",
