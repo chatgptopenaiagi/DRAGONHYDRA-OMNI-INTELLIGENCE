@@ -1,0 +1,11 @@
+{
+  "instrument": "K04",
+  "software_acceptance": "PASS",
+  "tests": "test_k04_cache_replication_failure_and_negative, test_k04_restore_checksum_rollback_and_migration",
+  "measured_scope": {
+    "completed_seed": 30,
+    "real_negative": 1,
+    "known_failed_in_public_seed": 0
+  },
+  "source": "Public beta seed; synthetic fixtures only inside named software tests"
+}

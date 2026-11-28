@@ -84,6 +84,26 @@ def evaluate(db, league=None):
 
 def run_mission(db, mission="Q20", *, team=None, league=None, connected=False, persist=True):
     key = mission.upper()
+    from .knowledge import KTOOLS,FOUNDATION,public_claims
+    if key in KTOOLS:
+        from .knowledge_io import knowledge_db
+        from .knowledge_service import command
+        from .strategy_store import inputs
+        games=inputs(db)[0]
+        with knowledge_db() as library:
+            if key=="K02" or key=="K05":
+                from .knowledge import RECOVERY
+                subject=FOUNDATION if key=="K02" else RECOVERY
+                question="Seasonal evolution of S01 Over 1.5" if key=="K02" else command(library,games,"inspect",{"entry":subject})["entry"]["claim"]
+                p=command(library,games,"plan",{"entry":subject,"question":question})
+                data=command(library,games,"run",{"plan_id":p["plan_id"]})
+            else:
+                action={"K01":"search","K03":"contradictions","K04":"dashboard"}[key]
+                data=command(library,games,action,{})
+        report={"mission":key,"title":KTOOLS[key],"created":now(),"findings":data,"evidence":["Versioned local knowledge database"]}
+        if persist:
+            report["report_id"]=db.execute("INSERT INTO reports(created,mission,body) VALUES(?,?,?)",(report["created"],key,json.dumps(report))).lastrowid
+        return report
     if key in STRATEGIES:
         return run_strategy(db,key,league=league,persist=persist)
     if key not in MISSIONS:

@@ -1,0 +1,1413 @@
+{
+  "mission": "013",
+  "tag": "v0.5.0-beta.1",
+  "revision": "4d64f00d9953ba7ccd09116addde18d94689aaa0",
+  "report": {
+    "mission": "S01",
+    "title": "Over 1.5 goals",
+    "version": 1,
+    "hypothesis": "Does the three-filter cohort reach the proposed 87% frequency?",
+    "method": "Earlier-date season means, head-to-head proportion and last-five scoring. Compare with all league matches and the final season.",
+    "classification": "CONTRADICTED WITHIN TESTED SCOPE",
+    "basis": "historical",
+    "sample_size": 17991,
+    "parameters": {},
+    "findings": {
+      "parameters": {
+        "min_season": 3,
+        "season_average": 1.0,
+        "min_h2h": 5,
+        "h2h_window": 10,
+        "h2h_frequency": 0.8,
+        "recent_required": 4
+      },
+      "classification": "CONTRADICTED WITHIN TESTED SCOPE",
+      "overall": {
+        "examined": 17991,
+        "qualifying": {
+          "n": 1893,
+          "successes": 1526,
+          "frequency": 0.8061278394083465,
+          "wilson95": [
+            0.7877064061334527,
+            0.8233093403910747
+          ]
+        },
+        "baseline": {
+          "n": 17991,
+          "successes": 13812,
+          "frequency": 0.767717191929298,
+          "wilson95": [
+            0.7614898034254336,
+            0.7738302782793212
+          ]
+        },
+        "excluded": 13473,
+        "unknown": 2625,
+        "any_unknown": 9585,
+        "difference": 0.03841064747904854
+      },
+      "by_league": {
+        "Bundesliga": {
+          "examined": 3060,
+          "qualifying": {
+            "n": 505,
+            "successes": 432,
+            "frequency": 0.8554455445544554,
+            "wilson95": [
+              0.8220904783481159,
+              0.8834337940490843
+            ]
+          },
+          "baseline": {
+            "n": 3060,
+            "successes": 2512,
+            "frequency": 0.8209150326797385,
+            "wilson95": [
+              0.8069300257796367,
+              0.8340953100273815
+            ]
+          },
+          "excluded": 2028,
+          "unknown": 527,
+          "any_unknown": 1560,
+          "difference": 0.034530511874716896
+        },
+        "La Liga": {
+          "examined": 3790,
+          "qualifying": {
+            "n": 283,
+            "successes": 210,
+            "frequency": 0.7420494699646644,
+            "wilson95": [
+              0.6880737648346309,
+              0.7895419904444532
+            ]
+          },
+          "baseline": {
+            "n": 3790,
+            "successes": 2762,
+            "frequency": 0.7287598944591029,
+            "wilson95": [
+              0.7143789329447263,
+              0.7426775937502532
+            ]
+          },
+          "excluded": 3043,
+          "unknown": 464,
+          "any_unknown": 1983,
+          "difference": 0.013289575505561424
+        },
+        "Ligue 1": {
+          "examined": 3551,
+          "qualifying": {
+            "n": 311,
+            "successes": 256,
+            "frequency": 0.8231511254019293,
+            "wilson95": [
+              0.7768795334619095,
+              0.8615370230897229
+            ]
+          },
+          "baseline": {
+            "n": 3551,
+            "successes": 2678,
+            "frequency": 0.7541537595043649,
+            "wilson95": [
+              0.7397217810673414,
+              0.768036446946237
+            ]
+          },
+          "excluded": 2739,
+          "unknown": 501,
+          "any_unknown": 1955,
+          "difference": 0.06899736589756433
+        },
+        "Premier League": {
+          "examined": 3800,
+          "qualifying": {
+            "n": 411,
+            "successes": 328,
+            "frequency": 0.7980535279805353,
+            "wilson95": [
+              0.7565636021430443,
+              0.8340234638085674
+            ]
+          },
+          "baseline": {
+            "n": 3800,
+            "successes": 2955,
+            "frequency": 0.7776315789473685,
+            "wilson95": [
+              0.7641334340472192,
+              0.7905689695209264
+            ]
+          },
+          "excluded": 2841,
+          "unknown": 548,
+          "any_unknown": 2066,
+          "difference": 0.020421949033166853
+        },
+        "Serie A": {
+          "examined": 3790,
+          "qualifying": {
+            "n": 383,
+            "successes": 300,
+            "frequency": 0.783289817232376,
+            "wilson95": [
+              0.7393238414944783,
+              0.8216294768533938
+            ]
+          },
+          "baseline": {
+            "n": 3790,
+            "successes": 2905,
+            "frequency": 0.7664907651715039,
+            "wilson95": [
+              0.7527560889127385,
+              0.7796857703282409
+            ]
+          },
+          "excluded": 2822,
+          "unknown": 585,
+          "any_unknown": 2021,
+          "difference": 0.016799052060872066
+        }
+      },
+      "by_season": {
+        "2015-16": {
+          "examined": 1826,
+          "qualifying": {
+            "n": 0,
+            "successes": 0,
+            "frequency": null,
+            "wilson95": null
+          },
+          "baseline": {
+            "n": 1826,
+            "successes": 1358,
+            "frequency": 0.7437020810514786,
+            "wilson95": [
+              0.7231800850396314,
+              0.7632008501554822
+            ]
+          },
+          "excluded": 1228,
+          "unknown": 598,
+          "any_unknown": 1826,
+          "difference": null
+        },
+        "2016-17": {
+          "examined": 1826,
+          "qualifying": {
+            "n": 0,
+            "successes": 0,
+            "frequency": null,
+            "wilson95": null
+          },
+          "baseline": {
+            "n": 1826,
+            "successes": 1409,
+            "frequency": 0.7716319824753559,
+            "wilson95": [
+              0.7518195267401494,
+              0.790303942600921
+            ]
+          },
+          "excluded": 1246,
+          "unknown": 580,
+          "any_unknown": 1826,
+          "difference": null
+        },
+        "2017-18": {
+          "examined": 1826,
+          "qualifying": {
+            "n": 107,
+            "successes": 86,
+            "frequency": 0.8037383177570093,
+            "wilson95": [
+              0.7185272511729903,
+              0.8678959219931914
+            ]
+          },
+          "baseline": {
+            "n": 1826,
+            "successes": 1359,
+            "frequency": 0.744249726177437,
+            "wilson95": [
+              0.723740573531738,
+              0.7637333525289826
+            ]
+          },
+          "excluded": 1413,
+          "unknown": 306,
+          "any_unknown": 1300,
+          "difference": 0.059488591579572314
+        },
+        "2018-19": {
+          "examined": 1826,
+          "qualifying": {
+            "n": 209,
+            "successes": 169,
+            "frequency": 0.8086124401913876,
+            "wilson95": [
+              0.7498995101631195,
+              0.8561854166869388
+            ]
+          },
+          "baseline": {
+            "n": 1826,
+            "successes": 1398,
+            "frequency": 0.7656078860898138,
+            "wilson95": [
+              0.7456327007770872,
+              0.7844678690423063
+            ]
+          },
+          "excluded": 1421,
+          "unknown": 196,
+          "any_unknown": 881,
+          "difference": 0.04300455410157378
+        },
+        "2019-20": {
+          "examined": 1725,
+          "qualifying": {
+            "n": 180,
+            "successes": 146,
+            "frequency": 0.8111111111111111,
+            "wilson95": [
+              0.7476571742735831,
+              0.8615634047974139
+            ]
+          },
+          "baseline": {
+            "n": 1725,
+            "successes": 1348,
+            "frequency": 0.7814492753623189,
+            "wilson95": [
+              0.7613335016060673,
+              0.8003142972975724
+            ]
+          },
+          "excluded": 1361,
+          "unknown": 184,
+          "any_unknown": 731,
+          "difference": 0.02966183574879222
+        },
+        "2020-21": {
+          "examined": 1826,
+          "qualifying": {
+            "n": 279,
+            "successes": 223,
+            "frequency": 0.7992831541218638,
+            "wilson95": [
+              0.7483630398420221,
+              0.8420737394629131
+            ]
+          },
+          "baseline": {
+            "n": 1826,
+            "successes": 1421,
+            "frequency": 0.7782037239868566,
+            "wilson95": [
+              0.7585751850470865,
+              0.7966641746812679
+            ]
+          },
+          "excluded": 1366,
+          "unknown": 181,
+          "any_unknown": 718,
+          "difference": 0.021079430135007238
+        },
+        "2021-22": {
+          "examined": 1826,
+          "qualifying": {
+            "n": 268,
+            "successes": 219,
+            "frequency": 0.8171641791044776,
+            "wilson95": [
+              0.7665152390834771,
+              0.8588492683669176
+            ]
+          },
+          "baseline": {
+            "n": 1826,
+            "successes": 1401,
+            "frequency": 0.767250821467689,
+            "wilson95": [
+              0.747319470233706,
+              0.7860600721825084
+            ]
+          },
+          "excluded": 1411,
+          "unknown": 147,
+          "any_unknown": 671,
+          "difference": 0.04991335763678861
+        },
+        "2022-23": {
+          "examined": 1826,
+          "qualifying": {
+            "n": 256,
+            "successes": 199,
+            "frequency": 0.77734375,
+            "wilson95": [
+              0.7224930899424298,
+              0.8239939896963451
+            ]
+          },
+          "baseline": {
+            "n": 1826,
+            "successes": 1398,
+            "frequency": 0.7656078860898138,
+            "wilson95": [
+              0.7456327007770872,
+              0.7844678690423063
+            ]
+          },
+          "excluded": 1412,
+          "unknown": 158,
+          "any_unknown": 660,
+          "difference": 0.011735863910186217
+        },
+        "2023-24": {
+          "examined": 1752,
+          "qualifying": {
+            "n": 288,
+            "successes": 231,
+            "frequency": 0.8020833333333334,
+            "wilson95": [
+              0.7522229422741287,
+              0.8439911826933073
+            ]
+          },
+          "baseline": {
+            "n": 1752,
+            "successes": 1374,
+            "frequency": 0.7842465753424658,
+            "wilson95": [
+              0.7643744031556147,
+              0.8028749888646426
+            ]
+          },
+          "excluded": 1318,
+          "unknown": 146,
+          "any_unknown": 514,
+          "difference": 0.01783675799086759
+        },
+        "2024-25": {
+          "examined": 1732,
+          "qualifying": {
+            "n": 306,
+            "successes": 253,
+            "frequency": 0.826797385620915,
+            "wilson95": [
+              0.7804151809246516,
+              0.8650762286537563
+            ]
+          },
+          "baseline": {
+            "n": 1732,
+            "successes": 1346,
+            "frequency": 0.7771362586605081,
+            "wilson95": [
+              0.7569356593380495,
+              0.7961102395957219
+            ]
+          },
+          "excluded": 1297,
+          "unknown": 129,
+          "any_unknown": 458,
+          "difference": 0.04966112696040692
+        }
+      },
+      "periods": {
+        "test": {
+          "examined": 1732,
+          "qualifying": {
+            "n": 306,
+            "successes": 253,
+            "frequency": 0.826797385620915,
+            "wilson95": [
+              0.7804151809246516,
+              0.8650762286537563
+            ]
+          },
+          "baseline": {
+            "n": 1732,
+            "successes": 1346,
+            "frequency": 0.7771362586605081,
+            "wilson95": [
+              0.7569356593380495,
+              0.7961102395957219
+            ]
+          },
+          "excluded": 1297,
+          "unknown": 129,
+          "any_unknown": 458,
+          "difference": 0.04966112696040692
+        },
+        "train": {
+          "examined": 14507,
+          "qualifying": {
+            "n": 1299,
+            "successes": 1042,
+            "frequency": 0.8021555042340262,
+            "wilson95": [
+              0.7796144074632688,
+              0.8229147757195924
+            ]
+          },
+          "baseline": {
+            "n": 14507,
+            "successes": 11092,
+            "frequency": 0.7645964017370924,
+            "wilson95": [
+              0.7576232127757129,
+              0.7714294973504382
+            ]
+          },
+          "excluded": 10858,
+          "unknown": 2350,
+          "any_unknown": 8613,
+          "difference": 0.03755910249693373
+        },
+        "validation": {
+          "examined": 1752,
+          "qualifying": {
+            "n": 288,
+            "successes": 231,
+            "frequency": 0.8020833333333334,
+            "wilson95": [
+              0.7522229422741287,
+              0.8439911826933073
+            ]
+          },
+          "baseline": {
+            "n": 1752,
+            "successes": 1374,
+            "frequency": 0.7842465753424658,
+            "wilson95": [
+              0.7643744031556147,
+              0.8028749888646426
+            ]
+          },
+          "excluded": 1318,
+          "unknown": 146,
+          "any_unknown": 514,
+          "difference": 0.01783675799086759
+        }
+      },
+      "holdout_cluster": {
+        "blocks": 5,
+        "replicates": 2000,
+        "frequency95": [
+          0.7716262975778547,
+          0.8688046647230321
+        ],
+        "difference95": [
+          0.013268302915879993,
+          0.08812897775503326
+        ]
+      },
+      "validation_sensitivity": {
+        "min_h2h=3": {
+          "examined": 1752,
+          "qualifying": {
+            "n": 305,
+            "successes": 246,
+            "frequency": 0.8065573770491803,
+            "wilson95": [
+              0.7585267643438854,
+              0.8469618922440495
+            ]
+          },
+          "baseline": {
+            "n": 1752,
+            "successes": 1374,
+            "frequency": 0.7842465753424658,
+            "wilson95": [
+              0.7643744031556147,
+              0.8028749888646426
+            ]
+          },
+          "excluded": 1342,
+          "unknown": 105,
+          "any_unknown": 514,
+          "difference": 0.02231080170671451
+        },
+        "min_h2h=7": {
+          "examined": 1752,
+          "qualifying": {
+            "n": 268,
+            "successes": 214,
+            "frequency": 0.7985074626865671,
+            "wilson95": [
+              0.7464204343283634,
+              0.8421579256249492
+            ]
+          },
+          "baseline": {
+            "n": 1752,
+            "successes": 1374,
+            "frequency": 0.7842465753424658,
+            "wilson95": [
+              0.7643744031556147,
+              0.8028749888646426
+            ]
+          },
+          "excluded": 1296,
+          "unknown": 188,
+          "any_unknown": 514,
+          "difference": 0.014260887344101358
+        },
+        "h2h_frequency=0.7": {
+          "examined": 1752,
+          "qualifying": {
+            "n": 371,
+            "successes": 298,
+            "frequency": 0.8032345013477089,
+            "wilson95": [
+              0.759761344581203,
+              0.8404924285950164
+            ]
+          },
+          "baseline": {
+            "n": 1752,
+            "successes": 1374,
+            "frequency": 0.7842465753424658,
+            "wilson95": [
+              0.7643744031556147,
+              0.8028749888646426
+            ]
+          },
+          "excluded": 1231,
+          "unknown": 150,
+          "any_unknown": 514,
+          "difference": 0.018987926005243128
+        },
+        "season_average=1.25": {
+          "examined": 1752,
+          "qualifying": {
+            "n": 182,
+            "successes": 151,
+            "frequency": 0.8296703296703297,
+            "wilson95": [
+              0.768380545111656,
+              0.8773311317202616
+            ]
+          },
+          "baseline": {
+            "n": 1752,
+            "successes": 1374,
+            "frequency": 0.7842465753424658,
+            "wilson95": [
+              0.7643744031556147,
+              0.8028749888646426
+            ]
+          },
+          "excluded": 1473,
+          "unknown": 97,
+          "any_unknown": 514,
+          "difference": 0.04542375432786394
+        },
+        "recent_required=5": {
+          "examined": 1752,
+          "qualifying": {
+            "n": 68,
+            "successes": 53,
+            "frequency": 0.7794117647058824,
+            "wilson95": [
+              0.6674326122885101,
+              0.8615098761267461
+            ]
+          },
+          "baseline": {
+            "n": 1752,
+            "successes": 1374,
+            "frequency": 0.7842465753424658,
+            "wilson95": [
+              0.7643744031556147,
+              0.8028749888646426
+            ]
+          },
+          "excluded": 1648,
+          "unknown": 36,
+          "any_unknown": 514,
+          "difference": -0.00483481063658342
+        }
+      },
+      "price_coverage": 0,
+      "filter_d_counts": {
+        "UNKNOWN": 17991
+      },
+      "qualifying_with_positive_ev": 0,
+      "virtual_unit_net": null,
+      "claim": 0.87,
+      "claim_scope": "Exact 0.87 benchmark. Interval overlap is inconclusive.",
+      "cutoff": "Earlier calendar dates only. Same-day fixtures are evaluated together.",
+      "previous_release_archive": {
+        "examined": 12513,
+        "qualifying": {
+          "n": 1152,
+          "successes": 935,
+          "frequency": 0.8116319444444444,
+          "wilson95": [
+            0.7880309832576613,
+            0.8331614774562639
+          ]
+        },
+        "baseline": {
+          "n": 12513,
+          "successes": 9686,
+          "frequency": 0.7740749620394789,
+          "wilson95": [
+            0.7666642382930234,
+            0.7813174568147644
+          ]
+        },
+        "excluded": 8966,
+        "unknown": 2395,
+        "any_unknown": 7616,
+        "difference": 0.03755698240496552
+      }
+    },
+    "missing": [
+      "No eligible pre-match Over 1.5 prices. Filter D is unknown."
+    ],
+    "uncertainty": "Wilson 95% and league-season block bootstrap; repeated clubs can span blocks.",
+    "limitations": [
+      "One archive omits cup matches and unresolved club aliases."
+    ],
+    "research_sources": [
+      "A"
+    ],
+    "source_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "operator_references": [],
+    "replication": "Chronological validation and held-out periods reported where applicable. External replication pending.",
+    "evidence": [
+      {
+        "id": 1,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2018-19/de.1.json",
+        "collected_at": "2026-11-27T13:37:22+00:00",
+        "sha256": "82cdafdead39129669dbae0368c294ca6372291ed095813157661c263793fac4",
+        "league": "Bundesliga",
+        "season": "2018-19",
+        "raw_rows": 306,
+        "played": 306,
+        "unique_fixtures": 306,
+        "teams": 18
+      },
+      {
+        "id": 2,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2018-19/en.1.json",
+        "collected_at": "2026-11-27T13:37:22+00:00",
+        "sha256": "e2224d86f0605a5a1b5b019c845cdecb13aca1d88035686d4159b875250d4730",
+        "league": "Premier League",
+        "season": "2018-19",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 3,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2018-19/es.1.json",
+        "collected_at": "2026-11-27T13:37:23+00:00",
+        "sha256": "7b10a3922e9ba8a9d85d2828e07438a02d0ea5f675be6a14406921e91f605716",
+        "league": "La Liga",
+        "season": "2018-19",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 4,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2018-19/fr.1.json",
+        "collected_at": "2026-11-27T13:37:23+00:00",
+        "sha256": "5add69e52b80732444cf8243a64dcf831e5ea267ee588d0b6996275a70eedd14",
+        "league": "Ligue 1",
+        "season": "2018-19",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 5,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2018-19/it.1.json",
+        "collected_at": "2026-11-27T13:37:23+00:00",
+        "sha256": "b8efba80e794bd3ce5805bf802ac98e0ca9938545e6800b5a8844529b43060d3",
+        "league": "Serie A",
+        "season": "2018-19",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 6,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2019-20/de.1.json",
+        "collected_at": "2026-11-27T13:37:23+00:00",
+        "sha256": "76c7f65ef443681515b081e325a38cf0e8b6953b665bbcac20fdf328248e7206",
+        "league": "Bundesliga",
+        "season": "2019-20",
+        "raw_rows": 306,
+        "played": 306,
+        "unique_fixtures": 306,
+        "teams": 18
+      },
+      {
+        "id": 7,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2019-20/en.1.json",
+        "collected_at": "2026-11-27T13:37:23+00:00",
+        "sha256": "9e1695f85ce5553f762e809dea357ec0a95838939be89569060a83c4e98a302d",
+        "league": "Premier League",
+        "season": "2019-20",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 8,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2019-20/es.1.json",
+        "collected_at": "2026-11-27T13:37:24+00:00",
+        "sha256": "8ade2e46a80a646159af590cb6bcca6a3739a6eebc168a4902aabeb0d1ce6c0d",
+        "league": "La Liga",
+        "season": "2019-20",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 9,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2019-20/fr.1.json",
+        "collected_at": "2026-11-27T13:37:24+00:00",
+        "sha256": "0c42a7b9ab70c7bd7003bcc7085f3896c95e19965941be2d04976e7bba440205",
+        "league": "Ligue 1",
+        "season": "2019-20",
+        "raw_rows": 380,
+        "played": 279,
+        "unique_fixtures": 279,
+        "teams": 20
+      },
+      {
+        "id": 10,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2019-20/it.1.json",
+        "collected_at": "2026-11-27T13:37:24+00:00",
+        "sha256": "cb3a8dfd4152a0d1dfa0638b25623a963fda47a35910ecb114517d2e20c4a8e2",
+        "league": "Serie A",
+        "season": "2019-20",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 11,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2020-21/de.1.json",
+        "collected_at": "2026-11-27T13:37:24+00:00",
+        "sha256": "74a709c3f800064f26c4d44ec92af9bcd32c6b94ec00ace7cc5b684e8c3c8e74",
+        "league": "Bundesliga",
+        "season": "2020-21",
+        "raw_rows": 306,
+        "played": 306,
+        "unique_fixtures": 306,
+        "teams": 18
+      },
+      {
+        "id": 12,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2020-21/en.1.json",
+        "collected_at": "2026-11-27T13:37:24+00:00",
+        "sha256": "21ddf26b48469da530c51ccc4857bf1a534bda3aed08766b55185efb142e9a20",
+        "league": "Premier League",
+        "season": "2020-21",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 13,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2020-21/es.1.json",
+        "collected_at": "2026-11-27T13:37:25+00:00",
+        "sha256": "817a41df564a1790147e97fc417922f6e9354b142b2baf6d376d809da2bd24b6",
+        "league": "La Liga",
+        "season": "2020-21",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 14,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2020-21/fr.1.json",
+        "collected_at": "2026-11-27T13:37:26+00:00",
+        "sha256": "27eceef1ea5b9b3b601074c3bfbb6a80f7e969d73d513f9dba104b688003c4e2",
+        "league": "Ligue 1",
+        "season": "2020-21",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 15,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2020-21/it.1.json",
+        "collected_at": "2026-11-27T13:37:26+00:00",
+        "sha256": "0e00abb3f9d03675c4bdde14b3bde34fed5713727282f82ed095b49e60fbcfea",
+        "league": "Serie A",
+        "season": "2020-21",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 16,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2021-22/de.1.json",
+        "collected_at": "2026-11-27T13:37:26+00:00",
+        "sha256": "f1b9901cffb6b073f389e730213b5f8efe6a9a73b2f86058794f2d0f1dcc54dc",
+        "league": "Bundesliga",
+        "season": "2021-22",
+        "raw_rows": 306,
+        "played": 306,
+        "unique_fixtures": 306,
+        "teams": 18
+      },
+      {
+        "id": 17,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2021-22/en.1.json",
+        "collected_at": "2026-11-27T13:37:26+00:00",
+        "sha256": "fbdfd426fa18fa2f8630b77de87c082734da495ac4668d6d72f29f76b73b9564",
+        "league": "Premier League",
+        "season": "2021-22",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 18,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2021-22/es.1.json",
+        "collected_at": "2026-11-27T13:37:26+00:00",
+        "sha256": "7beb67dd49d7132bf9f7baea540342439b97ed4a7b21ffb90d3231a402c54d02",
+        "league": "La Liga",
+        "season": "2021-22",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 19,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2021-22/fr.1.json",
+        "collected_at": "2026-11-27T13:37:26+00:00",
+        "sha256": "8abb493061d32faaf413c403b440c043723d9743a9e69d6472bf5410e2d4e039",
+        "league": "Ligue 1",
+        "season": "2021-22",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 20,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2021-22/it.1.json",
+        "collected_at": "2026-11-27T13:37:27+00:00",
+        "sha256": "a3e94b23cac768e4191e99312f4d48471c4000c5c2fe766b0325cee935754061",
+        "league": "Serie A",
+        "season": "2021-22",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 21,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2022-23/de.1.json",
+        "collected_at": "2026-11-27T13:37:27+00:00",
+        "sha256": "b0c052dc75836dfc6b0d3781d35b828851db7377c9f6ccb39643dbbe1964f3bd",
+        "league": "Bundesliga",
+        "season": "2022-23",
+        "raw_rows": 306,
+        "played": 306,
+        "unique_fixtures": 306,
+        "teams": 18
+      },
+      {
+        "id": 22,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2022-23/en.1.json",
+        "collected_at": "2026-11-27T13:37:27+00:00",
+        "sha256": "8d09f0f9846981626cdfec48903e1f21e7c79aabe6f92535c9e092e8e79b808b",
+        "league": "Premier League",
+        "season": "2022-23",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 23,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2022-23/es.1.json",
+        "collected_at": "2026-11-27T13:37:27+00:00",
+        "sha256": "0204c66c919c2cd5cc3d1ba26be4f68592e4e173843162a9e6755182ccf83778",
+        "league": "La Liga",
+        "season": "2022-23",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 24,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2022-23/fr.1.json",
+        "collected_at": "2026-11-27T13:37:27+00:00",
+        "sha256": "6301ac1ba1fa0f5b72345759711beac3b3be3c989725cc1c6ef9307ffef692c7",
+        "league": "Ligue 1",
+        "season": "2022-23",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 25,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2022-23/it.1.json",
+        "collected_at": "2026-11-27T13:37:28+00:00",
+        "sha256": "d775fdd375af6998233fbfcd5b33d176cb9d016a981682626c5ce2f95b0c2f88",
+        "league": "Serie A",
+        "season": "2022-23",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 26,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2023-24/de.1.json",
+        "collected_at": "2026-11-27T13:37:28+00:00",
+        "sha256": "d104edde48a5e254545eac3d3ed379a09801e1ebcef5c6480e28bc36fcfa202d",
+        "league": "Bundesliga",
+        "season": "2023-24",
+        "raw_rows": 306,
+        "played": 306,
+        "unique_fixtures": 306,
+        "teams": 18
+      },
+      {
+        "id": 27,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2023-24/en.1.json",
+        "collected_at": "2026-11-27T13:37:28+00:00",
+        "sha256": "03e13eafbf78dfe00d7e89dd3bf6643986eb6e8fd86c7664aeb8c5bc0bed88d0",
+        "league": "Premier League",
+        "season": "2023-24",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 28,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2023-24/es.1.json",
+        "collected_at": "2026-11-27T13:37:28+00:00",
+        "sha256": "e4c1e1a958f224ba3c815c898982ab495b9577315cc58ee7a5e7b532960f738b",
+        "league": "La Liga",
+        "season": "2023-24",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 29,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2023-24/fr.1.json",
+        "collected_at": "2026-11-27T13:37:28+00:00",
+        "sha256": "fa328cecf4c12232ac77a5d477059eebe16b68b3712ec87800b89efda8ddfb70",
+        "league": "Ligue 1",
+        "season": "2023-24",
+        "raw_rows": 306,
+        "played": 306,
+        "unique_fixtures": 306,
+        "teams": 18
+      },
+      {
+        "id": 30,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2023-24/it.1.json",
+        "collected_at": "2026-11-27T13:37:28+00:00",
+        "sha256": "47734fc8d2ec34c5529ca814c97d1c86ecddc4a2c8095506d9b12f29cb283308",
+        "league": "Serie A",
+        "season": "2023-24",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 31,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2024-25/de.1.json",
+        "collected_at": "2026-11-27T13:37:29+00:00",
+        "sha256": "f473d6595e6c29ebedc08b09177aed6a6b2ff0fa8378b82f51dea469139f44c3",
+        "league": "Bundesliga",
+        "season": "2024-25",
+        "raw_rows": 306,
+        "played": 306,
+        "unique_fixtures": 306,
+        "teams": 18
+      },
+      {
+        "id": 32,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2024-25/en.1.json",
+        "collected_at": "2026-11-27T13:37:29+00:00",
+        "sha256": "c3d18f552d83382cd4b6b21127adbbfe38e7f8618ddc979fb5404f2df07d0a75",
+        "league": "Premier League",
+        "season": "2024-25",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 33,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2024-25/es.1.json",
+        "collected_at": "2026-11-27T13:37:29+00:00",
+        "sha256": "da5bfa1b3634e1039d9e71aec50bdc847f8761189e3de235a4e730e0dc64ca38",
+        "league": "La Liga",
+        "season": "2024-25",
+        "raw_rows": 380,
+        "played": 370,
+        "unique_fixtures": 370,
+        "teams": 20
+      },
+      {
+        "id": 34,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2024-25/fr.1.json",
+        "collected_at": "2026-11-27T13:37:29+00:00",
+        "sha256": "90e9974afe6597452622387ad218f6b0011a5f91f1b426f05152f5b9c105e355",
+        "league": "Ligue 1",
+        "season": "2024-25",
+        "raw_rows": 306,
+        "played": 306,
+        "unique_fixtures": 306,
+        "teams": 18
+      },
+      {
+        "id": 35,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2024-25/it.1.json",
+        "collected_at": "2026-11-27T13:37:30+00:00",
+        "sha256": "7d9bb936de3ccaeec54d57371512a58a5eeb21277e7d5f0882911a834d22b659",
+        "league": "Serie A",
+        "season": "2024-25",
+        "raw_rows": 380,
+        "played": 370,
+        "unique_fixtures": 370,
+        "teams": 20
+      },
+      {
+        "id": 36,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2015-16/de.1.json",
+        "sha256": "dc8d2581ecbdd0752dfb50695c50ff29290e0442f07bf6b46d0d8ad07ac8e843",
+        "bytes": 92107,
+        "collected_at": "2026-11-28T07:57:05+00:00",
+        "path": "2015-16/de.1.json",
+        "league": "Bundesliga",
+        "season": "2015-16",
+        "raw_rows": 306,
+        "played": 306,
+        "unique_fixtures": 306,
+        "teams": 18
+      },
+      {
+        "id": 37,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2015-16/en.1.json",
+        "sha256": "4d8ab70f5d2c29231320be7404310bc1b0fbc6e6be0284e5ee667f581406fead",
+        "bytes": 113631,
+        "collected_at": "2026-11-28T07:57:06+00:00",
+        "path": "2015-16/en.1.json",
+        "league": "Premier League",
+        "season": "2015-16",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 38,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2015-16/es.1.json",
+        "sha256": "a5ded1e65f1e1a3f8fed6617c3287bac91a0855386b12fb236890ab624dec98e",
+        "bytes": 113118,
+        "collected_at": "2026-11-28T07:57:06+00:00",
+        "path": "2015-16/es.1.json",
+        "league": "La Liga",
+        "season": "2015-16",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 39,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2015-16/fr.1.json",
+        "sha256": "6b1ffc6d4de265e57b2f6455e4e502e9bef70d7da407c137ba15dc5a49d44de2",
+        "bytes": 113093,
+        "collected_at": "2026-11-28T07:57:07+00:00",
+        "path": "2015-16/fr.1.json",
+        "league": "Ligue 1",
+        "season": "2015-16",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 40,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2015-16/it.1.json",
+        "sha256": "641ac43494b76fd2f59845cac3f41c279441ced1e167bfec8fa9691b9a275fa7",
+        "bytes": 111286,
+        "collected_at": "2026-11-28T07:57:07+00:00",
+        "path": "2015-16/it.1.json",
+        "league": "Serie A",
+        "season": "2015-16",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 41,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2016-17/de.1.json",
+        "sha256": "56a0d2f20e5050b6eeb0b40f2b32d93f6fe1bda0d52373121b90b6c812a95d4b",
+        "bytes": 92285,
+        "collected_at": "2026-11-28T07:57:08+00:00",
+        "path": "2016-17/de.1.json",
+        "league": "Bundesliga",
+        "season": "2016-17",
+        "raw_rows": 306,
+        "played": 306,
+        "unique_fixtures": 306,
+        "teams": 18
+      },
+      {
+        "id": 42,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2016-17/en.1.json",
+        "sha256": "9c8cdb27355678ab81aacbbabc34a08d00b399aacc28ef4b733da4954a344f17",
+        "bytes": 113759,
+        "collected_at": "2026-11-28T07:57:08+00:00",
+        "path": "2016-17/en.1.json",
+        "league": "Premier League",
+        "season": "2016-17",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 43,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2016-17/es.1.json",
+        "sha256": "e53da5e69849dc41fb5b192f882fe7bc0bc9710aa30f647e2b5b5faea24fbd75",
+        "bytes": 112929,
+        "collected_at": "2026-11-28T07:57:09+00:00",
+        "path": "2016-17/es.1.json",
+        "league": "La Liga",
+        "season": "2016-17",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 44,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2016-17/fr.1.json",
+        "sha256": "adc7a228339a57392640851d002b993cd206e3036e771565b9fa90abf5352eda",
+        "bytes": 112889,
+        "collected_at": "2026-11-28T07:57:09+00:00",
+        "path": "2016-17/fr.1.json",
+        "league": "Ligue 1",
+        "season": "2016-17",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 45,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2016-17/it.1.json",
+        "sha256": "39eb5e084d421af553b77fd14756fe54bf30c18cdb3ce1c77fd5941344e128c3",
+        "bytes": 112044,
+        "collected_at": "2026-11-28T07:57:10+00:00",
+        "path": "2016-17/it.1.json",
+        "league": "Serie A",
+        "season": "2016-17",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 46,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2017-18/de.1.json",
+        "sha256": "bfa1276bef6a5574f504f622a3d41833f65eee00de2c7591dfd375a457dbd311",
+        "bytes": 91935,
+        "collected_at": "2026-11-28T07:57:10+00:00",
+        "path": "2017-18/de.1.json",
+        "league": "Bundesliga",
+        "season": "2017-18",
+        "raw_rows": 306,
+        "played": 306,
+        "unique_fixtures": 306,
+        "teams": 18
+      },
+      {
+        "id": 47,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2017-18/en.1.json",
+        "sha256": "b635f2442a94aa91d85f282fc5e8f7f5dc4f0d04e3e30c4472102f5708d7548c",
+        "bytes": 114087,
+        "collected_at": "2026-11-28T07:57:11+00:00",
+        "path": "2017-18/en.1.json",
+        "league": "Premier League",
+        "season": "2017-18",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 48,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2017-18/es.1.json",
+        "sha256": "6814524c6867e6811f112d8c85e9f01d8ab3b9f26ee01d1c11297a98ff629473",
+        "bytes": 112607,
+        "collected_at": "2026-11-28T07:57:11+00:00",
+        "path": "2017-18/es.1.json",
+        "league": "La Liga",
+        "season": "2017-18",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 49,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2017-18/fr.1.json",
+        "sha256": "a7fc528ef12098acd01c5bc5b16df78a17806771e7850a0b23bd12f722e0898e",
+        "bytes": 113289,
+        "collected_at": "2026-11-28T07:57:12+00:00",
+        "path": "2017-18/fr.1.json",
+        "league": "Ligue 1",
+        "season": "2017-18",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      },
+      {
+        "id": 50,
+        "url": "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2017-18/it.1.json",
+        "sha256": "195b61ec457e597ca149fca429459cb22f803ff400db1c5d63fffa8cff21695e",
+        "bytes": 112024,
+        "collected_at": "2026-11-28T07:57:12+00:00",
+        "path": "2017-18/it.1.json",
+        "league": "Serie A",
+        "season": "2017-18",
+        "raw_rows": 380,
+        "played": 380,
+        "unique_fixtures": 380,
+        "teams": 20
+      }
+    ]
+  },
+  "dyadic_sensitivity": {
+    "overall": {
+      "n": 1893,
+      "successes": 1526,
+      "clubs": 108,
+      "dyads": 591,
+      "frequency": 0.8061278394083465,
+      "se": 0.013664886836715769,
+      "normal95": [
+        0.7793451533555689,
+        0.8329105254611242
+      ]
+    },
+    "test": {
+      "n": 306,
+      "successes": 253,
+      "clubs": 81,
+      "dyads": 236,
+      "frequency": 0.826797385620915,
+      "se": 0.02554466764495252,
+      "normal95": [
+        0.7767307570397638,
+        0.8768640142020662
+      ]
+    },
+    "method": "Dyadic sandwich variance of the mean. Sum squared within-club residual totals, subtract squared within-unordered-pair residual totals to correct double counting, divide by n squared. Club identities are competition-specific. Asymptotic normal 95% interval, no small-sample correction.",
+    "limitation": "Shared league shocks across disjoint clubs and nonstationarity can remain. Supplementary dependence sensitivity after the primary classification was fixed."
+  },
+  "input_hashes": {
+    "sports.sqlite3": "d7c4e64575df752d8daefbbfecc9e446654b5b77da3b9fcc544dfdcc9b948232",
+    "strategy.sqlite3": "852a02fb283121836067f15ee4704ceff012d448fae9a000ff7020b844e7bf38"
+  },
+  "research_source": {
+    "id": "A",
+    "title": "The Soccer Bet That Wins 87% of the Time",
+    "creator": "LINEMAKER SPORTS",
+    "url": "https://www.youtube.com/watch?v=rhu6hanYgJA",
+    "timestamps": []
+  },
+  "primary_decision": "CONTRADICTED WITHIN TESTED SCOPE",
+  "sensitivity_decision": "INCONCLUSIVE",
+  "sensitivity_conclusion": "The repeated-club interval for the held-out sample includes 0.87. The original study's population and price criterion remain unresolved."
+}

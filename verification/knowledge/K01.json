@@ -1,0 +1,10 @@
+{
+  "instrument": "K01",
+  "software_acceptance": "PASS",
+  "tests": "test_k01_version_search_original_source",
+  "measured_scope": {
+    "initial_entries": 27,
+    "contracts": 50
+  },
+  "source": "Public beta seed; synthetic fixtures only inside named software tests"
+}

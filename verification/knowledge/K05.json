@@ -1,0 +1,102 @@
+{
+  "instrument": "K05",
+  "software_acceptance": "PASS",
+  "tests": "test_k05_real_climate_and_sports",
+  "measured_scope": {
+    "climate": {
+      "sample_size": 40,
+      "effect_size": 64.019,
+      "baseline": 325.5725,
+      "uncertainty": [
+        49.75057142857145,
+        79.17280000000005
+      ],
+      "classification": "SUPPORTED WITHIN TESTED SCOPE",
+      "result": {
+        "blocks": 8,
+        "bootstrap_replicates": 989,
+        "classification": "SUPPORTED WITHIN TESTED SCOPE",
+        "early": [
+          1960,
+          1979
+        ],
+        "effect": 64.019,
+        "interval95": [
+          49.75057142857145,
+          79.17280000000005
+        ],
+        "late": [
+          2000,
+          2019
+        ],
+        "mean_a": 389.5915,
+        "mean_b": 325.5725,
+        "n_a": 20,
+        "n_b": 20,
+        "outcome": "annual mean dry-air carbon dioxide mole fraction",
+        "seed": 1405,
+        "unit": "ppm"
+      }
+    },
+    "recovery": {
+      "sample_size": 28464,
+      "effect_size": -0.1264618725793396,
+      "baseline": 1.3922846573894663,
+      "uncertainty": [
+        -0.2623943910489279,
+        0.020717742276816553
+      ],
+      "classification": "INCONCLUSIVE",
+      "result": {
+        "blocks": 50,
+        "bootstrap_replicates": 998,
+        "by_venue": {
+          "away": {
+            "blocks": 50,
+            "bootstrap_replicates": 997,
+            "effect": -0.033914776027839766,
+            "interval95": [
+              -0.2179253649884021,
+              0.1964267204026886
+            ],
+            "mean_a": 1.205128205128205,
+            "mean_b": 1.2390429811560448,
+            "n_a": 39,
+            "n_b": 14169,
+            "seed": 1405
+          },
+          "home": {
+            "blocks": 50,
+            "bootstrap_replicates": 998,
+            "effect": -0.2200196961170513,
+            "interval95": [
+              -0.47664103835978855,
+              -0.055990341391717546
+            ],
+            "mean_a": 1.325,
+            "mean_b": 1.5450196961170513,
+            "n_a": 40,
+            "n_b": 14216,
+            "seed": 1405
+          }
+        },
+        "classification": "INCONCLUSIVE",
+        "effect": -0.1264618725793396,
+        "excluded_middle_or_break": 7357,
+        "interval95": [
+          -0.2623943910489279,
+          0.020717742276816553
+        ],
+        "mean_a": 1.2658227848101267,
+        "mean_b": 1.3922846573894663,
+        "missing_prior": 161,
+        "n_a": 79,
+        "n_b": 28385,
+        "outcome": "goals scored per team appearance",
+        "seed": 1405,
+        "unit": "goals"
+      }
+    }
+  },
+  "source": "Public beta seed; synthetic fixtures only inside named software tests"
+}

@@ -1,10 +1,10 @@
-# DRAGONHYDRA OMNI Strategy Intelligence
+# DRAGONHYDRA OMNI Universal Knowledge Evolution
 
-Run 20 intelligence missions and 25 scientific instruments on a public archive. The scientific laboratory includes 17,991 scored league fixtures and 52 tournament event histories. The Python and browser editions perform the same deterministic calculations offline.
+Search a versioned scientific library, investigate conflicting claims and execute structured research plans. Five knowledge engines connect to 20 intelligence missions and 25 scientific instruments on a public archive. The scientific laboratory includes 17,991 scored league fixtures and 52 tournament event histories. The Python and browser editions perform the same deterministic calculations offline.
 
-[Scientific Strategy Laboratory](https://chatgptopenaiagi.github.io/DRAGONHYDRA-OMNI-INTELLIGENCE/playground/science.html) · [Held-out Over 1.5 results](OVER-1.5-VALIDATION.md) · [Research methods](STRATEGY-METHODOLOGY.md)
+[Open Universal Knowledge Evolution](https://chatgptopenaiagi.github.io/DRAGONHYDRA-OMNI-INTELLIGENCE/playground/knowledge.html) · [Reproducibility guide](REPRODUCIBILITY-GUIDE.md) · [Scientific Strategy Laboratory](https://chatgptopenaiagi.github.io/DRAGONHYDRA-OMNI-INTELLIGENCE/playground/science.html) · [Held-out Over 1.5 results](OVER-1.5-VALIDATION.md) · [Research methods](STRATEGY-METHODOLOGY.md)
 
-[Open the playground](https://chatgptopenaiagi.github.io/DRAGONHYDRA-OMNI-INTELLIGENCE/playground/) · [Download the beta](https://github.com/chatgptopenaiagi/DRAGONHYDRA-OMNI-INTELLIGENCE/releases/tag/v0.5.0-beta.1) · [Quick start](QUICKSTART.md)
+[Open the playground](https://chatgptopenaiagi.github.io/DRAGONHYDRA-OMNI-INTELLIGENCE/playground/) · [Download the beta](https://github.com/chatgptopenaiagi/DRAGONHYDRA-OMNI-INTELLIGENCE/releases/tag/v0.6.0-beta.1) · [Quick start](QUICKSTART.md)
 
 | Start here | What you get |
 |---|---|

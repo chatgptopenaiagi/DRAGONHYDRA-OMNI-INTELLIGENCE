@@ -10,7 +10,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from . import INSTRUMENTS, MISSIONS, connect, history, import_results, run_mission, save_quote, sources, status
+from . import ALL_INSTRUMENTS, INSTRUMENTS, MISSIONS, connect, history, import_results, run_mission, save_quote, sources, status
 from .network import interpret
 from .store import MAX_FILE, notebook_path
 
@@ -55,7 +55,7 @@ class Handler(BaseHTTPRequestHandler):
             return self.reply(html.encode(),"text/html; charset=utf-8")
         if path == "/api/state":
             with connect() as db:
-                return self.reply({"status":status(db),"missions":INSTRUMENTS,"history":history(db),"sources":sources(db)})
+                return self.reply({"status":status(db),"missions":ALL_INSTRUMENTS,"history":history(db),"sources":sources(db)})
         if path.startswith("/api/report/"):
             with connect() as db:
                 report_id = path.rsplit("/",1)[-1]

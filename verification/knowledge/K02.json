@@ -1,0 +1,78 @@
+{
+  "instrument": "K02",
+  "software_acceptance": "PASS",
+  "tests": "test_k02_synthetic_shift_stable_and_power",
+  "measured_scope": {
+    "n": 1893,
+    "drift": {
+      "n": 1893,
+      "max_cusum": 8.726713817005306,
+      "split": 230,
+      "p": 0.972,
+      "alpha": 0.01,
+      "block": 8,
+      "permutations": 499,
+      "classification": "STABLE WITHIN TESTED PERIODS"
+    },
+    "distribution": {
+      "population_stability_index": 0.014851695364955718,
+      "ks_distance": 0.21895424836601307,
+      "calibration_by_period": {
+        "train": {
+          "n": 1299,
+          "brier": 0.15886927982311067,
+          "log_loss": 0.49771875919146297,
+          "calibration": [
+            {
+              "bin": 7,
+              "n": 1028,
+              "estimate": 0.7564639638257427,
+              "observed": 0.7908560311284046
+            },
+            {
+              "bin": 8,
+              "n": 271,
+              "estimate": 0.8123682811418617,
+              "observed": 0.8450184501845018
+            }
+          ]
+        },
+        "test": {
+          "n": 306,
+          "brier": 0.1476055266595661,
+          "log_loss": 0.47351555119220845,
+          "calibration": [
+            {
+              "bin": 7,
+              "n": 239,
+              "estimate": 0.7580208698896327,
+              "observed": 0.8242677824267782
+            },
+            {
+              "bin": 8,
+              "n": 67,
+              "estimate": 0.821978248527787,
+              "observed": 0.835820895522388
+            }
+          ]
+        }
+      },
+      "final_minus_train": {
+        "n_a": 306,
+        "n_b": 1299,
+        "mean_a": 0.826797385620915,
+        "mean_b": 0.8021555042340262,
+        "effect": 0.02464188138688883,
+        "interval95": [
+          -0.024722886329058946,
+          0.08102608422375868
+        ],
+        "blocks": 67,
+        "bootstrap_replicates": 1000,
+        "seed": 1405
+      },
+      "direction": "INCONCLUSIVE"
+    }
+  },
+  "source": "Public beta seed; synthetic fixtures only inside named software tests"
+}

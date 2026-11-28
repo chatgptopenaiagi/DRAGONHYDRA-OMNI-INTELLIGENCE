@@ -1,0 +1,16 @@
+{
+  "method_digest": "7afd37eef9668a264ec8415b1f8dcb10eae2dc3325f17f75c1b7b92a488a84ed",
+  "modules": {
+    "knowledge-up.sql": "f0221e87918da07ff0c462c9cdfe947c3a193cacfea4cc087532c73c5fe0d060",
+    "knowledge.py": "69a9a9ceea5cacce1339c5e058e106c68ac5cf589be4df80ca50f13e05b988a8",
+    "knowledge_io.py": "688011b7324eeba9d1532118b1f9a97be5b607331e58fe2c683b0c0f850dd326",
+    "knowledge_memory.py": "2015dd4923696eeb6d10ccd7dcd8608740bbb7132506b52a04c00aac88ec6e74",
+    "knowledge_methods.py": "16fc382e8a3d6845f1f483a07ecabb7cb3231cb5ec9ab4a58c5fcf0b6fdd9926",
+    "knowledge_service.py": "7af4e9d414b5605fbc4386c3613b2b46f7b342254bbe6033a144cc480ff873d3",
+    "strategy_events.py": "34e7655b7201f915ca4a9730294120175643b3c13e8961fae05fcd9f1f945a4d",
+    "strategy_goals.py": "9f4b5129f30c34c301bbb40f04a82d2b8a78d4ab777ddd203d3d0166cdaa13a5",
+    "strategy_lab.py": "b1d515ae047f23066d479fff7e69eb40a62ada4581ee9f33d45a1aaaa02718e4",
+    "strategy_markets.py": "2408af872b969e501d90cee14a4d87d5e41d550815bfed812e460d402a592406",
+    "strategy_store.py": "b664acc1a8e1425bb7202aea77f735a362720546cc6d86fe22ff26aa032356c2"
+  }
+}

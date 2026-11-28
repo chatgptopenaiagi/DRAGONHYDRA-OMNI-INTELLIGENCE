@@ -1,0 +1,1416 @@
+[
+  {
+    "id": "Q01",
+    "purpose": "Global Football Intelligence",
+    "method": "Analyze tomorrow's football fixtures across available international leagues, retrieve historical results, compare available odds, calculate implied probabilities, evaluate statistical patterns, identify missing information and prepare an evidence-linked research report.",
+    "required_datasets": [
+      "fixtures",
+      "details",
+      "form",
+      "markets"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "Offline or explicit connected collection",
+    "limits": "20 legacy dispatch methods",
+    "inputs": {
+      "team": "optional string",
+      "league": "optional string",
+      "connected": "boolean"
+    },
+    "outputs": {
+      "mission": "string",
+      "findings": "object",
+      "evidence": "array"
+    },
+    "limitations": "Coverage depends on available provider records.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "Q02",
+    "purpose": "Global Sporting Awareness",
+    "method": "Discover all sporting events scheduled for the next 24 hours across supported providers, classify them by sport, country, competition and starting time, collect available statistics and create a comprehensive chronological intelligence dashboard.",
+    "required_datasets": [
+      "fixtures",
+      "details"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "Offline or explicit connected collection",
+    "limits": "20 legacy dispatch methods",
+    "inputs": {
+      "team": "optional string",
+      "league": "optional string",
+      "connected": "boolean"
+    },
+    "outputs": {
+      "mission": "string",
+      "findings": "object",
+      "evidence": "array"
+    },
+    "limitations": "Coverage depends on available provider records.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "Q03",
+    "purpose": "Bookmaker Comparison",
+    "method": "Retrieve available odds for upcoming football matches from independent providers, normalize the odds formats, calculate bookmaker margins, compare implied probabilities, identify significant differences and document the sources and collection timestamps.",
+    "required_datasets": [
+      "fixtures",
+      "details",
+      "markets"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "Offline or explicit connected collection",
+    "limits": "20 legacy dispatch methods",
+    "inputs": {
+      "team": "optional string",
+      "league": "optional string",
+      "connected": "boolean"
+    },
+    "outputs": {
+      "mission": "string",
+      "findings": "object",
+      "evidence": "array"
+    },
+    "limitations": "Coverage depends on available provider records.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "Q04",
+    "purpose": "Historical Team Performance",
+    "method": "Analyze the last 50 available matches of each team participating in tomorrow's football fixtures, calculate win, draw and loss frequencies, examine goal distributions, distinguish home and away performance and generate comparative statistical reports.",
+    "required_datasets": [
+      "fixtures",
+      "details",
+      "form"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "Offline or explicit connected collection",
+    "limits": "20 legacy dispatch methods",
+    "inputs": {
+      "team": "optional string",
+      "league": "optional string",
+      "connected": "boolean"
+    },
+    "outputs": {
+      "mission": "string",
+      "findings": "object",
+      "evidence": "array"
+    },
+    "limitations": "Coverage depends on available provider records.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "Q05",
+    "purpose": "Statistical Probability Research",
+    "method": "Calculate estimated home-win, draw and away-win probabilities for upcoming football matches using historical frequencies, Elo ratings and Poisson models where supported. Compare the results against available market probabilities and explain the limitations of each model.",
+    "required_datasets": [
+      "fixtures",
+      "details",
+      "forecast",
+      "markets"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "Offline or explicit connected collection",
+    "limits": "20 legacy dispatch methods",
+    "inputs": {
+      "team": "optional string",
+      "league": "optional string",
+      "connected": "boolean"
+    },
+    "outputs": {
+      "mission": "string",
+      "findings": "object",
+      "evidence": "array"
+    },
+    "limitations": "Coverage depends on available provider records.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "Q06",
+    "purpose": "Odds Movement Intelligence",
+    "method": "Collect available opening and current odds for selected sporting events, calculate percentage changes, identify significant market movements, investigate documented events that might explain those movements and distinguish verified information from speculation.",
+    "required_datasets": [
+      "fixtures",
+      "movement",
+      "news"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "Offline or explicit connected collection",
+    "limits": "20 legacy dispatch methods",
+    "inputs": {
+      "team": "optional string",
+      "league": "optional string",
+      "connected": "boolean"
+    },
+    "outputs": {
+      "mission": "string",
+      "findings": "object",
+      "evidence": "array"
+    },
+    "limitations": "Coverage depends on available provider records.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "Q07",
+    "purpose": "Mathematical Market Analysis",
+    "method": "Analyze available football betting markets, calculate overround, normalized probabilities and theoretical fair odds, compare mathematical results across providers and identify inconsistencies requiring further investigation.",
+    "required_datasets": [
+      "markets"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "Offline or explicit connected collection",
+    "limits": "20 legacy dispatch methods",
+    "inputs": {
+      "team": "optional string",
+      "league": "optional string",
+      "connected": "boolean"
+    },
+    "outputs": {
+      "mission": "string",
+      "findings": "object",
+      "evidence": "array"
+    },
+    "limitations": "Coverage depends on available provider records.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "Q08",
+    "purpose": "Football Goals Intelligence",
+    "method": "Investigate historical goal-scoring patterns for upcoming football matches, calculate average goals scored and conceded, analyze over/under frequencies, evaluate both-teams-to-score statistics and generate evidence-supported probability estimates.",
+    "required_datasets": [
+      "fixtures",
+      "details",
+      "goals"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "Offline or explicit connected collection",
+    "limits": "20 legacy dispatch methods",
+    "inputs": {
+      "team": "optional string",
+      "league": "optional string",
+      "connected": "boolean"
+    },
+    "outputs": {
+      "mission": "string",
+      "findings": "object",
+      "evidence": "array"
+    },
+    "limitations": "Coverage depends on available provider records.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "Q09",
+    "purpose": "Live Sporting Awareness",
+    "method": "Monitor available live sporting events, collect score updates, detect changes in match status, compare independent information sources, identify delayed or contradictory observations and maintain a continuously updated intelligence report.",
+    "required_datasets": [
+      "fixtures",
+      "conflicts"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "Offline or explicit connected collection",
+    "limits": "20 legacy dispatch methods",
+    "inputs": {
+      "team": "optional string",
+      "league": "optional string",
+      "connected": "boolean"
+    },
+    "outputs": {
+      "mission": "string",
+      "findings": "object",
+      "evidence": "array"
+    },
+    "limitations": "Coverage depends on available provider records.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "Q10",
+    "purpose": "Historical Pattern Discovery",
+    "method": "Search the complete available historical sports database for recurring statistical patterns across teams, leagues and seasons. Evaluate whether these patterns remain consistent over time and distinguish statistically meaningful relationships from random variation.",
+    "required_datasets": [
+      "leagues",
+      "patterns"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "Offline or explicit connected collection",
+    "limits": "20 legacy dispatch methods",
+    "inputs": {
+      "team": "optional string",
+      "league": "optional string",
+      "connected": "boolean"
+    },
+    "outputs": {
+      "mission": "string",
+      "findings": "object",
+      "evidence": "array"
+    },
+    "limitations": "Coverage depends on available provider records.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "Q11",
+    "purpose": "Multisport Intelligence",
+    "method": "Analyze upcoming football, basketball, tennis, ice hockey and baseball events using available historical records, current information, mathematical calculations and sport-specific statistical models. Produce a unified comparative research dashboard.",
+    "required_datasets": [
+      "fixtures",
+      "details",
+      "form",
+      "multisport"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "Offline or explicit connected collection",
+    "limits": "20 legacy dispatch methods",
+    "inputs": {
+      "team": "optional string",
+      "league": "optional string",
+      "connected": "boolean"
+    },
+    "outputs": {
+      "mission": "string",
+      "findings": "object",
+      "evidence": "array"
+    },
+    "limitations": "Coverage depends on available provider records.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "Q12",
+    "purpose": "Team Form and Competitive Strength",
+    "method": "Evaluate the current form of teams participating in upcoming fixtures, investigate recent performances, strength of opponents, home advantage, rest periods and documented absences, and create evidence-linked comparative strength assessments.",
+    "required_datasets": [
+      "fixtures",
+      "details",
+      "form",
+      "forecast",
+      "news"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "Offline or explicit connected collection",
+    "limits": "20 legacy dispatch methods",
+    "inputs": {
+      "team": "optional string",
+      "league": "optional string",
+      "connected": "boolean"
+    },
+    "outputs": {
+      "mission": "string",
+      "findings": "object",
+      "evidence": "array"
+    },
+    "limitations": "Coverage depends on available provider records.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "Q13",
+    "purpose": "Statistical Model Competition",
+    "method": "Apply available statistical models to historical sporting datasets, compare their performance using Brier scores, logarithmic loss and calibration measurements, identify the strongest validated methods and document their weaknesses.",
+    "required_datasets": [
+      "validation"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "Offline or explicit connected collection",
+    "limits": "20 legacy dispatch methods",
+    "inputs": {
+      "team": "optional string",
+      "league": "optional string",
+      "connected": "boolean"
+    },
+    "outputs": {
+      "mission": "string",
+      "findings": "object",
+      "evidence": "array"
+    },
+    "limitations": "Coverage depends on available provider records.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "Q14",
+    "purpose": "Universal Historical Data Discovery",
+    "method": "Discover relevant CSV, JSON, XML, SQL, Excel and ZIP sports datasets across the authorized local computer resources, identify their contents, detect duplicates and inconsistencies, import supported records into PostgreSQL and generate a searchable knowledge inventory.",
+    "required_datasets": [
+      "inventory"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "Offline or explicit connected collection",
+    "limits": "20 legacy dispatch methods",
+    "inputs": {
+      "team": "optional string",
+      "league": "optional string",
+      "connected": "boolean"
+    },
+    "outputs": {
+      "mission": "string",
+      "findings": "object",
+      "evidence": "array"
+    },
+    "limitations": "Coverage depends on available provider records.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "Q15",
+    "purpose": "Internet Source Intelligence",
+    "method": "Discover accessible sporting websites, APIs, RSS feeds and statistical archives. Evaluate their data coverage, freshness, reliability and consistency, compare their information against existing database records and recommend appropriate sources for continuous monitoring.",
+    "required_datasets": [
+      "sources",
+      "fixtures",
+      "news",
+      "conflicts"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "Offline or explicit connected collection",
+    "limits": "20 legacy dispatch methods",
+    "inputs": {
+      "team": "optional string",
+      "league": "optional string",
+      "connected": "boolean"
+    },
+    "outputs": {
+      "mission": "string",
+      "findings": "object",
+      "evidence": "array"
+    },
+    "limitations": "Coverage depends on available provider records.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "Q16",
+    "purpose": "Football League Comparative Research",
+    "method": "Compare available historical data across major international football leagues, analyze scoring frequencies, home advantage, draw percentages, result distributions and seasonal changes, and prepare a comprehensive scientific comparison.",
+    "required_datasets": [
+      "leagues"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "Offline or explicit connected collection",
+    "limits": "20 legacy dispatch methods",
+    "inputs": {
+      "team": "optional string",
+      "league": "optional string",
+      "connected": "boolean"
+    },
+    "outputs": {
+      "mission": "string",
+      "findings": "object",
+      "evidence": "array"
+    },
+    "limitations": "Coverage depends on available provider records.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "Q17",
+    "purpose": "Historical Prediction Validation",
+    "method": "Reconstruct historical probability estimates using only information available before each sporting event, compare those estimates against actual results, measure predictive performance, identify potential overfitting and prevent future-information leakage.",
+    "required_datasets": [
+      "validation"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "Offline or explicit connected collection",
+    "limits": "20 legacy dispatch methods",
+    "inputs": {
+      "team": "optional string",
+      "league": "optional string",
+      "connected": "boolean"
+    },
+    "outputs": {
+      "mission": "string",
+      "findings": "object",
+      "evidence": "array"
+    },
+    "limitations": "Coverage depends on available provider records.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "Q18",
+    "purpose": "Sporting News and Information Correlation",
+    "method": "Collect recent sporting news, official team announcements, injury reports, lineup information and competition developments. Correlate documented information with upcoming fixtures and historical performance while clearly separating facts from AI interpretations.",
+    "required_datasets": [
+      "fixtures",
+      "details",
+      "news",
+      "form"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "Offline or explicit connected collection",
+    "limits": "20 legacy dispatch methods",
+    "inputs": {
+      "team": "optional string",
+      "league": "optional string",
+      "connected": "boolean"
+    },
+    "outputs": {
+      "mission": "string",
+      "findings": "object",
+      "evidence": "array"
+    },
+    "limitations": "Coverage depends on available provider records.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "Q19",
+    "purpose": "Autonomous Daily Intelligence Report",
+    "method": "Automatically generate a daily sporting intelligence report containing upcoming fixtures, recent results, live event status, available odds, mathematical calculations, statistical research, significant news, source conflicts and unresolved information gaps. Preserve the completed report in persistent memory.",
+    "required_datasets": [
+      "fixtures",
+      "details",
+      "recent",
+      "markets",
+      "leagues",
+      "news",
+      "conflicts"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "Offline or explicit connected collection",
+    "limits": "20 legacy dispatch methods",
+    "inputs": {
+      "team": "optional string",
+      "league": "optional string",
+      "connected": "boolean"
+    },
+    "outputs": {
+      "mission": "string",
+      "findings": "object",
+      "evidence": "array"
+    },
+    "limitations": "Coverage depends on available provider records.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "Q20",
+    "purpose": "Universal Central Awareness Mission",
+    "method": "Activate all available and appropriate DRAGONHYDRA computational instruments, including local Qwen intelligence, PostgreSQL, Anaconda, mathematical engines, web scraping tools, sports APIs, historical datasets and optional OpenAI assistance.\n\nDiscover relevant sporting information, validate its authenticity and freshness, identify relationships between historical and current observations, perform mathematical and statistical analysis, investigate contradictions, generate evidence-linked conclusions, preserve newly acquired knowledge and present a comprehensive intelligence report through the Joomla portal.",
+    "required_datasets": [
+      "fixtures",
+      "details",
+      "recent",
+      "markets",
+      "leagues",
+      "validation",
+      "news",
+      "sources",
+      "conflicts"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "Offline or explicit connected collection",
+    "limits": "20 legacy dispatch methods",
+    "inputs": {
+      "team": "optional string",
+      "league": "optional string",
+      "connected": "boolean"
+    },
+    "outputs": {
+      "mission": "string",
+      "findings": "object",
+      "evidence": "array"
+    },
+    "limitations": "Coverage depends on available provider records.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S01",
+    "purpose": "Over 1.5 goals",
+    "method": "Earlier-date season means, head-to-head proportion and last-five scoring. Compare with all league matches and the final season.",
+    "required_datasets": [
+      "League fixtures and scores"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "One archive omits cup matches and unresolved club aliases.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S02",
+    "purpose": "Probability and expected value",
+    "method": "q=1/d; EV=p×d−1; overround=Σq−1; normalized probability=q/Σq.",
+    "required_datasets": [
+      "Exhaustive prices and an independent estimate"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "Probability bounds are scenario inputs.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S03",
+    "purpose": "Multi-provider odds",
+    "method": "Group by fixture, kickoff, settlement, market, line, phase and instant. Compare exhaustive snapshots.",
+    "required_datasets": [
+      "Timestamped equivalent quote sets from distinct named providers"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "Two books from one aggregator provide one documentary source.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S04",
+    "purpose": "Closing line value",
+    "method": "CLV=d_recorded/d_close−1; compare proportionally normalized probabilities.",
+    "required_datasets": [
+      "Comparable recorded and cited closing prices"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "A final observed quote needs a closing reference.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S05",
+    "purpose": "Recent-form bias",
+    "method": "Chronological logistic models with venue, pre-match Elo and goal differential with and without last-five form.",
+    "required_datasets": [
+      "Dated league scores and opponent identities"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "The models omit injuries and market expectations unless separately sourced.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S06",
+    "purpose": "New-manager effect",
+    "method": "Compare changes in points per game against a same-league control matched on prior form and opponent performance.",
+    "required_datasets": [
+      "Documented dated appointments and fixtures"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "Selection and squad changes may confound a matched comparison.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S07",
+    "purpose": "Cup competition favorites",
+    "method": "Select the largest normalized home/away probability in a 1X2 knockout snapshot, then compare with regulation results.",
+    "required_datasets": [
+      "Cup format, knockout stage, regulation outcome and 1X2 prices"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "Rotation and neutral venues need independent documentation.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S08",
+    "purpose": "Over/Under 2.5 goals",
+    "method": "Summarize target frequencies and goal histograms; compare with pre-match no-margin probabilities and calibration bins.",
+    "required_datasets": [
+      "League scores and two-sided Over/Under 2.5 prices"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "A pricing discrepancy alone cannot identify public demand.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S09",
+    "purpose": "Both teams to score",
+    "method": "Both goals positive; tabulate clean sheets, correlation and proper scores for documented prices.",
+    "required_datasets": [
+      "Full-time scores and complete BTTS snapshots"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "A frequency is specific to the observed period.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S10",
+    "purpose": "Referee statistics",
+    "method": "Aggregate assigned regulation fixtures, fouls, dismissals and cautions above a configurable minimum.",
+    "required_datasets": [
+      "Named officials, assigned games and disciplinary events"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "Foul Committed and second-yellow definitions follow StatsBomb.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S11",
+    "purpose": "Rule changes",
+    "method": "Compare available per-match metrics on either side within a competition and a fixed window.",
+    "required_datasets": [
+      "Cited effective dates and comparable measurements"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "Concurrent changes limit causal attribution.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S12",
+    "purpose": "Environment and congestion",
+    "method": "Compare chronological venue/strength forecasts with and without preceding league-fixture intervals.",
+    "required_datasets": [
+      "Dated fixtures; optional measured weather and travel"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "League-only rest can overestimate recovery time between all competitions.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S13",
+    "purpose": "Draw No Bet and AH 0",
+    "method": "Enumerate win, draw-refund and loss from the chosen side; EV=p_win(d−1)−p_loss.",
+    "required_datasets": [
+      "Explicit regulation prices, outcomes and refund terms"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "Voids and competition-specific settlement may differ.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S14",
+    "purpose": "Double Chance and AH +0.5",
+    "method": "Enumerate home/draw/away; a chosen side wins when level or ahead.",
+    "required_datasets": [
+      "Regulation outcome set and chosen side"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "Home-or-away excludes draws and has no single-side +0.5 equivalent.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S15",
+    "purpose": "Cash-out and transaction costs",
+    "method": "Compare net offer with probability-weighted settlement after commission.",
+    "required_datasets": [
+      "Synthetic or historical terms, remaining probability and offer"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "Probability error changes the comparison.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S16",
+    "purpose": "Accumulator and system mathematics",
+    "method": "Enumerate binary states, weight by a specified joint law and sum returns across k-of-n combinations.",
+    "required_datasets": [
+      "Leg prices and probabilities; joint distribution for dependent legs"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "Synthetic laws describe only their stated dependence assumptions.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S17",
+    "purpose": "Opening and closing price sequence",
+    "method": "Order provider snapshots; compute elapsed time, changes and dispersion of log prices.",
+    "required_datasets": [
+      "Two or more equivalent pre-match snapshots"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "Opening and closing labels require separate documentary evidence.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S18",
+    "purpose": "Team news and latency",
+    "method": "Bracket a dated announcement with the adjacent changed observations from one provider.",
+    "required_datasets": [
+      "Cited precise announcements and pre-match price sequences"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "The true change time lies between polls.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S19",
+    "purpose": "In-play states",
+    "method": "Reconstruct score from ordered regulation events and compare later goals with available market states.",
+    "required_datasets": [
+      "Timestamped goals, match periods and optional in-play quotes"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "Recorded match minutes omit wall-clock market latency.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S20",
+    "purpose": "Red-card impact",
+    "method": "Match by side, minute and pre-dismissal score difference against fixtures without dismissals.",
+    "required_datasets": [
+      "Ordered dismissals and goals in complete regulation fixtures"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "Small samples and nonrandom dismissals limit causal claims.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S21",
+    "purpose": "Corners and trailing favorites",
+    "method": "Match a documented regulation favorite to timestamped goals and corners, compare trailing and non-trailing favorites.",
+    "required_datasets": [
+      "Equivalent pre-match 1X2 prices, goals and corner events"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "Strength and game states can be associated with tactics.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S22",
+    "purpose": "Late-game margins",
+    "method": "Compare exhaustive in-play snapshots by phase within fixture, provider, rules and line.",
+    "required_datasets": [
+      "Complete timestamped in-play price sets with match minutes"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "Suspended prices and missing snapshots limit interval coverage.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S23",
+    "purpose": "Promotion terms",
+    "method": "Weight capped redeemable credit by completion probability, subtract turnover costs and withdrawal fees.",
+    "required_datasets": [
+      "Documented or synthetic terms and eligibility"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "Costs and eligibility depend on the specified terms.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S24",
+    "purpose": "Historical performance and risk",
+    "method": "Chronological net results, peak-to-trough decline, losing runs, monthly totals and seeded resampling.",
+    "required_datasets": [
+      "Virtual ledger entries with probabilities, outcomes, dates and source references"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "IID resampling can miss clustered losses.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "S25",
+    "purpose": "Universal strategy validation",
+    "method": "Run S01–S24 sequentially; retain scope, sample, missing inputs, uncertainty and contradictory findings.",
+    "required_datasets": [
+      "Available league and event archives, operator evidence and scenario inputs"
+    ],
+    "domains": [
+      "sports"
+    ],
+    "network": "None",
+    "limits": "Serialized scientific execution",
+    "inputs": {
+      "parameters": "validated per instrument",
+      "league": "optional string"
+    },
+    "outputs": {
+      "findings": "object",
+      "sample_size": "integer",
+      "classification": "enum"
+    },
+    "limitations": "Multiple exploratory comparisons and repeated teams limit generalization.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "K01",
+    "purpose": "Strategy Knowledge Library",
+    "method": "Versioned term index and relational discovery",
+    "required_datasets": [
+      "Versioned knowledge and cited evidence"
+    ],
+    "domains": [
+      "sports",
+      "climate",
+      "general"
+    ],
+    "network": "None",
+    "limits": "One worker, inputs up to 50,000 rows; search up to 500 entries",
+    "inputs": {
+      "action": "registered command",
+      "request": "validated JSON object"
+    },
+    "outputs": {
+      "result": "bounded structured data"
+    },
+    "limitations": "Text mapping is limited to installed deterministic methods.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "K02",
+    "purpose": "Strategy Evolution Engine",
+    "method": "Chronological block-permutation scan",
+    "required_datasets": [
+      "Versioned knowledge and cited evidence"
+    ],
+    "domains": [
+      "sports",
+      "climate",
+      "general"
+    ],
+    "network": "None",
+    "limits": "One worker, inputs up to 50,000 rows; search up to 500 entries",
+    "inputs": {
+      "action": "registered command",
+      "request": "validated JSON object"
+    },
+    "outputs": {
+      "result": "bounded structured data"
+    },
+    "limitations": "Text mapping is limited to installed deterministic methods.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "K03",
+    "purpose": "Scientific Contradiction Engine",
+    "method": "Compare scope, definitions, methodology and uncertainty",
+    "required_datasets": [
+      "Versioned knowledge and cited evidence"
+    ],
+    "domains": [
+      "sports",
+      "climate",
+      "general"
+    ],
+    "network": "None",
+    "limits": "One worker, inputs up to 50,000 rows; search up to 500 entries",
+    "inputs": {
+      "action": "registered command",
+      "request": "validated JSON object"
+    },
+    "outputs": {
+      "result": "bounded structured data"
+    },
+    "limitations": "Text mapping is limited to installed deterministic methods.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "K04",
+    "purpose": "Persistent Scientific Memory",
+    "method": "Content fingerprint, transactional reuse and immutable receipts",
+    "required_datasets": [
+      "Versioned knowledge and cited evidence"
+    ],
+    "domains": [
+      "sports",
+      "climate",
+      "general"
+    ],
+    "network": "None",
+    "limits": "One worker, inputs up to 50,000 rows; search up to 500 entries",
+    "inputs": {
+      "action": "registered command",
+      "request": "validated JSON object"
+    },
+    "outputs": {
+      "result": "bounded structured data"
+    },
+    "limitations": "Text mapping is limited to installed deterministic methods.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  },
+  {
+    "id": "K05",
+    "purpose": "Universal Hypothesis Laboratory",
+    "method": "Validated plan-to-method dispatch",
+    "required_datasets": [
+      "Versioned knowledge and cited evidence"
+    ],
+    "domains": [
+      "sports",
+      "climate",
+      "general"
+    ],
+    "network": "None",
+    "limits": "One worker, inputs up to 50,000 rows; search up to 500 entries",
+    "inputs": {
+      "action": "registered command",
+      "request": "validated JSON object"
+    },
+    "outputs": {
+      "result": "bounded structured data"
+    },
+    "limitations": "Text mapping is limited to installed deterministic methods.",
+    "version": "1",
+    "authority": "deterministic",
+    "resources": "CPU, local memory and SQLite or browser worker",
+    "evidence": "Original source or content digest and explicit clocks"
+  }
+]

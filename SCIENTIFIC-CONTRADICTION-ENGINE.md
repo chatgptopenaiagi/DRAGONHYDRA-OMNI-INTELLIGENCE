@@ -1,0 +1,7 @@
+# Scientific contradiction engine
+
+K03 accepts two structured claims with text, source, period, units, definitions, population, dataset, methodology and assumptions. Numeric estimates may include intervals and sample sizes. Formula claims can supply a common input assignment and arithmetic expressions over named variables. The evaluator permits only numbers, names and elementary arithmetic. A rational counterexample disproves an alleged identity on its stated domain. Agreement on one example does not establish an identity.
+
+Context differences are preserved alongside the classification. A different unit, period or population can explain an apparent conflict. Missing context, incompatible estimates and conflicting factual or mathematical claims remain inspectable. Interval overlap is a screening heuristic and does not replace a paired comparison or a test of the difference.
+
+The original source reported approximately 87%. The archived study observed 80.61% overall and 82.68% on the held-out sample. The exact benchmark falls outside the held-out Wilson and league-block intervals but inside the two-club dependence sensitivity interval. Original fixtures, competition coverage, exact dates, selection records, and archived qualifying prices are missing. The initial cross-source contradiction remains unresolved, with insufficient evidence to determine why the numbers differ. No inference about intent follows. [Original presenter reference](https://www.youtube.com/watch?v=rhu6hanYgJA)
