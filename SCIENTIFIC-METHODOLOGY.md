@@ -1,0 +1,9 @@
+# Scientific methodology
+
+Record the claim, proposed contrast and measurement unit before running a test. Preserve pre-match feature cutoffs, training, validation and held-out boundaries. Specify the sampling unit in an interval calculation. Distinguish a person, team appearance, fixture, league-season, station-year and five-year time block. Inspect missing exposure, altered inclusion, repeated entities, selection frequency and changing coverage.
+
+The cross-domain contrast is the mean in group A minus the mean in group B. One seeded bootstrap samples blocks with replacement, preserves within-block group membership and computes a percentile interval from up to 1,000 valid replicates. Sparse groups or fewer than four blocks yield insufficient uncertainty information. Dependence across blocks and nonrandom selection can still affect coverage. The NOAA grouping uses five-year calendar blocks and measures one station's period difference. The football grouping uses league-season blocks. Neither observational comparison identifies a causal intervention.
+
+The change-point test scans eligible splits and compares the maximum statistic with the maximum under block permutations. The predetermined 0.01 level addresses repeated split selection within that scan. Additional plots, leagues and parameter configurations are exploratory. The historical study archives negative configurations. A general correction across every future hypothesis, an external player-level injury adjustment and a formal prospective power analysis are unavailable.
+
+Results contain an original hypothesis, methods, scope, baseline and effect when defined, uncertainty, evidence, missing information and interpretation. Statistical support applies to the specified measurement and population. A distribution change may require more observations or a new design.

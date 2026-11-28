@@ -1,0 +1,70 @@
+{
+  "registry": {
+    "patch_applies": true,
+    "isolated_control_db": "ok",
+    "engines": {
+      "K01": "PASS",
+      "K02": "PASS",
+      "K03": "PASS",
+      "K04": "PASS",
+      "K05": "PASS"
+    },
+    "operational_registry_deployed": false
+  },
+  "joomla_isolation": {
+    "isolated_joomla": "6.2.0",
+    "temporary_table_stage": {
+      "mode": "--stage",
+      "item": {
+        "id": 102,
+        "title": "UNIVERSAL KNOWLEDGE EVOLUTION",
+        "link": "/joomla6/media/dragonhydra-knowledge-060/knowledge.html",
+        "published": 1,
+        "menutype": "mainmenu"
+      },
+      "added": 1
+    },
+    "unchanged_before_apply": {
+      "mode": "--inspect",
+      "item": null,
+      "added": 0
+    },
+    "idempotent": {
+      "mode": "--apply",
+      "item": {
+        "id": 102,
+        "title": "UNIVERSAL KNOWLEDGE EVOLUTION",
+        "link": "/joomla6/media/dragonhydra-knowledge-060/knowledge.html",
+        "published": 1,
+        "menutype": "mainmenu"
+      },
+      "added": 0
+    },
+    "live": "Joomla configuration ACL prevents CLI bootstrap for this Windows account"
+  },
+  "component": {
+    "staged_component": true,
+    "http_navigation": true,
+    "http_lab": true,
+    "admin_menu_table": false
+  },
+  "postgres": {
+    "server": 180006,
+    "mirrors": 2,
+    "table_count": 12,
+    "exact_receipt": true,
+    "reversed": true
+  },
+  "local_model": {
+    "domain": "sports",
+    "registered_method": "recovery",
+    "sources": "operator public example",
+    "executed_automatically": false,
+    "gpu_samples": 25,
+    "gpu_percent_range": [
+      1,
+      52
+    ],
+    "gpu_peak_used_mib": 4768
+  }
+}

@@ -5,7 +5,7 @@ Install the wheel from the release with Python 3.11 or later. The core uses the 
 ```sh
 python -m venv .venv
 # Activate this environment, then run:
-python -m pip install ./dragonhydra_omni_intelligence-0.5.0b1-py3-none-any.whl
+python -m pip install ./dragonhydra_omni_intelligence-0.6.0b1-py3-none-any.whl
 dragonhydra --help
 dragonhydra --version
 dragonhydra dashboard

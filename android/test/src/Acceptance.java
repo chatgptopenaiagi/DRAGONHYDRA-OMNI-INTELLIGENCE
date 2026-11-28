@@ -61,6 +61,25 @@ public final class Acceptance extends Instrumentation {
         checks.put("25-instrument menu; offline S01 executed, persisted and reproduced 253 held-out successes");
         runOnMainSync(lab::finish);
     }
+    void evolution(JSONArray checks)throws Exception {
+        Intent launch=new Intent().setClassName(PKG,PKG+".ScienceActivity").putExtra("knowledge",true).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+        Activity lab=startActivitySync(launch);
+        Field field=lab.getClass().getDeclaredField("web");field.setAccessible(true);
+        android.webkit.WebView web=(android.webkit.WebView)field.get(lab);
+        String state="";
+        for(int i=0;i<300;i++){Thread.sleep(300);state=js(web,"document.querySelector('#status')?.textContent");if(state.contains("Notebook ready"))break;}
+        require(state.contains("Notebook ready"),"Knowledge startup "+state);
+        js(web,"document.querySelector('[data-key=K05]').click();document.querySelector('#propose').click()");
+        for(int i=0;i<50;i++){Thread.sleep(150);if(js(web,"document.querySelector('#execute').disabled").equals("false"))break;}
+        js(web,"document.querySelector('#execute').click()");
+        String count="";
+        for(int i=0;i<200;i++){Thread.sleep(250);count=js(web,"JSON.parse(document.querySelector('#result').textContent).report?.sample_size");if(count.equals("40"))break;}
+        require(count.equals("40"),"Climate comparison sample "+count);
+        android.os.Debug.MemoryInfo mem=new android.os.Debug.MemoryInfo();android.os.Debug.getMemoryInfo(mem);
+        report.put("knowledge_app_process_pss_kib",mem.getTotalPss());
+        checks.put("K01–K05 offline SQLite notebook, structured plan and real NOAA 40-year calculation");
+        runOnMainSync(lab::finish);
+    }
     @Override public void onStart(){
         Bundle result=new Bundle();
         try{
@@ -92,6 +111,7 @@ public final class Acceptance extends Instrumentation {
                 tap("Sources");see("https://");checks.put("source URL and timestamp display");
                 tap("Overview");see("Average goals by league");checks.put("overview chart");
                 science(checks);
+                evolution(checks);
             } else if(stage.equals("persist")){
                 tap("Notebook");see("★  Q20");see("Market calculation");tap("Results");
                 JSONArray rows=(JSONArray)invoke(k,"search",new Class<?>[]{String.class,String.class,int.class},"Test, United","QA",0);

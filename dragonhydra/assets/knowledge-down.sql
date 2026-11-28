@@ -1,0 +1,12 @@
+DROP TABLE IF EXISTS knowledge_queue;
+DROP TABLE IF EXISTS scientific_corrections;
+DROP TABLE IF EXISTS scientific_contradictions;
+DROP TABLE IF EXISTS experiment_executions;
+DROP TABLE IF EXISTS research_plans;
+DROP TABLE IF EXISTS knowledge_terms;
+DROP TABLE IF EXISTS knowledge_versions;
+DROP TABLE IF EXISTS knowledge_entries;
+DROP TABLE IF EXISTS computational_instruments;
+DROP TABLE IF EXISTS dataset_versions;
+DROP TABLE IF EXISTS knowledge_domains;
+DROP TABLE IF EXISTS knowledge_meta;

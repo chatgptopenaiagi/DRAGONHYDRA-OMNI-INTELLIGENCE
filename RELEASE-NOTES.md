@@ -1,7 +1,9 @@
-# DRAGONHYDRA OMNI Scientific Strategy Intelligence Edition
+# DRAGONHYDRA OMNI Universal Knowledge Evolution Edition
 
-This prerelease preserves Q01–Q20 and adds S01–S25. The scientific laboratory runs locally in Python, Windows, Android and ordinary browsers. The test archive contains ten league seasons and a separate 2019 World Cup event cohort. The original source summaries, evidence, date cutoffs and negative findings are explicit.
+v0.6.0-beta.1 adds five scientific knowledge engines to the existing 45 instruments. The portable library ships with 27 hypotheses, 30 completed experiment receipts, the original 25 Mission 013 results and their source references. It includes the original Over 1.5 finding and its later club-dependence sensitivity.
 
-The default Over 1.5 filters selected 306 fixtures in the held-out season, of which 253 succeeded. The Wilson 95% interval was 78.04–86.51%. Equivalent timestamped market prices are unavailable in the public archive. Read OVER-1.5-VALIDATION.md, CAPABILITY-MATRIX.md and KNOWN-LIMITATIONS.md.
+Search versioned hypotheses, inspect contradictory claims, reproduce a calculation, compare periods, and export a complete scientific notebook. Windows, Android, Python and the offline browser run deterministic methods without a model or account. Native research can optionally call a configured model for an interpretation or plan proposal.
 
-Accounting for games that share a club widens the held-out 95% interval to 77.67–87.69%. This sensitivity analysis includes 87%.
+The observed football recovery difference was −0.1265 goals per team appearance with a block interval spanning zero. Two twenty-year periods of NOAA Mauna Loa annual means differed by +64.019 ppm. Both comparisons use the same block-resampling function with domain-specific sampling units. [Scientific findings](https://github.com/chatgptopenaiagi/DRAGONHYDRA-OMNI-INTELLIGENCE/blob/v0.6.0-beta.1/SCIENTIFIC-VALIDATION.md) · [Knowledge playground](https://chatgptopenaiagi.github.io/DRAGONHYDRA-OMNI-INTELLIGENCE/playground/knowledge.html)
+
+The release includes the installer, standalone executable, portable Windows and web-server packages, Android APK, Python wheel, offline HTML, SQLite databases and public source. Verification, individual hashes and distribution sizes accompany the packages. The earlier strategy release remains available. [Mission 013](https://github.com/chatgptopenaiagi/DRAGONHYDRA-OMNI-INTELLIGENCE/releases/tag/v0.5.0-beta.1)

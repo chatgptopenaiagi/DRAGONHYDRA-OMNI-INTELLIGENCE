@@ -1,0 +1,10 @@
+{
+  "instrument": "K03",
+  "software_acceptance": "PASS",
+  "tests": "test_k03_different_definitions_and_arithmetic",
+  "measured_scope": {
+    "original_sources_incomparable": true,
+    "real_unresolved": 1
+  },
+  "source": "Public beta seed; synthetic fixtures only inside named software tests"
+}

@@ -7,3 +7,11 @@ The market instruments accept documented inputs. Public multi-provider, opening/
 Parameter exploration on the final season would invalidate its independence. An approximate promotional claim has no defined equivalence margin. The published classification applies only to the exact 0.87 benchmark and this reconstructed population.
 
 Cross-provider native notebook synchronization, hosted model performance, physical Android devices, every Android WebView version, and live private bookmaker data were outside the measured run. File storage quotas vary. The private integration uses a separate notebook and existing private model configuration. The sealed recovery generation is excluded from release procedures.
+
+## Universal research
+
+The released domain adapters supply four numerical protocols across two measured domains and one general claim domain. Unknown language or unavailable measurements produce insufficient evidence. Indexed retrieval is lexical. A dedicated semantic model, formal causal identification and independent prospective confirmation remain open.
+
+Two-block-group comparisons use empirical intervals conditional on observed data and block definitions. Shared-club dependence, autocorrelated climate data, uneven coverage and the rarity of short league recovery intervals affect interpretation. K03 interval screening cannot determine fraud or adjudicate external factual claims. Numeric differences with different populations or definitions require contextual review.
+
+Browser memory is scoped to a device profile and origin. Export it before clearing storage. Android physical-device behavior, live commercial API spending, private operational PostgreSQL performance and a live administrator menu-table write were outside the release tests. The private component navigation works independently of the administrator menu row.

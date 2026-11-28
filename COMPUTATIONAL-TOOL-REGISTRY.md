@@ -1,0 +1,7 @@
+# Computational tool registry
+
+`dragonhydra knowledge tools` exposes the 50 contracts. Each declares identity, version, purpose, domain, inputs, outputs, resource and execution limits, mathematical method, network needs, evidence and limitations. The original Q and S registries remain individually addressable. K01–K05 use the same native mission dispatcher and portable browser backend.
+
+Operators can use the optional native `knowledge suggest` and `knowledge interpret` commands with an explicit endpoint and model. A model's method suggestion is revalidated against the deterministic registry. Interpretation creates a separate record. The native private registry patch uses bounded evidence responses and preserves the private model and cloud controls.
+
+The native queue defaults to disabled. Pass `{"action":"configure","enabled":true}` to `knowledge queue`, then `{"action":"add","plan_id":"…","timeout_seconds":45}`. Use `tick` for one due job or `watch` for a bounded polling invocation. Queue operations include status, pause, resume, cancel and stop. The maximum is 32 pending jobs, one worker, 50,000 rows and a 120-second execution timeout per job. Background jobs have zero endpoint expenditure and zero network calls. Importing eligible data while enabled schedules compatible plans for exploratory evaluation. Stop disables further work. System-level scheduling and network policy remain under operator control.

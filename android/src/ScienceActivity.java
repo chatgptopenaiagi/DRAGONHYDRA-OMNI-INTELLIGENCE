@@ -37,17 +37,21 @@ public final class ScienceActivity extends Activity {
         });
         web.addJavascriptInterface(new Export(),"ScienceExport");
         setContentView(web);
-        web.loadUrl("file:///android_asset/playground/science.html");
+        web.loadUrl("file:///android_asset/playground/"+(getIntent().getBooleanExtra("knowledge",false)?"knowledge.html":"science.html"));
     }
     public final class Export {
         @JavascriptInterface public void save(String report){
+            saveAs(report,"json");
+        }
+        @JavascriptInterface public void saveAs(String report,String ext){
+            if(!("json".equals(ext)||"md".equals(ext)||"html".equals(ext)))return;
             runOnUiThread(()->{
                 if(pending!=null)return;
                 pending=report;
                 Intent i=new Intent(Intent.ACTION_CREATE_DOCUMENT);
                 i.addCategory(Intent.CATEGORY_OPENABLE);
-                i.setType("application/json");
-                i.putExtra(Intent.EXTRA_TITLE,"strategy-report.json");
+                i.setType("md".equals(ext)?"text/markdown":"html".equals(ext)?"text/html":"application/json");
+                i.putExtra(Intent.EXTRA_TITLE,"strategy-report."+ext);
                 startActivityForResult(i,1);
             });
         }

@@ -24,7 +24,7 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/wheels"
           if [ -n "$RELEASE_TAG" ]; then
-            curl --fail --location "https://github.com/$GITHUB_REPOSITORY/releases/download/$RELEASE_TAG/dragonhydra_omni_intelligence-0.5.0b1-py3-none-any.whl" -o "$RUNNER_TEMP/wheels/dragonhydra_omni_intelligence-0.5.0b1-py3-none-any.whl"
+            curl --fail --location "https://github.com/$GITHUB_REPOSITORY/releases/download/$RELEASE_TAG/dragonhydra_omni_intelligence-0.6.0b1-py3-none-any.whl" -o "$RUNNER_TEMP/wheels/dragonhydra_omni_intelligence-0.6.0b1-py3-none-any.whl"
           else
             python -m pip wheel --no-deps . -w "$RUNNER_TEMP/wheels"
           fi
@@ -34,7 +34,7 @@ jobs:
           source "$RUNNER_TEMP/clean/bin/activate"
           python -m pip install --no-index --no-deps "$RUNNER_TEMP"/wheels/*.whl
           mkdir "$RUNNER_TEMP/acceptance"
-          cp tests/{test_community.py,test_strategy.py,market-vectors.json} "$RUNNER_TEMP/acceptance/"
+          cp tests/{test_community.py,test_strategy.py,test_knowledge.py,market-vectors.json} "$RUNNER_TEMP/acceptance/"
           cd "$RUNNER_TEMP/acceptance"
           export DRAGONHYDRA_HOME="$RUNNER_TEMP/notebook"
           python -I -m unittest discover -s . -p 'test_*.py' -v

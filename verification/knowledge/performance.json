@@ -1,0 +1,28 @@
+{
+  "library_search": {
+    "n": 100,
+    "median_ms": 0.23704999999999998,
+    "p95_ms": 0.2674
+  },
+  "receipt": {
+    "n": 100,
+    "median_ms": 0.3067,
+    "p95_ms": 0.3327
+  },
+  "report_export": {
+    "n": 30,
+    "median_ms": 1.34385,
+    "p95_ms": 1.3926
+  },
+  "duplicate_lookup": {
+    "n": 40,
+    "median_ms": 0.5075000000000001,
+    "p95_ms": 0.6027
+  },
+  "evolution_wall_seconds": 1.419527799997013,
+  "evolution_cpu_seconds": 1.375,
+  "cpu_one_core_percent": 96.86319633915541,
+  "process_peak_rss_bytes": 56598528,
+  "logical_processors": 12,
+  "seed_bytes": 901120
+}
